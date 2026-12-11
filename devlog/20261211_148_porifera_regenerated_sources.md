@@ -74,3 +74,10 @@ paleocore(최신 db)에 정의되지 않은 연대 코드를 WARN으로 알린�
 ## 남은 일
 - brachiopoda 속 약 700개의 저자 칸에 연도와 쪽 번호가 들어가고 year가 비어 있다(`AMSDEN, 1978, p. 33`). `parse_authority()`를 다른 Treatise 빌드에도 적용하면 해결된다.
 - `data/sources/_regen/`은 PaperMeister 세션이 넘겨준 작업본이다. 커밋하지 않는다.
+
+## 릴리스 및 배포
+- 태그 `v0.3.10`, GitHub Release 작업 성공. 포함 패키지: porifera 0.1.3, paleocore 0.1.6, ostracoda 0.1.5, bryozoa 0.1.2.
+- paleo-server `/data`에 새 파일 4개를 넣었다. 릴리스 자산과 sha256이 일치한다.
+- 예전 파일과 overlay는 `~/backups/scoda-server-20261211-v0310/data/`에 백업했다. user_annotations는 모두 0건.
+- 예전 버전 4개(porifera-0.1.2, paleocore-0.1.5, ostracoda-0.1.4, bryozoa-0.1.1)는 Claude Code 안전 검사가 삭제를 막아 아직 `/data`에 남아 있다. 사용자가 지우기로 했다.
+- 컨테이너 재시작은 scoda-engine 세션이 맡는다.

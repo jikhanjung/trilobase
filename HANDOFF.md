@@ -327,6 +327,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - 속 자리의 과 이름 147 → 0, 동의어 20 → 601, 연대 코드가 있는 유효 속 1188 → 2145
 - paleocore 0.1.6: PRECAM 추가
 - **남은 일**: brachiopoda 속 약 700개의 저자 칸에 연도와 쪽 번호가 남아 있음(`parse_authority()` 적용 필요)
+- 릴리스 `v0.3.10` + paleo-server `/data`에 새 파일 배치 (예전 버전 파일 삭제는 사용자 몫, 재시작은 scoda-engine 세션)
 - **상세**: `devlog/20261211_148_porifera_regenerated_sources.md`
 
 ### Taxonomy Management (R01 로드맵)
