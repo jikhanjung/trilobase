@@ -21,16 +21,16 @@ trilobase/
 ├── requirements.txt                  # scoda-engine dependency
 ├── db/                               # Databases (git tracked, versioned filenames)
 │   ├── trilobita-0.3.7.db           # ★ 메인 DB (assertion-centric)
-│   ├── brachiopoda-0.2.9.db        # Brachiopod DB (Treatise 1965 & 2000-2006)
-│   ├── graptolithina-0.1.5.db      # Graptolite DB (Treatise 1955/1970/2023)
+│   ├── brachiopoda-0.2.10.db        # Brachiopod DB (Treatise 1965 & 2000-2006)
+│   ├── graptolithina-0.1.6.db      # Graptolite DB (Treatise 1955/1970/2023)
 │   ├── chelicerata-0.1.4.db        # Chelicerate DB (Treatise 1955, Part P)
 │   ├── ostracoda-0.1.5.db          # Ostracod DB (Treatise 1961, Part Q)
-│   ├── bryozoa-0.1.2.db            # Bryozoa DB (Treatise 1953/1983, Part G)
-│   ├── coelenterata-0.1.0.db       # Coelenterata DB (Treatise 1956, Part F)
+│   ├── bryozoa-0.1.3.db            # Bryozoa DB (Treatise 1953/1983, Part G)
+│   ├── coelenterata-0.1.1.db       # Coelenterata DB (Treatise 1956, Part F)
 │   ├── hexapoda-0.1.1.db           # Hexapoda DB (Treatise 1992, Part R)
 │   ├── porifera-0.1.3.db           # Porifera DB (Treatise 1955-2015, Part E)
-│   ├── echinodermata-0.1.1.db      # Echinodermata DB (Treatise 1966-2011, Parts S/T/U)
-│   ├── mollusca-0.1.2.db           # Mollusca DB (Treatise 1957-1996, Parts I/K/L/N)
+│   ├── echinodermata-0.1.2.db      # Echinodermata DB (Treatise 1966-2011, Parts S/T/U)
+│   ├── mollusca-0.1.3.db           # Mollusca DB (Treatise 1957-1996, Parts I/K/L/N)
 │   ├── paleocore-0.1.6.db          # PaleoCore reference DB
 │   └── trilobita-canonical-0.2.6.db # Legacy canonical DB (보존용)
 ├── dist/                             # Generated artifacts (gitignored)
@@ -54,7 +54,7 @@ trilobase/
 │   └── archive/                     # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                  # Shared fixtures
-│   └── test_trilobase.py            # Trilobase domain tests (169)
+│   └── test_trilobase.py            # Trilobase domain tests (180)
 ├── vendor/                           # Third-party reference data
 ├── devlog/                           # 작업 기록
 │   ├── YYYYMMDD_NNN_*.md           # 작업 로그
