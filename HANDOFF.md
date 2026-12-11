@@ -293,6 +293,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - 동의어 줄 파싱 수정(18줄): "X or Y"는 questionable assertion 2개, 가짜 속 "either" 제거
 - is_valid를 JA2002 SYNONYM_OF에서 계산 → 97속 변경. 예외 Maurotarion(nomen protectum)
 - Adrain 2011 "Includes" 26건을 `adrain_2011.txt`에 기록, DB에 있는 5개 과를 profile 1에서 통합(속 71개 이동)
+- 릴리스 `v0.3.7` + paleo-server 배포
 - **상세**: `devlog/20261211_144_trilobita_036_synonymy_validity_family_merges.md`
 
 ### Taxonomy Management (R01 로드맵)

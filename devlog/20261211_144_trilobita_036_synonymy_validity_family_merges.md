@@ -64,3 +64,10 @@ J&A 2002 p.93의 doc 5065 OCR은 "Phalagnostus"로 읽었지만, PaperMeister �
 - 참고(데이터 변경 없음):
   - J&A 안에서 p.151 과 목록은 "Peratagnostus (=Monaxagnostus), Phaldagnostus"를 따로 나열해 p.93과 어긋난다. profile 1은 p.93 항목을 따른다.
   - Treatise 1997(Shergold & Laurie)은 Peratagnostus를 유효 속(Spinagnostidae)으로 보고 Phaldagnostus를 판별 불가로 본다. 이는 profile 3(treatise1997)에 이미 반영되어 있다(Peratagnostus → Spinagnostinae).
+
+## 릴리스 및 배포
+- 태그 `v0.3.7`로 GitHub Release를 만들었다(trilobita 0.3.6, paleocore 0.1.5).
+- paleo-server: Release 자산의 sha256을 확인한 뒤 `trilobita-0.3.5.scoda`를 0.3.6으로 바꾸고 컨테이너를 재시작했다.
+  - 0.3.5 백업: `~/backups/scoda-server-20261211/data/`
+  - overlay의 annotation은 0건
+- MCP 확인: trilobita 0.3.6 로드, `genera_by_country("South Korea")` → 31건.
