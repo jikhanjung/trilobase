@@ -285,7 +285,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
   - `build_paleocore_db.py`는 원본 테이블이 trilobita DB에서 빠져 재실행 불가 → 0.1.4 DB는 0.1.3에서 쿼리·버전만 패치
 - 릴리스: `v0.3.5` 태그 (GitHub Release)
 - paleocore 빌드 원본을 직전 paleocore DB로 변경 (`build_paleocore_db.py` 기본값), paleo-server를 trilobita 0.3.5 / paleocore 0.1.4로 교체 → `devlog/20261211_142_paleocore_build_source_and_deploy.md`
-- **paleocore 0.1.5**: params_json 리스트 → 매핑 (엔진 0.3.10 MCP의 `'list' object is not a mapping` 해소) → `devlog/20261211_143_paleocore_params_json_mapping.md`
+- **paleocore 0.1.5**: params_json 리스트 → 매핑 (엔진 0.3.10 MCP의 `'list' object is not a mapping` 해소), `v0.3.6` 릴리스 + paleo-server 배포 → `devlog/20261211_143_paleocore_params_json_mapping.md`
 - **상세**: `devlog/20261211_140_country_query_region_id_fix.md`, `devlog/20261211_141_paleocore_country_detail_uid_fix.md`
 
 ### Taxonomy Management (R01 로드맵)

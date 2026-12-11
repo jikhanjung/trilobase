@@ -32,3 +32,14 @@ paleo-server MCP(엔진 0.3.10)에서 paleocore의 파라미터가 있는 쿼리
 
 scoda-engine 작업 트리에는 리스트와 매핑을 모두 받는 엔진 쪽 수정이 커밋되지 않은 채 있다(다른 세션 작업).
 패키지 쪽 수정은 그 엔진이 배포되기 전에도 동작한다.
+
+## 릴리스 및 배포
+
+- `v0.3.6` 태그로 GitHub Release를 만들었다(paleocore 0.1.5, trilobita 0.3.5는 그대로).
+- paleo-server: Release 자산의 sha256을 확인한 뒤 `paleocore-0.1.4.scoda`를 `0.1.5`로 바꾸고 컨테이너를 재시작했다.
+  0.1.4 백업은 `~/backups/scoda-server-20261211/data/`에 있다.
+- MCP 확인:
+  - paleocore `country_detail(id=3)` → China, region_count 48
+  - paleocore `temporal_ics_mapping_list(LCAM)` → 2건
+  - trilobita `country_detail(45)` → South Korea, taxa_count 31
+- Hub 인덱스는 여전히 멈춰 있다(#142 참고).
