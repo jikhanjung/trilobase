@@ -21,7 +21,11 @@ from pathlib import Path
 
 from db_path import find_paleocore_db
 
-VERSION = "0.1.0"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from treatise_synonyms import (  # noqa: E402
+    derive_junior_validity, insert_synonym, parse_treatise_synonym)
+
+VERSION = "0.1.1"
 
 # ---------------------------------------------------------------------------
 # Source file groups per classification profile
@@ -132,18 +136,11 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
             marker = syn_match.group(1)
             syn_text = syn_match.group(2).strip()
             predicate = "SYNONYM_OF" if marker == "=" else "SPELLING_OF"
-            sm = re.match(r'^(\S+)\s*\(([^)]+)\)$', syn_text)
-            if sm:
-                target = sm.group(1)
-                detail = sm.group(2)
-            else:
-                target = syn_text.split()[0] if syn_text else syn_text
-                detail = ""
-            placements[-1]["synonyms"].append({
-                "predicate": predicate,
-                "target": target,
-                "detail": detail,
-            })
+            syn = parse_treatise_synonym(syn_text)
+            if syn is None:  # species-level name (binomen) or note
+                continue
+            syn["predicate"] = predicate
+            placements[-1]["synonyms"].append(syn)
             continue
 
         # Subgenus lines (e.g. "S. (Strophomena)") -- skip
@@ -388,23 +385,14 @@ def process_source(dst, source_file, ref_id, taxon_index, new_taxa_cache):
             edges.append((child_id, parent_id))
             placed_children.add(child_id)
 
-        # Synonyms
+        # Synonyms: the "= X" line sits under the senior name, so the
+        # assertion is  X (junior) SYNONYM_OF this taxon (senior).
         for syn in p["synonyms"]:
-            target_id = resolve_taxon(
-                syn["target"], "Genus", dst, taxon_index, new_taxa_cache)
-            syn_type = ""
-            if syn["detail"]:
-                st_match = re.match(r'(j\.s\.s\.|j\.o\.s\.)', syn["detail"])
-                if st_match:
-                    syn_type = st_match.group(1)
+            junior_id = insert_synonym(dst, syn, child_id, p["rank"], ref_id,
+                                       resolve_taxon, taxon_index, new_taxa_cache)
+            if junior_id is None:
+                continue
             pred = syn["predicate"]
-            dst.execute("""
-                INSERT OR IGNORE INTO assertion
-                    (subject_taxon_id, predicate, object_taxon_id,
-                     reference_id, assertion_status, curation_confidence,
-                     synonym_type, notes)
-                VALUES (?, ?, ?, ?, 'asserted', 'high', ?, ?)
-            """, (child_id, pred, target_id, ref_id, syn_type, syn["detail"]))
             counts[pred] = counts.get(pred, 0) + 1
 
     counts["taxon"] = len(taxon_index) + len(new_taxa_cache)
@@ -1548,6 +1536,12 @@ def main():
         print(f"  Profile {profile_id} ({profile_name}): {edge_count} edges")
         print(f"  PLACED_IN: {total_counts['PLACED_IN']}, "
               f"SYNONYM_OF: {total_counts['SYNONYM_OF']}")
+
+    # Names that occur only as junior synonyms are not valid taxa
+    n_invalid, n_placed = derive_junior_validity(conn)
+    conn.commit()
+    print(f"\n  Junior synonyms marked invalid: {n_invalid}"
+          f" (still placed by some source, kept valid: {n_placed})")
 
     # Phase 5: Views + SCODA metadata
     total_taxa = conn.execute("SELECT COUNT(*) FROM taxon").fetchone()[0]

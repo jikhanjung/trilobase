@@ -1862,3 +1862,80 @@ class TestAssertionDBEditableEntities:
                     assert fk_table in tables, \
                         f"{ename}.{fname}: FK table '{fk_table}' not in DB"
 
+
+
+def _latest_pkg_db(pkg):
+    import glob as _glob
+    import re as _re
+    root = os.path.join(os.path.dirname(__file__), '..', 'db')
+    cands = _glob.glob(os.path.join(root, f'{pkg}-*.db'))
+    def key(p):
+        m = _re.search(rf'{pkg}-(\d+)\.(\d+)\.(\d+)\.db$', p)
+        return tuple(int(x) for x in m.groups()) if m else (-1,)
+    return max(cands, key=key)
+
+
+class TestTreatiseSynonymDirection:
+    """Treatise sources list '= Junior' under the senior name; the assertion must
+    be  junior SYNONYM_OF senior  (as in trilobita and the synonyms view)."""
+
+    PKGS = ['brachiopoda', 'graptolithina', 'mollusca', 'porifera']
+
+    def _q(self, pkg, sql, params=()):
+        conn = sqlite3.connect(_latest_pkg_db(pkg))
+        rows = conn.execute(sql, params).fetchall()
+        conn.close()
+        return rows
+
+    def _syn(self, pkg, junior, senior):
+        return self._q(pkg, """
+            SELECT a.synonym_type, a.notes FROM assertion a
+            JOIN taxon s ON s.id = a.subject_taxon_id
+            JOIN taxon o ON o.id = a.object_taxon_id
+            WHERE a.predicate = 'SYNONYM_OF' AND s.name = ? AND o.name = ?""",
+            (junior, senior))
+
+    def test_parser_cases(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'scripts'))
+        from treatise_synonyms import parse_treatise_synonym as p
+        r = p("Pharetra BOLTON, 1798 (j.s.s.)")
+        assert (r['name'], r['author'], r['year'], r['synonym_type']) == \
+            ('Pharetra', 'BOLTON', '1798', 'j.s.s.')
+        assert p("Lyttonia (Digilia) DE GREGORIO, 1930 (j.s.s.)")['name'] == 'Digilia'
+        assert p("?Ajacicyathus BEDF.-B., 1939 (j.s.s.)")['status'] == 'questionable'
+        assert p("Rhynchonella d'ORBIGNY, 1851 in 1848-1851, nom. null.")['author'] == "d'ORBIGNY"
+        assert p("Graptolithus bryonoides HALL, 1858") is None          # binomen
+        assert p("Acanthograptus [Dendroidea, not this] (homonym)") is None
+        assert p("non Leptella REUTER, 1893 (homonym)") is None
+
+    def test_lingula_juniors(self):
+        assert self._syn('brachiopoda', 'Pharetra', 'Lingula') == [('j.s.s.', 'j.s.s.')]
+        assert self._syn('brachiopoda', 'Lingula', 'Pharetra') == []
+        assert self._q('brachiopoda', "SELECT author, year, is_valid FROM taxon WHERE name='Pharetra'") \
+            == [('BOLTON', '1798', 0)]
+
+    def test_didymograptus_juniors(self):
+        assert len(self._syn('graptolithina', 'Cladograptus', 'Didymograptus')) == 2  # 1955, 1970
+        assert self._syn('graptolithina', 'Didymograptus', 'Cladograptus') == []
+        assert self._q('graptolithina', "SELECT year, is_valid FROM taxon WHERE name='Cladograptus'") \
+            == [('1852', 0)]
+
+    @pytest.mark.parametrize('pkg', PKGS)
+    def test_seniors_are_placed(self, pkg):
+        """Every senior (object) must be a taxon some source places; before the
+        fix most subjects were the placed senior and objects were bare juniors."""
+        bad = self._q(pkg, """
+            SELECT COUNT(*) FROM assertion a
+            WHERE a.predicate = 'SYNONYM_OF'
+              AND a.object_taxon_id NOT IN
+                  (SELECT subject_taxon_id FROM assertion WHERE predicate = 'PLACED_IN')""")[0][0]
+        assert bad == 0
+
+    @pytest.mark.parametrize('pkg', PKGS)
+    def test_unplaced_juniors_invalid(self, pkg):
+        bad = self._q(pkg, """
+            SELECT t.name FROM taxon t
+            WHERE t.is_valid = 1
+              AND t.id IN (SELECT subject_taxon_id FROM assertion WHERE predicate = 'SYNONYM_OF')
+              AND t.id NOT IN (SELECT subject_taxon_id FROM assertion WHERE predicate = 'PLACED_IN')""")
+        assert bad == []
