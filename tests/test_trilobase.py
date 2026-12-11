@@ -1653,6 +1653,32 @@ class TestCountryQueriesUseRegionId:
         assert 'Tadjikia' not in names  # Central Asian genus returned by the old buggy join
 
 
+class TestPaleocoreCountryDetailRegionCount:
+    """paleocore country_detail must link countries -> geographic_regions by uid,
+    not by id (the two tables use different id spaces)."""
+
+    PC_DB_PATH = find_paleocore_db()
+
+    def test_region_count_matches_geographic_regions(self):
+        conn = sqlite3.connect(self.PC_DB_PATH)
+        sql = conn.execute(
+            "SELECT sql FROM ui_queries WHERE name = 'country_detail'").fetchone()[0]
+        pairs = conn.execute(
+            "SELECT c.id, g.id FROM countries c "
+            "JOIN geographic_regions g ON g.uid = c.uid AND g.level = 'country'").fetchall()
+        assert len(pairs) >= 60
+        for country_id, gr_id in pairs:
+            expected = conn.execute(
+                "SELECT COUNT(*) FROM geographic_regions "
+                "WHERE parent_id = ? AND level = 'region'", (gr_id,)).fetchone()[0]
+            got = conn.execute(sql, {'id': country_id}).fetchone()[3]
+            assert got == expected, f"country {country_id}: {got} != {expected}"
+        china = conn.execute(sql, {'id': conn.execute(
+            "SELECT id FROM countries WHERE name = 'China'").fetchone()[0]}).fetchone()
+        conn.close()
+        assert china[3] == 48
+
+
 # ═══════════════════════════════════════════════════════════════════════
 # Assertion DB — editable_entities manifest validation
 # ═══════════════════════════════════════════════════════════════════════

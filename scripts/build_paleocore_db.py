@@ -638,8 +638,12 @@ def insert_ui_queries(conn):
          'WHERE tim.temporal_code = :temporal_code',
          json.dumps(['temporal_code']), now),
         (9, 'country_detail', 'Country detail with regions',
+         # countries.id and geographic_regions.id are different id spaces:
+         # link the two tables through the shared uid.
          'SELECT c.id, c.name, c.code, '
-         '  (SELECT COUNT(*) FROM geographic_regions WHERE parent_id = c.id AND level = \'region\') as region_count '
+         '  (SELECT COUNT(*) FROM geographic_regions r '
+         '   JOIN geographic_regions g ON r.parent_id = g.id '
+         '   WHERE g.uid = c.uid AND g.level = \'country\' AND r.level = \'region\') as region_count '
          'FROM countries c WHERE c.id = :id',
          json.dumps(['id']), now),
         (10, 'formation_detail', 'Formation detail',
