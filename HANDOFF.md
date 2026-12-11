@@ -24,11 +24,11 @@ A paleontological taxonomic database project. Started with trilobite data from J
 | **Porifera** | **0.1.0** — 2,815 taxa, 3,452 assertions, 2 profiles |
 | **Echinodermata** | **0.1.0** — 1,836 taxa, 1,818 assertions, 2 profiles |
 | **Mollusca** | **0.1.0** — 6,026 taxa, 7,405 assertions, 2 profiles |
-| **PaleoCore** | **0.1.4** (temporal codes 중앙 관리) |
+| **PaleoCore** | **0.1.5** (temporal codes 중앙 관리) |
 | **Paleobase** | **0.2.0** (메타 패키지, 11 bindings) |
 | TSF source files | 39 (`data/sources/*.txt`) |
 | SCODA packages | 13 (11 taxonomy + paleocore + paleobase) |
-| Tests | 121 passing |
+| Tests | 123 passing |
 | Legacy canonical DB | `trilobita-canonical-0.2.6.db` (보존) |
 
 ## Database Status
@@ -89,7 +89,7 @@ python scripts/build_hexapoda_db.py           # → db/hexapoda-0.1.0.db
 python scripts/build_porifera_db.py           # → db/porifera-0.1.0.db
 python scripts/build_echinodermata_db.py      # → db/echinodermata-0.1.0.db
 python scripts/build_mollusca_db.py           # → db/mollusca-0.1.0.db
-python scripts/build_paleocore_db.py          # → db/paleocore-0.1.4.db (원본: 직전 paleocore DB, PALEOCORE_VERSION 상수로 버전 지정)
+python scripts/build_paleocore_db.py          # → db/paleocore-0.1.5.db (원본: 직전 paleocore DB, PALEOCORE_VERSION 상수로 버전 지정)
 python scripts/validate_trilobita_db.py       # → 17/17 검증 통과
 
 # .scoda 패키지 빌드 (각 DB에 대응하는 build_{name}_scoda.py)
@@ -285,6 +285,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
   - `build_paleocore_db.py`는 원본 테이블이 trilobita DB에서 빠져 재실행 불가 → 0.1.4 DB는 0.1.3에서 쿼리·버전만 패치
 - 릴리스: `v0.3.5` 태그 (GitHub Release)
 - paleocore 빌드 원본을 직전 paleocore DB로 변경 (`build_paleocore_db.py` 기본값), paleo-server를 trilobita 0.3.5 / paleocore 0.1.4로 교체 → `devlog/20261211_142_paleocore_build_source_and_deploy.md`
+- **paleocore 0.1.5**: params_json 리스트 → 매핑 (엔진 0.3.10 MCP의 `'list' object is not a mapping` 해소) → `devlog/20261211_143_paleocore_params_json_mapping.md`
 - **상세**: `devlog/20261211_140_country_query_region_id_fix.md`, `devlog/20261211_141_paleocore_country_detail_uid_fix.md`
 
 ### Taxonomy Management (R01 로드맵)
@@ -296,7 +297,6 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 ## Open Issues
 
 - **Hub 인덱스 정지**: scoda-engine `Docs + Hub Pages` workflow가 비활성으로 자동 중지(2026-06-16 이후) → Hub에는 아직 trilobita 0.3.4 / paleocore 0.1.3
-- **paleocore params_json 리스트 형식**: 파라미터 있는 paleocore 쿼리가 MCP에서 `'list' object is not a mapping` 오류 (0.1.3부터 있던 문제)
 - **1 unlinked synonym**: Szechuanella (syn 960) — preocc., not replaced (normal per NOTE 8)
 - **257 parent_id NULL**: all invalid genera (normal) — valid genera **0건** (전수 해소)
 - **1 valid genus without temporal_code**: Dignagnostus — no code in source (T-3a complete)
@@ -349,7 +349,7 @@ trilobase/                                 # Domain data, scripts, and tests onl
 │   ├── porifera-0.1.0.db                # Porifera (신규)
 │   ├── echinodermata-0.1.0.db           # Echinodermata (신규)
 │   ├── mollusca-0.1.0.db                # Mollusca (신규)
-│   ├── paleocore-0.1.4.db              # PaleoCore reference DB
+│   ├── paleocore-0.1.5.db              # PaleoCore reference DB
 │   └── trilobita-canonical-0.2.6.db      # Legacy canonical DB (보존용)
 ├── dist/                                  # Build artifacts (gitignored)
 │   ├── {package}-{ver}.scoda             # 13 .scoda packages
@@ -377,7 +377,7 @@ trilobase/                                 # Domain data, scripts, and tests onl
 │   └── archive/                          # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                       # Shared fixtures
-│   └── test_trilobase.py                # Trilobase domain tests (121)
+│   └── test_trilobase.py                # Trilobase domain tests (123)
 ├── vendor/                               # Third-party reference data
 ├── design/                               # Design & concept documents
 ├── docs/                                 # MkDocs documentation site (EN/KO)
@@ -403,7 +403,7 @@ scoda-engine/                              # Separate repo: /mnt/d/projects/scod
 
 | File | Tests | Status |
 |------|-------|--------|
-| `tests/test_trilobase.py` | 121 | ✅ Passing |
+| `tests/test_trilobase.py` | 123 | ✅ Passing |
 
 ### scoda-engine (separate repo)
 
@@ -487,7 +487,7 @@ ui_display_intent, ui_queries (53), ui_manifest (1)
 ```python
 conn = sqlite3.connect('db/trilobita-0.3.5.db')
 conn.execute("ATTACH DATABASE 'dist/trilobita_overlay.db' AS overlay")
-conn.execute("ATTACH DATABASE 'db/paleocore-0.1.4.db' AS pc")
+conn.execute("ATTACH DATABASE 'db/paleocore-0.1.5.db' AS pc")
 ```
 
 ## Notes

@@ -31,7 +31,7 @@ trilobase/
 │   ├── porifera-0.1.0.db           # Porifera DB (Treatise 1955-2015, Part E)
 │   ├── echinodermata-0.1.0.db      # Echinodermata DB (Treatise 1966-2011, Parts S/T/U)
 │   ├── mollusca-0.1.0.db           # Mollusca DB (Treatise 1957-1996, Parts I/K/L/N)
-│   ├── paleocore-0.1.4.db          # PaleoCore reference DB
+│   ├── paleocore-0.1.5.db          # PaleoCore reference DB
 │   └── trilobita-canonical-0.2.6.db # Legacy canonical DB (보존용)
 ├── dist/                             # Generated artifacts (gitignored)
 │   ├── {package}-{ver}.scoda        # 11 taxonomy + paleocore + paleobase .scoda
@@ -54,7 +54,7 @@ trilobase/
 │   └── archive/                     # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                  # Shared fixtures
-│   └── test_trilobase.py            # Trilobase domain tests (121)
+│   └── test_trilobase.py            # Trilobase domain tests (123)
 ├── vendor/                           # Third-party reference data
 ├── devlog/                           # 작업 기록
 │   ├── YYYYMMDD_NNN_*.md           # 작업 로그
