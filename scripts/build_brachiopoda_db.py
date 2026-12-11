@@ -22,10 +22,11 @@ from pathlib import Path
 from db_path import find_paleocore_db
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from taxon_names import clean_taxon_name, is_noise_line, is_subgenus_line  # noqa: E402
 from treatise_synonyms import (  # noqa: E402
     derive_junior_validity, insert_synonym, parse_treatise_synonym)
 
-VERSION = "0.2.8"
+VERSION = "0.2.9"
 
 # ---------------------------------------------------------------------------
 # Source file groups per classification profile
@@ -124,16 +125,19 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
     placements = []
     stack = []  # [(rank_order, name, rank)]
 
+    in_subgenus = False  # synonyms under a skipped subgenus line belong to it
     for raw_line in body.splitlines():
         stripped = raw_line.strip()
         if not stripped or stripped.startswith("#"):
             continue
 
         # Synonym lines
-        syn_match = re.match(r'^\s*(=|~)\s+(.+)$', stripped)
+        syn_match = re.match(r'^(\?\s*)?(=|~)\s+(.+)$', stripped)
+        if syn_match and in_subgenus:
+            continue
         if syn_match and placements:
-            marker = syn_match.group(1)
-            syn_text = syn_match.group(2).strip()
+            marker = syn_match.group(2)
+            syn_text = ("?" if syn_match.group(1) else "") + syn_match.group(3).strip()
             predicate = "SYNONYM_OF" if marker == "=" else "SPELLING_OF"
             syn = parse_treatise_synonym(syn_text)
             if syn is None:  # species-level name (binomen) or note
@@ -143,8 +147,10 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
             continue
 
         # Subgenus lines (e.g. "S. (Strophomena)") — skip
-        subgenus_match = re.match(r'^\s+\w+\.\s+\(', stripped)
-        if subgenus_match:
+        if is_subgenus_line(stripped):
+            in_subgenus = True
+            continue
+        if is_noise_line(stripped):
             continue
 
         # Status markers
@@ -189,6 +195,12 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
         if not parts:
             continue
         name = parts[0].strip()
+        name, name_q = clean_taxon_name(name, has_explicit_rank)
+        if name is None:
+            continue
+        if name_q and status == "asserted":
+            status = "questionable"
+        in_subgenus = False
         authority_str = parts[1].strip() if len(parts) > 1 else ""
 
         # Normalize ALL CAPS names (all ranks — source files use ALLCAPS for ranks)

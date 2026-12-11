@@ -483,7 +483,8 @@ Class ARACHNIDA Lamarck, 1801
           Idmonia MENGE, 1854 [·1]
           Unoptes MENGE, 1854 [L, oculeus]
           Lycosoides GoURRET, 1886 [+L]
-          See Trimeropus. Mastigusa MENGE, 1854 [+M]
+          # OCR: "See Trimeropus." cross-reference merged into this line
+          Mastigusa MENGE, 1854 [+M]
           Mizalia KOCH & BERENDT, 1854 [·M]
           Onca MENGE, 1854 [0]
           Opisthophylax MENGE, 1856 [+0]

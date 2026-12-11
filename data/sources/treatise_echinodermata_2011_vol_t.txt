@@ -285,4 +285,4 @@ Order uncertain),
 family Comasteridae, with description of new genera
 family Mariametridae. Biological Society of Washington, Proceedings 26:141–144.
 family Antedonidae, with the diagnoses of nine new
-  Murray Expedition, 1933 | CRET
+  # OCR: bibliography fragment: Murray Expedition, 1933 | CRET

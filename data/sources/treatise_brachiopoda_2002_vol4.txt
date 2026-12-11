@@ -339,7 +339,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
         Hypsiptycha WANG, 1949 [*H. hybrida; OD] | North America | UORD
     Family TRIGONIRHYNCHIIDAE Schmidt, 1965
       Subfamily TRIGONIRHYNCHIINAE Schmidt, 1965
-        Trigonirhynchia COOPER, 1942 [*Uncinulina fallaciosа BAYLE, 1878; OD] | Europe, North America, Siberia, Mongolia | USIL-MDEV
+        Trigonirhynchia COOPER, 1942 [*Uncinulina fallaciosa BAYLE, 1878; OD] | Europe, North America, Siberia, Mongolia | USIL-MDEV
         Agarhyncha HAVLICEK, 1982b [*Terebratula famula BARRANDE, 1847; OD] | Bohemia, central Asia | USIL
         Ancillotoechia HAVLICEK, 1959 [*Rhynchonella ancillans BARRANDE, 1879b; OD] | cosmopolitan | USIL-LDEV
         Aratoechia HAVLICEK, 1982b [*Terebratula minerva BARRANDE, 1847; OD] | Bohemia | USIL
@@ -350,7 +350,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
         Iberirhynchia DROT & WESTBROEK, 1966 [*I. santaluciensis; OD] | Spain, Bohemia | LDEV-MDEV
         Lissopleura WHITFIELD, 1896 [*Rhynchonella aequivalvis HALL, 1857a; OD] | North America | LDEV
         Macropotamorhynchus SARTENAER, 1970a [*Camarotoechia mitcheldeanensis VAUGHAN, 1905; OD] | North America, Australia | LDEV
-        Microsphaeridiоrhynchus SARTENAER, 1970a [*Rhynchonella (?) litchfieldensis SCHUCHERT, 1903; OD] | North America, Europe, China | USIL-LDEV
+        Microsphaeridiorhynchus SARTENAER, 1970a [*Rhynchonella (?) litchfieldensis SCHUCHERT, 1903; OD] | North America, Europe, China | USIL-LDEV
         Morphorhynchus COOPER & DUTRO, 1982 [*M. varicostatum; OD] | North America | MDEV
         Moorefieldella GIRTY, 1911 [*Rhynchonella eurekensis WALCOTT, 1884; OD] | North America | MISS
         Nasonirhynchia HAVLICEK, 1992 [*N. naso; OD] | Bohemia | LDEV
@@ -361,7 +361,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
         Stenorhynchia BRICE, 1981b [*Terebratula nympha BARRANDE, 1847; OD] | Europe, northern Africa, Urals, Tadzhikistan, Mongolia | USIL-LDEV
           = Stenorhynchites HAVLICEK in HAVLICEK & STORCH, 1990
         Sufetirhyncha HAVLICEK, 1982b [*Ancillotoechia radvani HAVLICEK, 1961; OD] | Bohemia | USIL
-        Tetratоmia SCHMIDT, 1941a [*Terebratula tetratoma SCHNUR, 1851; OD] | Europe, Morocco | LDEV-MDEV
+        Tetratomia SCHMIDT, 1941a [*Terebratula tetratoma SCHNUR, 1851; OD] | Europe, Morocco | LDEV-MDEV
         Wilsoniella KHALFIN, 1939 [*W. prima; OD] | Altay, Mongolia | LDEV
       Subfamily ROSTRICELLULINAE Rozman, 1969
         Rostricellula ULRICH & COOPER, 1942 [*R. rostrata; OD] | North America, Europe, Asia | LORD-LSIL
@@ -461,7 +461,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
       Pleiopleurina SCHMIDT, 1964 [*Atrypa pleiopleura CONRAD, 1841; OD] | USA, Canada | LDEV
       Sulcatina SCHMIDT, 1964 [*Trigonirhynchia sulcata COOPER, 1942; OD] | North America | USIL
     Family HEBETOECHIIDAE Havlicek, 1960
-      Subfamily HEBETOECHIИНАЕ Havlicek, 1960
+      Subfamily HEBETOECHIINAE Havlicek, 1960
         Hebetoechia HAVLICEK, 1959 [*Terebratula hebe BARRANDE, 1847; OD] | cosmopolitan | USIL-LDEV
         Gerrhynx BARANOV, 1991 [*G. vescus; OD] | eastern Siberia | LDEV
         Lapradella BARANOV, 1989 [*L. definita; OD] | eastern Siberia | LDEV
@@ -862,7 +862,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
           Kabanoviella SMIRNOVA, 1973 [*Rhynchonella obliterata LAHUSEN, 1874] | Russia (Ulianovsk area) | LCRET
           Fusirhynchia DAGYS, 1968 [*F. furcata] | England, France, Germany, Slovakia, Italy, Austria, ?Switzerland, western Canada, Siberia, Japan, Indonesia (Seran), New Zealand, New Caledonia, Argentina, ?Chile | LJUR
 
-        Subfamily PIАРОRHYNCHIINAE Shi & Grant, 1993
+        Subfamily PIARORHYNCHIINAE Shi & Grant, 1993
           Piarorhynchia BUCKMAN, 1918 [*Rhynchonella lineata var. radstockiensis DAVIDSON, 1878] | Britain, France, Spain, Argentina | LJUR-MJUR
             = Piarorhynchia BUCKMAN, 1914, p. 1, and 1915, p. 76, both suppressed
             = Tropiorhynchia BUCKMAN, 1918
@@ -1020,7 +1020,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
           Tetrarhynchia BUCKMAN, 1918 [*Terebratula tetraedra J. SOWERBY, 1812 in 1812-1815] | England, Scotland, France, Portugal, Spain, Switzerland, Austria, Italy, Slovakia, Yugoslavia, Hungary, Romania, Morocco, Algeria, Turkey, Siberia, northwestern Canada, Argentina, Chile | LJUR-LCRET
             = Makridiniirhynchia SUCIC-PROTIC, 1969
           Belbekella MOISEEV, 1939 [*B. airgulensis] | Crimea, Caucasus, Turkmenistan, France, Sardinia, Romania, Russia (Caspian Basin) | LCRET
-          ?Baeоrhynchia COOPER, 1989 [*B. nucleata] | Saudi Arabia | MJUR
+          ?Baeorhynchia COOPER, 1989 [*B. nucleata] | Saudi Arabia | MJUR
           Cymatorhynchia BUCKMAN, 1918 [*Rhynchonella cymatophorina BUCKMAN, 1910] | England, France, Germany, Switzerland, Poland, Romania, Bulgaria, Spain, ?Caucasus, Morocco, Algeria, Madagascar, Arabia, Israel, ?Jordan, southwestern China (Tibet, Himalayas), Argentina | MJUR
             = Formosarhynchia SEIFERT, 1963
           Daghanirhynchia MUIR-WOOD, 1935 [*D. daghaniensis] | Morocco, Tunisia, Somalia, Kenya, ?Ethiopia, Egypt (Sinai), Arabia, Israel, Syria, China, India | MJUR-UJUR
@@ -1029,7 +1029,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
           Druganirhynchia TCHOUMATCHENCO, 1983 [*D. nevelinae] | southeastern Bulgaria | MJUR
           Echyrosia COOPER, 1989 [*E. costata] | Saudi Arabia, ?Israel | MJUR
           Eoseptaliphoria CHING & SUN in CHING, SUN, & RONG, 1976 [*E. tulungensis] | China (Tibet, Qinghai) | UTRI
-          Goniorhynchia BUCKMAN, 1918 [*G. goniaeа] | England, France | MJUR
+          Goniorhynchia BUCKMAN, 1918 [*G. goniaea] | England, France | MJUR
           Grandirhynchia BUCKMAN, 1918 [*G. grandis] | Scotland, England (Hebrides) | LJUR
           Korjakirhynchia SMIRNOVA, 1990a [*K. vodopadica] | northeastern Russia (Koryakiya), Slovakia | UCRET
           Orlovirhynchia DAGYS, 1968 [*O. villigaensis] | northeastern Siberia | LJUR
@@ -1047,13 +1047,13 @@ Order RHYNCHONELLIDA Kuhn, 1949
             = Hopkinsirhynchia SHI & YANG, 1992
           ?Colpotoria COOPER, 1989 [*C. plicatilis] | Saudi Arabia | MJUR
           Conarosia COOPER, 1989 [*C. rotundata] | Saudi Arabia | LJUR-MJUR
-          Nastosia COOPER, 1989 [*N. oanrgustatа] | Saudi Arabia | MJUR
+          Nastosia COOPER, 1989 [*N. oanrgustata] | Saudi Arabia | MJUR
           ?Schizoria COOPER, 1989 [*S. elongata] | Arabia, Sinai | MJUR
 
         Subfamily KALLIRHYNCHIINAE Mancenido & Owen, new subfamily
           Kallirhynchia BUCKMAN, 1918 [*Rhynchonella concinna var. yaxleyensis DAVIDSON, 1878] | England, France, ?Switzerland, ?Poland, ?Egypt, Saudi Arabia, ?Jordan, Pamirs, India, China, ?Japan, ?USA, ?Canada, ?Argentina | MJUR
           Kutchirhynchia BUCKMAN, 1918 [*Terebratula concinna var. kutchensis KITCHIN, 1897] | England, France, Romania, ?Morocco, ?Tunisia, ?Somalia, Saudi Arabia, India, Uzbekistan, Pamirs, ?Iran | MJUR
-          Obsolеtirhynchia SHI, 1992 [*Rhynchonella obsoleta J. SOWERBY, 1815 in 1812-1815] | England, Germany, China | MJUR
+          Obsoletirhynchia SHI, 1992 [*Rhynchonella obsoleta J. SOWERBY, 1815 in 1812-1815] | England, Germany, China | MJUR
           Rhactorhynchia BUCKMAN, 1918 [*R. rhacta] | England, France, Germany, Russia (Volgian), Moscow Basin | UJUR
             = Rhactarhynchia WISNIEWSKA-ZELICHOWSKA, 1978, nom. null.
           Costirhynchia BUCKMAN, 1918 [*C. costigera; non DAGYS, 1974, also Rhynchonellida] | England, Italy, Pamirs | MJUR
@@ -1114,7 +1114,7 @@ Order RHYNCHONELLIDA Kuhn, 1949
       Laosia MANSUY, 1913 [*L. dusaulti] | Indo-China | LPERM
       Leiorhynchoides DOVGAL, 1953 [*L. gratianovae] | Ukraine | MDEV
       Linxiangiella YANG, 1984 [*L. typica] | China | UDEV
-      Miaоhuangrhynchus YANG in YANG & others, 1977 [*M. uncinaliformis] | southern China | LDEV
+      Miaohuangrhynchus YANG in YANG & others, 1977 [*M. uncinaliformis] | southern China | LDEV
       Mongolirhynchia HOU & ZHAO, 1976 [*M. delitescens] | Mongolia, northern China | LSIL
       Nantanella GRABAU, 1936 [*N. mapingensis] | China | LPERM
       Neimongolella ZHANG YAN, 1981a [*N. paraplicata] | northern China | LDEV

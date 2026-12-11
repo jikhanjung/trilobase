@@ -1939,3 +1939,56 @@ class TestTreatiseSynonymDirection:
               AND t.id IN (SELECT subject_taxon_id FROM assertion WHERE predicate = 'SYNONYM_OF')
               AND t.id NOT IN (SELECT subject_taxon_id FROM assertion WHERE predicate = 'PLACED_IN')""")
         assert bad == []
+
+
+class TestTaxonNameRules:
+    """scoda-engine taxon search convention (docs/TAXON_SEARCH.md): taxon.name
+    holds the name only, in Latin letters, one row per (folded) name."""
+
+    PKGS = ['trilobita', 'brachiopoda', 'graptolithina', 'mollusca', 'porifera',
+            'bryozoa', 'coelenterata', 'echinodermata', 'hexapoda',
+            'chelicerata', 'ostracoda']
+    NAME_RULE = r'^[A-Za-zÀ-ÿĀ-žŠšŽž .()-]+$'
+    JUNK = {'and', 'the', 'see', 'in', 'le', 'ko', 'murray', 'un', 'u', 'unce'}
+
+    def _names(self, pkg):
+        conn = sqlite3.connect(_latest_pkg_db(pkg))
+        rows = conn.execute("SELECT name, rank FROM taxon").fetchall()
+        conn.close()
+        return rows
+
+    @pytest.mark.parametrize('pkg', PKGS)
+    def test_names_follow_rule(self, pkg):
+        import re as _re
+        bad = [n for n, _ in self._names(pkg)
+               if not _re.match(self.NAME_RULE, n)
+               or _re.fullmatch(r'[A-Z]\.', n)
+               or n[:1].islower()
+               or n.lower() in self.JUNK]
+        assert bad == []
+
+    @pytest.mark.parametrize('pkg', PKGS)
+    def test_no_folded_duplicates(self, pkg):
+        """Kloucekia/Kloučekia must not be two taxa. Homonyms with the very same
+        spelling (e.g. Acheilus CLARK / RAYMOND) are legitimate."""
+        import re as _re
+        import unicodedata
+        def fold(s):
+            s = unicodedata.normalize('NFKD', s)
+            return _re.sub(r'[^a-z]', '', ''.join(c for c in s if not unicodedata.combining(c)).lower())
+        groups = {}
+        for n, r in self._names(pkg):
+            groups.setdefault((fold(n), r), set()).add(n)
+        assert [sorted(v) for v in groups.values() if len(v) > 1] == []
+
+    def test_questionable_family_header(self):
+        """JA2002 'Family ASAPHIDAE?': genus placed questionably in Asaphidae."""
+        conn = sqlite3.connect(find_trilobita_db())
+        rows = conn.execute("""
+            SELECT a.assertion_status FROM assertion a
+            JOIN taxon s ON s.id = a.subject_taxon_id
+            JOIN taxon o ON o.id = a.object_taxon_id
+            WHERE a.predicate = 'PLACED_IN' AND s.name = 'Rhinaspis'
+              AND o.name = 'Asaphidae'""").fetchall()
+        conn.close()
+        assert rows == [('questionable',)]

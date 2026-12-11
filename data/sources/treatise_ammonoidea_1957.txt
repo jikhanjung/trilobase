@@ -1472,7 +1472,8 @@ Order AMMONOIDEA Zittel, 1884
             = Leptonotoceras SPATH, 1925 (j.s.s.)
           Kondiloceras FUCINI, 1901 [*K. manciatii] | ?L.Jur.(U.Plienb.), Eu. | LJUR
         Subfamily ACANTHOPLEUROCERATINAE Arkell, 1950
-          Acanthopleurocerátas HYATT, 1900 [*Am. natrix Schlotheimia in Zieten, 1830] | L.Jur.(L.Plienb.(jamesoni z.)), Eu. | LJUR
+          # OCR: Acanthopleurocerátas
+          Acanthopleuroceras HYATT, 1900 [*Am. natrix Schlotheimia in Zieten, 1830] | L.Jur.(L.Plienb.(jamesoni z.)), Eu. | LJUR
           Tropidoceras HYATT, 1867 [*Am. masseanus D'Orbigny, 1844; SD HAUG, 1885] | L.Jur.(L.Plienb.(jamesoni z.)), Eu.-N.Afr.-Anatolia-Indon. | LJUR
       Family LIPAROCERATIDAE Hyatt, 1867
         Liparoceras HYATT, 1867 [*L. bronni Spath, 1938 (ICZN Op. 308)] | L.Jur.(L.Plienb.(jamesoni z.)-U.Plienb.(margaritatus z.)), Eu.-N.Afr.-Indon. | LJUR
@@ -1757,7 +1758,8 @@ Order AMMONOIDEA Zittel, 1884
         Micromphalites BUCKMAN, 1923 [*Am. micromphalus PHILLIPS, 1871] | M.Jur.(L.Bath.-M.Bath.), Eu.-Alg.-Sinai-C.Arabia-Madag. | MJUR
           Micromphalites (Clydomphalites) ARKELL, 1952 [*Micromphalites clydocromphalus] | M.Jur.(M.Bath.), C.Arabia-Alg. | MJUR
         Dhrumaites ARKELL, 1952 [*D. cardioceratoides] | M.Jur.(U.Bath.), C.Arabia | MJUR
-      Family SPHAEROCÉRATIDAE Buckman, 1920
+      # OCR: SPHAEROCÉRATIDAE
+      Family SPHAEROCERATIDAE Buckman, 1920
         Labyrinthoceras BUCKMAN, 1919 [*L. perexpansum] | M.Jur.(M.Baj.(sauzei z.)), Eu. | MJUR
         Chondroceras MASCKE, 1907 [*Am. gervillii J.SOWERBY, 1817] | M.Jur.(M.Baj.(humphriesianum z.)), Eu.-N.Afr.-Cauc.-Indon.-S.Alaska-Can.-Wyo.-Idaho-Calif.-S.Am. | MJUR
         Sphaeroceras BAYLE, 1878 [*Am. brongniarti J.SOWERBY, 1817; SD H.DOUVILLÉ, 1879] | M.Jur.(M.Baj.-U.Baj.), Eu.-N.Afr.-Persia-S.Alaska | MJUR
@@ -2116,7 +2118,8 @@ Order AMMONOIDEA Zittel, 1884
         Subalpinites MAZENOT, 1939 [*S. jauriensis] | Berrias., S.Eu. | LCRET
         Lytohoplites SPATH, 1925 [*Hoplites burckhardt MAYER-EYMAR in LISSON, 1900] | Tithon., Arg.-Cuba-Alg. | UJUR
         Raimondiceras SPATH, 1923 [*Hoplites raimondi GABB in LISSON, 1907] | ?Tithon., Peru | UJUR
-          = Pflückeria LISSON, 1924 (j.s.s.)
+          # original: Pflückeria; spelled Pfluckeria as in Treatise 1996 (ICZN Art. 27: no diacritics)
+          = Pfluckeria LISSON, 1924 (j.s.s.)
         Andiceras KRANTZ, 1926 [*A. trigonostomum; SD ARKELL, 1957] | Tithon., Paraguay | UJUR
         Riasanites SPATH, 1923 [*Am. rjasanensis LAHUSEN, 1883] | U.Volg.(uppermost)-U.Tithon., Russia-?Anatolia-?Mex.-?Arg. | UJUR
         Blanfordiceras COSSMANN, 1907 [*Am. wallichi GRAY, 1832] | ?U.Tithon., Attock-Himalaya-Indon.-N.Guinea-Arg.-Patag. | UJUR

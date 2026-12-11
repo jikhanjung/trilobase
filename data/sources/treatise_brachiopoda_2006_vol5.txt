@@ -1280,7 +1280,7 @@ Order SPIRIFERIDA Waagen, 1883
           Chondronia COOPER & GRANT, 1976b, p. 2,854 [*C. bella; OD] | USA (Texas) | PERM
           Enallosia COOPER & GRANT, 1976b, p. 2,859 [*E. rotundovata; OD] | USA (Texas) | PERM
           Gefonia LICHAREW, 1936, p. 264 [*G. cubanica; OD] | North Caucasus | PERM
-          Ligatella MARTINEZ-CHACON, 1978b, p. 29 [*Notothyris (Ligatella) sarytchevaе MARTINEZ-CHACON, 1978b, p. 29; OD] | Spain | PENN
+          Ligatella MARTINEZ-CHACON, 1978b, p. 29 [*Notothyris (Ligatella) sarytchevae MARTINEZ-CHACON, 1978b, p. 29; OD] | Spain | PENN
           Notothyrina LICHAREW, 1936, p. 271 [*Notothyris (Notothyrina) pontica; OD] | North Caucasus (Nikitin Formation) | PERM
           Pseudorostranteris GLUSHENKO, 1975, p. 114 [*P. schebelinkaensis; OD] | Ukraine (Slavinsk Formation) | PERM
           Rostranteris GEMMELLARO, 1899, p. 104 [*Dielasma adrianense GEMMELLARO, 1894, p. 5; OD] | North America, Europe, Asia | PERM
@@ -1743,7 +1743,7 @@ Order SPIRIFERIDA Waagen, 1883
 
       Family CHENIOTHYRIDIDAE Muir-Wood, 1965
 
-          Cheniothyris BUCKMAN, 1918, p. 128 [*Terebratula morierеi EUDES-DESLONGCHAMPS in DAVIDSON, 1852b, p. 256; OD] | England, France (Bajocian) | MJUR
+          Cheniothyris BUCKMAN, 1918, p. 128 [*Terebratula morierei EUDES-DESLONGCHAMPS in DAVIDSON, 1852b, p. 256; OD] | England, France (Bajocian) | MJUR
 
       Family DIENOPIDAE Cooper, 1983
 

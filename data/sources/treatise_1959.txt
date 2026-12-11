@@ -1514,7 +1514,8 @@ Order PHACOPIDA Salter, 1864
 		Subfamily ACASTINAE Delo, 1935
 		  Acaste Goldfuss, 1843
 		  Acastoides Delo, 1935
-		  Kloučekia Delo, 1935
+		  # original: Kloučekia; spelled Kloucekia as in JA2002 (ICZN Art. 27: no diacritics)
+		  Kloucekia Delo, 1935
 		  Phacopina Clarke, 1913
 	  Family PTERYGOMETOPIDAE Reed, 1905
 	    Subfamily PTERYGOMETOPINAE Reed, 1905

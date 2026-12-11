@@ -29,7 +29,7 @@ from pathlib import Path
 
 from db_path import find_canonical_db, find_paleocore_db
 
-ASSERTION_VERSION = "0.3.6"
+ASSERTION_VERSION = "0.3.7"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -217,6 +217,7 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
         clean = clean.split("|")[0].strip()
 
         # Extract name and authority
+        uncertain_group = False
         if compound_rank_name:
             name = compound_rank_name
             authority_str = ""
@@ -226,6 +227,16 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
                 continue
             name = parts[0].strip()
             authority_str = parts[1].strip() if len(parts) > 1 else ""
+            # "Family ASAPHIDAE?" (JA2002): the family is known; the genera
+            # listed under it are only questionably placed there.
+            if has_explicit_rank and name.startswith("?"):  # "Subfamily ?Paramalungiinae"
+                name = name[1:]
+                if status == "asserted":
+                    status = "questionable"
+            if has_explicit_rank and name.endswith("?"):
+                name = name[:-1]
+                uncertain_group = True
+            name = name.rstrip(".")  # "Family INDET." = "Family INDET"
 
         # Normalize casing: ALL CAPS family/subfamily names → title case
         # e.g., CYCLOPAGNOSTIDAE → Cyclopagnostidae, OLENELLINAE → Olenellinae
@@ -253,8 +264,10 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
 
         parent_name = stack[-1][1] if stack else None
         parent_rank = stack[-1][2] if stack else None
+        if stack and stack[-1][3] and status == "asserted":
+            status = "questionable"
 
-        stack.append((cur_order, name, rank))
+        stack.append((cur_order, name, rank, uncertain_group))
 
         placements.append({
             "name": name,

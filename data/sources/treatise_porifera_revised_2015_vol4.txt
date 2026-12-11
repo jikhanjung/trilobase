@@ -132,7 +132,8 @@ Class CALCAREA Bowerbank, 1864
     Neostroma Tornquist, 1901 [*N. sumatraense] | | CRET
     Porosphaera Steinmann, 1878 [*Millepora globularis Phillips, 1829, p. 155] | | CARB
     Thalaminia Steinmann, 1878 [*Ceriopora crispa Goldfuss, 1826, p. 38] | | UJUR
-Class And Orde
+# OCR (truncated "Class and Order uncertain"): Class And Orde
+Class UNCERTAIN
   Poriticae Gray, 1842
   Disjectoporidae Tornquist, 1901 | | PERM
   Disjectopora Waagen & Wentzel, 1887 [*D. milleporaeformis Waagen & Wentzel, 1887, p. 948]
@@ -144,7 +145,7 @@ Class And Orde
   Amblysiphonelloides Rigby & Potter, 1986 | | ORD
   Celyphia Pomel, 1872 | | SIL
   Solenolmia Pomel, 1872 | | TRIAS
-  Le Maitre, 1935 | | LJUR
+  # OCR: genus name lost: Le Maitre, 1935 | | LJUR
   Endostoma Roemer, 1864
   Subclass Ceractinomorpha Lévi, 1953
   Order Agelasida Verrill, 1907

@@ -1,4 +1,4 @@
- ---
+---
 reference: Carpenter, F.M. (ed.), 1992. Treatise on Invertebrate Paleontology, Part R, Arthropoda 4, Volume 3 & 4 (Hexapoda). Geological Society of America and University of Kansas.
 scope:
   - taxon: Hexapoda (Insecta)

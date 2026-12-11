@@ -96,7 +96,7 @@ Class REGULARES Vologdin, 1937
     Family CAPSOLYNTHIDAE Okuneva, 1969
       Globosocyathina OKUNEVA, 1969 | | LCAM
       Globosocyathidae OKUNEVA, 1969 [*G. bel/us] | | LCAM
-      Ko YUSHKOV, & ROZANOV, 1964 | | LCAM
+      # OCR: genus name lost: Ko YUSHKOV, & ROZANOV, 1964 | | LCAM
       Capsulocyathus VOLOGDIN, 1962 [*c. capstlli/er (not figured]
     Family CAPSULOCYATHIDAE Zhuravleva, 1964
     Suborder CAPSULOCYATHINA Zhuravleva, 1964
@@ -125,7 +125,7 @@ Class REGULARES Vologdin, 1937
     Family APTOCYATHIDAE Konyushkov, 1964
       Aptocyathella KONYUSHKOV in ZHURAVLEVA, KON- YUSHKOV, & ROZANOV, 1964 [*A. prima] | | LCAM
       Chabakovicyathus KONYUSHKOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*C. tumulatus] | | LCAM
-      In ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*G. lebedensis] | | LCAM
+      # OCR: genus name lost: In ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*G. lebedensis] | | LCAM
     Family GERBICANICYATHIDAE Belyaeva, 1969
       Gerbicanicyathidae BELYAEVA, 1969 [*G. emili] | | CAM
       Gerbicanicyathus BELYAEVA, 1969 [*G. emili] | | LCAM
@@ -231,7 +231,7 @@ Class REGULARES Vologdin, 1937
     Family CHANKACYATHIDAE Yakovlev, 1959
       Chankacyathidae YAKOVLEV, 1959 [*C. stracholJi] | | LCAM
       Chankacyathus YAKOVLEV, 1959 [*C. stracholJi] | | LCAM
-      See OKUNEVA, 1969 | | LCAM
+      # OCR: genus name lost: See OKUNEVA, 1969 | | LCAM
     Family ETHMOPHYLLIDAE Okulitch, 1943
       Ethmophyllidae OKULITCH, 1943 | | LCAM
       Ethmophyllum MEEK, 1868 | | LCAM
@@ -377,7 +377,7 @@ Class REGULARES Vologdin, 1937
     Family FANSYCYATHIDAE Korshunov & Rozanov, 1969
       Fansycyathus KORSHUNOV & ROZANOV in ZHURA- VLEVA, KORSHUNOV, & ROZANOV, 1969 [*F. lermontolJae] | | LCAM
     Family CARINACYATHIDAE Krasnopeeva, 1953
-      See ROZANOV, 1969 [*C. loeulatus] | | LCAM
+      # OCR: genus name lost: See ROZANOV, 1969 [*C. loeulatus] | | LCAM
       Carinacyathus VOLOGDIN, 1932 [*C. loeulatus] | | LCAM
       Carinoeyathus VOLOGDIN, 1937 [*A. eyrenolJi] | | LCAM
       Angaricyathus ZHURAVLEVA, 1965 [*A. eyrenolJi] | | LCAM
@@ -394,7 +394,7 @@ Class REGULARES Vologdin, 1937
       Asterocyathidae VOLOCDIN, 1956
       Erismacoscinidae DEBRENNE, 1964
       Coscinocyathus BORNEMANN, 1884
-      See DEBRENNE, 1964
+      # OCR: genus name lost: See DEBRENNE, 1964
       Asterocyathellus VOLOGDIN, 1962
     Superfamily COSCINOCYATHACEA Taylor, 1910
       Coscinocyathidae TAYLOR, 1910 | | LCAM
@@ -546,13 +546,13 @@ Class REGULARES Vologdin, 1937
       Paranacyathus R. BEDFORD & J. BEDFORD, 1937 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD]
       Paracyathus R. BEDFORD & W. R. BEDFORD, 1936 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD]
       Paracyathus EDWARDS & HAIME, 1848 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD]
-      See DEBRENNE, 1970 [*S. tenuis]
+      # OCR: genus name lost: See DEBRENNE, 1970 [*S. tenuis]
       Spirillicyathus R. BEDFORD & J. BEDFORD, 1937 [*S. tenuis]
       Spiralicyathus R. BEDFORD & J. BEDFORD, 1937
     Family ARCHAEOFUNGIIDAE Vologdin, 1962
       Bdtanacyathidac DEBRENNE, 1970 | | LCAM
       Archaeofungia TAYLOR, 1910
-      See DEBRENNE, 1970 [*B. ioniClls]
+      # OCR: genus name lost: See DEBRENNE, 1970 [*B. ioniClls]
       Beltanacyathus R. BEDFORD & J. BEDFORD, 1936 [*B. ioniClls]
       Sigmofungidae R. BEDFORD & W. R. BEDFORD, 1936 | | LCAM
       Sigmofungia R. BEDFORD & W. R. BEDFORD, 1936 [*S. flindersi]

@@ -191,7 +191,8 @@ Class INARTICULATA Huxley, 1869
             Pelagodiscus DALL, 1908 [Discina atlantica KING, 1868] | Cosmopolitan | REC
           Subfamily DISCININAE Gray, 1840
             Discina LAMARCK, 1819 [D. ostreoides (= Crania striata SCHUMACHER, 1817)] | West Africa | REC
-      Superfamily and Family UNCERTAIN
+      # original: Superfamily and Family UNCERTAIN
+      Superfamily UNCERTAIN
         Oxlosia ULRICH & COOPER, 1936 [Eunoa accola CLARKE, 1902] | Quebec, Canada | LORD
           = Eunoa CLARKE, 1902 (non MALMGREN, 1867)
         Schizobolus ULRICH, 1886 [Discina truncata HALL, 1863] | North America; South America | DEV
