@@ -1,784 +1,523 @@
 ---
-reference: Hill, D. (ed.), 1972. Treatise on Invertebrate Paleontology, Part E (Revised), Volume 1, Archaeocyatha. Second Edition. Geological Society of America and University of Kansas, 158 p.
+reference: Hill, D., 1972. Archaeocyatha. In Teichert, C. (ed.), Treatise on Invertebrate Paleontology, Part E (Revised), Volume 1, Second Edition. Geological Society of America and University of Kansas, xxx + 158 p.
 scope:
   - taxon: Archaeocyatha
     coverage: comprehensive
 notes: |
-  Covers Phylum Archaeocyatha: Class Regulares (Orders Monocyathida, Ajacicyathida,
-  and others) and Class Irregulares (Orders Archaeocyathida, Syringocnemidida, etc.).
-  All Cambrian; predominantly Lower Cambrian.
-  Author: Dorothy Hill. Pages 79-188 extracted.
-  Note: Old scan PDF with broken line wrapping; text joined at paragraph level for extraction.
+  Regenerated 2026-12-11 from the Chandra OCR of the PDF (PaperMeister doc 2135) for structure,
+  with names cross-checked against the PDF's own (scanner) text layer, the book's index
+  (PDF pp. 183-188) and the 2015 Treatise vol. 5 index; doubtful names were checked on the page image.
+  Systematic part: PDF pp. 79-171 = printed pp. E49-E141 (Class Regulares, Class Irregulares,
+  Class Uncertain, ?Class Aphrosalpingoida, Cribricyathea, Archaeophyllida etc.).
+  Age notation in the book ("L.Cam.(Botom.)") is rendered as "Lower Cambrian (Botom.)".
+  Spelling variants listed in the book as nomina nulla / lapsus calami are not given as synonyms.
+  Uses ALL CAPS author name format for genera.
 ---
 
-Phylum ARCHAEOCYATHA Bornemann, 1884
-  Order Monocyathida Okulitch, 1935
-    Suborder Monocyathina Okulitch, 1935
-    Suborder Globosocyathina Okuneva, 1969
-    Suborder Capsulocyathina Zhuravleva, 1964
-  Order Putapacyathida Vologdin, 1962
-    Suborder Dokidocyathina Vologdin, 1957
-    Superfamily Erbocyathacea Vologdin & Zhuravleva, 1956
-    Superfamily Pretiosocyathacea Rozanov, 1969
-    Superfamily Hupecyathellacea Rozanov, 1969
-    Superfamily Bosceculcyathacea Krasnopeeva, 1959
-    Superfamily Tumulocyathacea Krasnopeeva, 1953
-    Superfamily Annulocyathacea Krasnopeeva, 1953
-    Superfamily Sigmocyathacea Krasnopeeva, 1953
-    Superfamily Tercyathacea Vologdin, 1937
-    Suborder Nochoroicyathina Zhuravleva, 1956
-    Superfamily Nochoroicyathacea Zhuravleva, 1956
-    Superfamily Kordecyathacea Missarzhevskiy, 1961
-    Superfamily Lenocyathacea Zhuravleva, 1956
-    Superfamily Fansycyathacea Korshunov & Rozanov, 1969
-    Superfamily Piamaecyathacea Zhuravleva, 1960
-    Suborder Coscinocyathina Zhuravleva, 1955
-    Superfamily Coscinocyathacea Taylor, 1910
-    Superfamily Clathricoscinacea Rozanov, 1964
-    Superfamily Anaptyctocyathacea Debrenne, 1970
-    Superfamily Alataucyathacea Zhuravleva, 1955
-    Superfamily Rozanovicyathacea Korshunov, 1969
-    Superfamily Mrassucyathacea Vologdin, 1960
-  Order Thalassocyathida Vologdin, 1962
-  Order Archaeocyathida Okulitch, 1935
-    Suborder Archaeocyathina Okulitch, 1935
-    Suborder Archaeosyconina Zhuravleva, 1950
-  Order Syringocnemidida Okulitch, 1935
-  Order Kazakhstanicyathida Konyushkov, 1967
-  Order Aphrosalpingida Myagkova, 1955
-  Order Palaeoschadida Myagkova, 1955
-  Order Conoidocyathida Vologdin, 1964
-  Order Cribricyathida Vologdin, 1964
-  Order Vologdinophyllida Radugin, 1964
-    Superfamily Vologdinophyllacea Radugin, 1964
-    Superfamily Akademiophyllacea Radugin, 1964
-  Order Archaeophyllida Okulitch, 1943
-Phylum ARCHAEOCYATHA Bornemann, 1884
-  Archaeocyathinae TAYLOR, 1910
-  Cyathospongia OKULITCH, 1935
-  Archaeocyathi R. BEDFORD & W. R. BEDFORD, 1936
-  Archaeocyatha VOLOGOIN, 1937
-  Pleospongia OKULITCH, 1943
-  Archaeocyathi KRASNOPEEVA, 1955
-  Euarchacocyathi ZHURAVLEVA, 1960 | | LCAM
 Class REGULARES Vologdin, 1937
-  Regularia VOLOGDIN, 1937
-  Monocyatha OKULITCH, 1943
-  Septoidea KRASNOPEEVA, 1953
-  Monocyathea OKULITCH, 1955
-  Monocyatha OKULITCH, 1943
   Order MONOCYATHIDA Okulitch, 1935
-    Monocyathina OKULITCH, 1935 | | LCAM
-    Archaeolynthida ZHURAVLEVA, 1957 | | LCAM
     Suborder MONOCYATHINA Okulitch, 1935
-      Monocyathina OKULITCH, 1935 | | LCAM
-    Family MONOCYATHIDAE Bedford & Bedford, 1934
-      Rhabdocnemidae OKULITCH, 1943
-      Rhabdocyathidae VOLOGDIN, 1931 | | LCAM
-      Archaeolynthidae ZHURAVLEVA, 1949 [*Monoeyathus porosus R. BEDFORD & W. R. BEDFORD] | | LCAM
-      Rhabdocyathellidae ZHURAVLEVA, 1963 [*Monoeyathus porosus R. BEDFORD & W. R. BEDFORD] | | LCAM
-      Archaeolynthus TAYLOR, 1910 [*Monoeyathus porosus R. BEDFORD & W. R. BEDFORD]
-      Monoeyathus R. BEDFORD & W. R. BEDFORD, 1934
-      Rhabdoenema OKULITCH, 1937
-      Rhabdoeyathus VON TOLL, 1899
-      Rhabdoeyathella VOLOGDIN, 1937
-      Rhabdolynthus ZHURAVLEVA, 1960 [*R. eonieus] | | LCAM
-    Family TUMULIOLYNTHIDAE Rozanov, 1966
-      Tumuliolynthus ZHURAVLEVA, 1963 [*Rhabdocyathus tubexternus VOLOGDIN] | | LCAM
-    Family ETHMOLYNTHIDAE Zhuravleva, 1963
-      Ethmolynthinae ZHURAVLEVA, 1963 [*E. rosanovi] | | LCAM
-      Ethmolynthus ZHURAVLEVA, 1963 [*E. rosanovi] | | LCAM
-    Family CRYPTOPOROCYATHIDAE Zhuravleva, 1960
-      Cryptoporocyathus ZHURAVLEVA, 1960 [*C. junieanensis] | | LCAM
-    Family GLOBOSOCYATHIDAE Okuneva, 1969
-      Capsolynthidae OKUNEVA, 1969 [*C. helenae] | | LCAM
+      Family MONOCYATHIDAE Bedford & Bedford, 1934
+        Archaeolynthus TAYLOR, 1910 [*Monocynthus porosus R. BEDFORD & W. R. BEDFORD, 1934, p. 2] | Lower Cambrian (low.Tommot.-low.Len.): USSR (S.Urals-Altay-Sayan-Sib.Platf.-Far East)-Mongolia-N.Afr.-Australia-Antarct | LCAM
+          = Monocyathus R. BEDFORD & W. R. BEDFORD, 1934
+        ?Rhabdolynthus ZHURAVLEVA, 1960 [*R. conicus] | Lower Cambrian (low.Botom.): USSR (central R | LCAM
+      Family TUMULIOLYNTHIDAE Rozanov, 1966
+        Tumuliolynthus ZHURAVLEVA, 1963 [*Rhabdocynthus tubexternus VOLOGDIN, 1932, 65] | Lower Cambrian (up.Tommot.-Botom.): USSR (S.Urals - Altay - Sayan - Sib.Platf. - Transbayk - Far East)-Mongolia-Australia | LCAM
+      Family ETHMOLYNTHIDAE Zhuravleva, 1963
+        Ethmolynthus ZHURAVLEVA, 1963 [*E. rosanovi] | Lower Cambrian (up.Atdaban.-Botom.): USSR (Altay-Sayan) | LCAM
+      Family CRYPTOPOROCYATHIDAE Zhuravleva, 1960
+        Cryptoporocyathus ZHURAVLEVA, 1960 [*C. junicanensis] | Lower Cambrian (low.Tommot.-low.Atdaban.): USSR (Yakutia) | LCAM
     Suborder GLOBOSOCYATHINA Okuneva, 1969
-    Family CAPSOLYNTHIDAE Okuneva, 1969
-      Globosocyathina OKUNEVA, 1969 | | LCAM
-      Globosocyathidae OKUNEVA, 1969 [*G. bel/us] | | LCAM
-      # OCR: genus name lost: Ko YUSHKOV, & ROZANOV, 1964 | | LCAM
-      Capsulocyathus VOLOGDIN, 1962 [*c. capstlli/er (not figured]
-    Family CAPSULOCYATHIDAE Zhuravleva, 1964
+      Family GLOBOSOCYATHIDAE Okuneva, 1969
+        Globosocyathus OKUNEVA, 1969 [*G. bellus] | Lower Cambrian (Bodom.): USSR(Far East) | LCAM
+      Family CAPSOLYNTHIDAE Okuneva, 1969
+        Capsolynthus OSADCHAYA in ZHURAVLEVA, et al., 1967 [*C. helenae] | Lower Cambrian (up.Atdaban.Bottom.): USSR(Tuva) | LCAM
     Suborder CAPSULOCYATHINA Zhuravleva, 1964
-      Rhabdocyathella VOLOGDIN, 1937
-    Family FRANSUASAECYATHIDAE Debrenne, 1964
-      Fransuasaecyathidae DEBRENNE, 1964 [*F. subtumulatus] | | LCAM
-      Fransuasaecyathus ZHURAVLEVA, 1960 [*F. subtumulatus] | | LCAM
-    Family URALOCYATHELLIDAE Zhuravleva, 1964
-      Uralocyathellidae ZHURAVLEVA, 1964 [*U.] | | LCAM
-      Uralocyathella ZHURAVLEVA in ZHURAVLEVA, KRAS- NOPEEVA, & CHERNYSHEVA, 1960 [*U. repinae] | | LCAM
-    Family URALOCYATHIDAE Zhuravleva in Vologdin, 1956
-      Uralocyathidae ZHURAVLEVA in VOLOGDIN, 1956 [*Coelocyathus kidr] | | LCAM
-      Vacuocyathidae VOLOGDIN, 1962 [*Coelocyathus kidr] | | LCAM
-      Vacuocyathus OKULITCH, 1950 [*Coelocyathus kidr]
-      Coelocyathus SCHLUTER, 1886 | | LCAM
-      Uralocyathus ZHURAVLEVA, 1950 | | LCAM
-      Velicyathus DEBRENNE, 1964 [*V. levillaini] | | LCAM
+      Family CAPSULOCYATHIDAE Zhuravleva, 1964
+        Capsulocyathus VOLOGDIN, 1962 | |
+      Family FRANSUASAECYATHIDAE Debrenne, 1964
+        Fransuasaecyathus ZHURAVLEVA, 1960 [*F. subtumulatus] | Lower Cambrian (Atdaban.-Botom.): USSR (S.Urals-Sayan-Sib. Platf.-Far East) | LCAM
+      Family URALOCYATHELLIDAE Zhuravleva, 1964
+        Uralocyathella ZHURAVLEVA in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960 [*U. repinae] | Lower Cambrian (Botom.): USSR (Altay-Sayan) | LCAM
+      # the book marks this rank as questionably placed: ?Family URALOCYATHIDAE
+      Family URALOCYATHIDAE Zhuravleva in Vologdin, 1956
+        Vacuocyathus OKULITCH, 1950 [*Sustayathus KDJRIJASSOUBENSIS VOLOGDIN, 1937, p. 478 (nom. nud.), 1939, p. 237] | Lower Cambrian (up. Tommot.-Botom.): USSR (S.—Urals—Transbayk.)—Mongolia—N.Afr.—Eu. (France) | LCAM
+          = Coelocyathus VOLOGDIN, 1934
+          = Uralocyathus ZHURAVLEVA, 1950
+        Velicyathus DEBRENNE, 1964 [*V. levillaini] | Lower Cambrian (Tasousekt.): N. Africa (Morocco) | LCAM
   Order PUTAPACYATHIDA Vologdin, 1962
-    Putapacyathida VOLOGDIN, 1962 | | LCAM
-    Putapacyathidae R. BEDFORD & I. BEDFORD, 1936 [*P. regularis] | | LCAM
-    Putapacyathacea DEBRENNE, 1970 [*P. regularis] | | LCAM
-    Putapacyathus R. BEDFORD & J. BEDFORD, 1936 [*P. regularis]
-    Alphacyathus R. BEDFORD & J. BEDFORD, 1939
-    Aptocyathidae KONYUSHKOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 | | LCAM
-    Aptocyathacea DEBRENNE, 1970 | | LCAM
+    Family PUTAPACYATHIDAE R. Bedford & J. Bedford, 1936
+      Putapacyathus R. BEDFORD & J. BEDFORD, 1936 [*P. regularis] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia, Antarctica, USSR (S.Urals) | LCAM
     Family APTOCYATHIDAE Konyushkov, 1964
-      Aptocyathella KONYUSHKOV in ZHURAVLEVA, KON- YUSHKOV, & ROZANOV, 1964 [*A. prima] | | LCAM
-      Chabakovicyathus KONYUSHKOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*C. tumulatus] | | LCAM
-      # OCR: genus name lost: In ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*G. lebedensis] | | LCAM
+      Aptocyathus VOLOGDIN, 1937 [*A. gordoni] | Lower Cambrian (Bottom.): USSR (S | LCAM
+      Alphacyathus R. BEDFORD & J. BEDFORD, 1939 [*Dictycocyathus annularis R. BEDFORD & W. R. BEDFORD, 1936, p. 13] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+      Aptocyathella KONYUSHKOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*A. prima] | Lower Cambrian (Botom.): USSR (Botom.) or Sayan-Far East) | LCAM
+      Chabakovicyathus KONYUSHKOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*C. tumulatus] | Lower Cambrian (up.Atdaban.-Botom.): USSR (S | LCAM
+      Galinaecyathus KONYUSHKOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*G. lebedensis] | Lower Cambrian (low.Atdaban.-Botom.): USSR (S | LCAM
     Family GERBICANICYATHIDAE Belyaeva, 1969
-      Gerbicanicyathidae BELYAEVA, 1969 [*G. emili] | | CAM
-      Gerbicanicyathus BELYAEVA, 1969 [*G. emili] | | LCAM
-      Ajacicyathina R. BEDFORD & J. BEDFORD, 1939
-      Acanthocyathina OKULITCH, 1935
-      Loculicyathina ZHURAVLEVA, 1955
-      Nochoroicyathida ZHURAVLEVA in VOLOGDIN, 1956
-      Bosceculida KRASNOPEEVA, 1960
+      Gerbicanicyathus BELYAEVA, 1969 [*G. emili] | Lower Cambrian (Botom.): USSR (Far East) | LCAM
+  Order AJACICYATHIDA R. Bedford & J. Bedford, 1939
     Suborder DOKIDOCYATHINA Vologdin, 1957
-      Acanthinocyathida R. BEDFORD & W. R. BEDFORD, 1936
-      Acanthinocyathina R. BEDFORD & W. R. BEDFORD, 1936
-      Acanthocyathina OKULITCH, 1935
-      Dokidocyathidae R. BEDFORD & W. R. BEDFORD, 1936 | | LCAM
-      Dokidocyalhacea DEBRENNE, 1970 | | LCAM
-      Dokidocyathus TAYLOR, 1910 | | LCAM
-      Incurvocyathus ROZANOV in ROZANOV & MIS- SARZHEVSKIY, 1966 [*1. voronovae] | | LCAM
-      Acanthinocyathidae R. BEDFORD & W. R. BEDFORD, 1936
-      Acamhocyathidae R. BEDFORD & W. R. BEDFORD, 1934
-      Acanthinocyathus R. BEDFORD & W. R. BEDFORD, 1936 [*Acanthocyathus apertus R. BEDFORD & W. R. BEDFORD]
-      Acanthocyathus R. BEDFORD & W. R. BEDFORD, 1934
-      Acantinocyathus ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 | | LCAM
-    Family SOANICYATHIDAE Rozanov, 1964
-      Soanicyathidae ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROUNOV, 1964 [*S. admirandus] | | LCAM
-      Soanicyathus ROZANOV in ZHURAVLEVA, KONYUSH- KOV, & ROZANOV, 1964 [*S. admirandus] | | LCAM
-      Zhuravlevaecyathus ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*Z. pulchellus] | | LCAM
-    Family KIDRJASOCYATHIDAE Rozanov, 1964
-      Kidrjasocyathus ROZANOV, 1960 [*K. uralensis] | | LCAM
-      Kidrjassocyathus ROZANOV, 1960 | | LCAM
-      Tchojacyathus ROZANOV, 1960 [*T. validus] | | LCAM
-    Family KALTATOCYATHIDAE Rozanov, 1964
-      Kahatocyathidae ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*K. kaschinae] | | LCAM
-      Kaltatocyathus ROZANOV in ZHURAVLEVA, KONYUSH- KOV, & ROZANOV, 1964 [*K. kaschinae] | | LCAM
-      Papillocyathus ROZANOV in ZHURAVLEVA, KONYUSH' KOV, & ROZANOV, 1964 [*P. vacuus] | | LCAM
-      Sekwicyathus HANDFIELD, 1971 [*S. nahanniensis] | | LCAM
-      Ajacicyathina R. BF,DFORD & J. BEDFORD, 1939
-      Boscekulcyathina KRASNOPEEVA, 1969 | | LCAM
-      Schidertycyathina KRASNOPEEVA, 1969 | | LCAM
-      Ajacicyathidae R. BEDFORD & J. BEDFORD, 1939
-      Somphocyathidae OKULJTCH, 1935
-      Archaeocyathellidae SIMON, 1939
-      Ajacicyathus R. BEDFORD & J. BEDFORD, 1939 [*Archaeocyathus ajax TAYLOR]
-      Somphocyathus TAYLOR, 1910
-      Ventriculocyathus VOLOGDIN, 1931
-      Ascocyathus VOLOGDIN, 1960
-      Sclerocyathus VOLOGDIN, 1960 | | LCAM
-      Ajacicyathellus DEBRENNE, 1959 [*A. hollardi] | | LCAM
-      Archaeocyathellus FORD, 1873
-      Dentatocyathus OKUNEVA, 1967 | | LCAM
-      Loculicyathus VOLOGOIN, 1931
-      Mikhnocyathus MASLOV, 1957
-      Zolaeyatlllls VOLOG- DIN, 1962 | | LCAM
-      Nevadacyathus OKULITCH, 1943 [*Archaeoeyathus septapol'lfs OKULITCH] | | LCAM
-      Orbiasterocyathus ZHURAVLEVA in REPINA, KHO- MENTOVSKIY, ZHURAVLEVA, & ROUNOV, 1964
-      Orbicyathus VOLOGDIN, 1937 [*0. mongolicw]
-      Pachecocyathus RINCON, 1971 [*P. cabanasi]
-      Protocyathus FORD, 1878 [*P. rarus] | | LCAM
-      Serratocyathus VOLOGDIN, 1960 [*S. eehinatus]
-      Eehinoeyathus VOLOGDIN, 1960 | | LCAM
-      Eehinoeyathus TERMIER & TERMIER, 1950 [*Arehaeoeyathus subtilis VOLOGDIN] | | LCAM
-      Subtilocyathus VOLOGDIN, 1960 [*Arehaeoeyathus subtilis VOLOGDIN] | | LCAM
-      Urcyathus VOLOGDIN, 1940 [*U. asteroides] | | LCAM
-    Family ROBUSTOCYATHIDAE Debrenne, 1964
-      Robustocyathidae DEBRENNE, 1964 [*Archaeocyathus robustus VOLOGDIN]
-      Robustocyathus ZHURAVLEVA, 1960 [*Archaeocyathus robustus VOLOGDIN]
-      Leecyathus VOLOGDIN, 1957 | | LCAM
-      Afiacyathus VORONIN, 1962 [*A. lativallum] | | LCAM
-      Carpicyathus OSADCHAYA, in ZHURAVLEVA, ZARDOROZHNAYA, OSADCHAYA, POKROVSKAYA, RODI- ONOVA, & FONIN, 1967 [*C. mystieus]
-      Gorskinocyathus VOLOGDIN, 1960 [*Arehaeoeyathus gorskinensis VOLOGDIN] | | LCAM
-      Halysicyathus DEBRENNE, 1965 [*H. multilureus] | | LCAM
-      Inessocyathus DEBRENNE, 1964 [*Arehaeoeyathus spatiosus BORNEMANN] | | LCAM
-      Rotundocyathus VOLOGDIN, 1960 | | LCAM
-      Stapicyathus OEBRENNE, 1964 [*Arehaeoeyathus stapipora TAYLOR] | | LCAM
-      Arehaeoeyathellus (Stapieyathus) OEBRENNE, 1964 [*Arehaeoeyathus stapipora TAYLOR] | | LCAM
-      Turgidocyathus VOLOGDIN, 1960 | | LCAM
-    Family TENNERICYATHIDAE Rozanov in Zhuravleva, Korshunov, & Rozanov, 1969
-      Tennericyathus ROZANOV in ZHURAVLEVA, KORSHU- NOV, & ROZANOV, 1969
-      Cadniacyathus R. BEDFORD & J. BEDFORD, 1937
-    Family ETHMOCYATHIDAE Debrenne, 1969
-      Ethmopectinidae DURENNE, 1970
-      Ethmocyathus R. BEDFORD & W. R. BEDFORD, 1934
-      Ethmopectinlls DEBRENNE, 1970 | | LCAM
-    Family COMPOSITOCYATHIDAE Zhuravleva, 1967
-      Compositocyathus ZHURAVLEVA, 1960 | | LCAM
-    Family CYCLOCYATHELLIDAE Zhuravleva, 1960
-      Cyclocyathellidae ZHURAVLEVA in KHALFIN, 1960
-      Cyclocyathellidae ZHURAVLEVA, 1959
-      Cyclocyathella VOLOGDIN MS in ZHURAVLEVA, 1960
-      Leptoeyathus VOLOGDIN, 1937
-      Leptoeyathus EDWARDS & HAIME, 1850 | | LCAM
-      Cycloeyathus SIMON, 1939
-      Cycloeyathus VOLOGDIN, 1931 | | LCAM
-      Cycloeyathus EDWARDS & HAIME, 1850 | | LCAM
-      Cycloeyathus DUNCAN & THOMPSON, 1867 | | LCAM
-      Cycloeyathella VOLOGDIN in ZHURAVLEVA, 1960 | | LCAM
-      Cyathocricus DEBRENNE, 1969 [*Archaeoeyathus traeheodentatus R. BEDFORD & W. R. BEDFORD]
-      Leptosocyathus VOLOGDIN, 1937 [*L. eurviseptum (=Leptoeyathus eurviseptatus VOLOG- .~~D' 2 j] | | LCAM
-      Gordonicyathus ZHURAVLEVA, 1959 [*Thalamocyathus gerassimovensis KRASNOPEEVA] | | LCAM
-      Gordonifungia ROZANOV in REPINA, KHOMEN- TOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 [*G. batinensis] | | LCAM
-      Hemithalamocyathus TING, 1937 [*Archaeocyathus sibiricus VON TOLL] | | LCAM
-      Svetlanocyathus MISSARZHEVSKIY & ROZANOV, 1962 [*5. primus] | | LCAM
-      Taylorcyathus VOLOGDIN, 1955 [*Cyclocyathus subtersiensis VOLOGDIN] | | LCAM
-      Tersicyathus VOLOGDIN, 1955 | | LCAM
-    Family CHANKACYATHIDAE Yakovlev, 1959
-      Chankacyathidae YAKOVLEV, 1959 [*C. stracholJi] | | LCAM
-      Chankacyathus YAKOVLEV, 1959 [*C. stracholJi] | | LCAM
-      # OCR: genus name lost: See OKUNEVA, 1969 | | LCAM
-    Family ETHMOPHYLLIDAE Okulitch, 1943
-      Ethmophyllidae OKULITCH, 1943 | | LCAM
-      Ethmophyllum MEEK, 1868 | | LCAM
-      Degeletticyathus ZHURAVLEVA in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*'Ethmophyllum? galusehkoi ZHURAVLEVA]
-      Mackenziecyathus HANDFIELD, 1971 [*'M. bukryi] | | LCAM
-      Palmericyathus HANDFIELD, 1971 | | LCAM
-      Salopicyathus VOLOGDIN, 1962 | | LCAM
-      Salopicyathus VOLOGDIN, 1958 | | LCAM
-      Zonacyathus R. BEDFORD & J. BEDFORD, 1937
-    Superfamily ERBOCYATHACEA Vologdin & Zhuravleva, 1956
-      Erbocyathidae VOLOGDIN & ZHURAVLEVA, in VOLOGDJN, 1956
-    Family ERBOCYATIIIDAE Vologdin & Zhuravleva in Vologdin, 1956
-      Erbocyathidae VOLOGDIN & ZHURAVLEVA, in VOLOGDIN, 1956
-      Polycyathidae VOLOGDIN, 1928
-      Polycyathus VOLOGDIN, 1928 [*'Polycyathus heterovallum VOLOGDIN]
-      Polycyathus DUNCAN, 1876 [*'Polycyathus heterovallum VOLOGDIN]
-      Pluralicyathus OKULITCH, 1950
-      Polycyathus VOLOGDIN, 1928
-      Krasnopeevaecyathus ROZANOV, in REPINA, KHO- MENTOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 | | LCAM
-      Krishnanicyathus VOLOGDIN, 1964
-      Neoeyatlltls VOLOGDIN, 1960
-      Schidertycyathellus KONYUSHKOV, 1967 | | LCAM
-      Tegerocyathella KONYUSHKOV, 1967 | | LCAM
-      Tegerocyathus KRASNOPEEVA, 1953 | | LCAM
-    Family SAJANOCYATHIDAE Vologdin, 1956
-      Sajanocyathidae VOLOGDIN, 1956 | | LCAM
-      Sajanoeyalhus VOLOGDIN, 1937
-      Sayanoeyatlllls VOLOGDIN, 1937
-      Sajanaeyatlllls DEBRENNE, 1964 | | LCAM
-      Leioeyathus VOLOGDIN, 1959 | | LCAM
-    Superfamily PRETIOSOCYATHACEA Rozanov, 1969
-      Ptttiosooyathacta ROZANOV, 1969 [*P. subli/is] | | LCAM
-    Family PRETIOSOCYATHIDAE Rozanov, 1969
-      Ptetiosocyathidae ROZANOV, 1969 [*P. subli/is] | | LCAM
-      Pretiosocyathus ROZANOV, in ROZANOV & MIS- SARZHEVSKIY, 1966 [*P. subli/is]
-    Family ROBERTOCYATHIDAE Rozanov, 1969
-      Robenocyathidae ROZANOV, 1969 | | LCAM
-      Robertocyathus ROZANOV, 1969 | | LCAM
-      Urcyathella ZHURAVLEVA, 1961 | | LCAM
-    Family PEREGRINICYATHIDAE Zhuravleva, 1967
-    Superfamily HUPECYATHELLACEA Rozanov, 1969
-    Family HUPECYATHELLIDAE Rozanov, 1969
-      Hupecyathellidae ROZANDV, 1969 | | LCAM
-      Bosceculida KRASNOPHVA, 1960
-      Boscekulida KRASNOPEEVA, 1969
-      Boscekulcyathina KRASNOPHVA, 1969
-      Schidenycyathina KRASNOPEEVA, 1969
-    Family BOSCECULCYATHIDAE Krasnopeeva, 1959
-      Bosceculcyathidae KRASNOPEEVA, 1959 | | LCAM
-      Bosceculcyathus KRASNOPEEVA, 1959 [*B. agyrekensis] | | LCAM
-    Family SCHIDERTYCYATHIDAE Krasnopeeva, 1969
-      Schidertycyathidae KRASNOPEEVA, 1969
-      Schidertycyathus KRASNOPEEVA, 1959 [*S. borucaevi]
-      Sehidertieyathus DEBRENNE, 1964 | | LCAM
-      Syringocyathus VOLOGDIN, 1940 [*S. aspeetabilis]
-      Syringocyathus VOLOGDIN, 1937
-    Superfamily TUMULOCYATHACEA Krasnopeeva, 1953
-      Tumulocyathidae KRASNOPEEVA, 1953 | | LCAM
-    Family TUMULOCYATHIDAE Krasnopeeva, 1953
-      Tumulocyathus VOLOGDIN, 1937 [*T. puslllialus] | | LCAM
-      Dailycyathus DEBRENNE, 1970 [*Paranacya- Ih"s margarita BEDFORD]
-      Tumulocyathellus ZHURAVLEVA, 1960 [*Tllml/locyatlllls admirabilis VOLOGDIN] | | LCAM
-    Family SANARKOCYATHIDAE Hill, new family [Sanarkocyathidae HILL, herein] [= ?Sanaricyathidae Roz· ANOV, 1969
-      Sanaricyotlws ROUNOV, 1969 | | LCAM
-      Sanarkocyathus ZHURAVLEVA, 1963
-      Sanaricyalhus ROZANOV, 1969
-    Family VOLOGDINOCYATHIDAE Yaroshevich, 1957
-      Vologdinocyathidae YAROSHEVICH, 1957 | | LCAM
-    Superfamily ANNULOCYATHACEA Krasnopeeva, 1953
-      Annulocyathidae KRASNOPHVA, 1953
-    Family ANNULOCYATHIDAE Krasnopeeva, 1953
-      Annulocyathidae KRASNOPEEVA, 1953 | | LCAM
-      Annulocyathus VOLOGDIN, 1937 | | LCAM
-      Kijacyathus ZHURAVLEVA, 1959 | | LCAM
-    Family KIJACYATHIDAE Zhuravleva, 1964
-      Annulojungia KRASNO- PEEVA, 1954 | | LCAM
-    Family GLORIOSOCYATHIDAE Rozanov, 1969
-      Gloriosocyathidae ROZANOV, 1969 | | LCAM
-      Porocyathus ZHURAVLEVA in VOLOGDIN, 1957
-      Porocyathidae ZHURAVLEVA MS in VOLOGDIN, 1957
-      Gloriosocyathus ROZANOV, 1969 | | LCAM
-      Ringifungia KORSHUNOV in ZHURAVLEVA, KORSHU- NOV & ROZANOV, 1969 | | LCAM
-      Rossocyathella ZHURAVLEVA, 1960 | | LCAM
-      Russocyathus ZHURAVLEVA, 1955 | | LCAM
-      Cordilleracyathus HANDFIELD, 1971 [*C. blussoni]
-      Squamosocyathus ZHURAVLEVA, 1960 [*S. taumatus] | | LCAM
-      Yukonocyathus HANDFIELD, 1971 [*Y. franeesi] | | LCAM
-    Superfamily SIGMOCYATHACEA Krasnopeeva, 1953
-      Sigmocyathidae KRASNOPEEVA, 1953 | | LCAM
-      Sigmocyathus R. BEDFORD & J. BEDFORD, 1936 [*Coscinoeyathus didymoteiehus TAYLOR]
-      Hemistillieidoeyathus TING, 1937 | | LCAM
-      Sygmoeyathus KRAS- NOPEEVA, 1953 | | LCAM
-    Superfamily TERCYATHACEA Vologdin, 1937
-      Tercyathidae VOLOGDIN, 1937 | | LCAM
-    Family TERCYATHIDAE Vologdin, 1937
-      Tereyathidae VOLOGDIN, 1937 [*T. duplex VOLOGDIN] | | LCAM
-      Tercyathus SIMON, 1939 [*T. duplex VOLOGDIN] | | LCAM
-      Tereyathus VOLOGDIN, 1932 | | LCAM
-      Clathricyathus SIMON, 1939 [*C. firm us VOLOGDIN]
-      Clathrieyathus VOLOG- DIN, 1932 | | LCAM
-      Clathroeyathus VOLOGDIN, 1937 | | LCAM
-      Nochoroicyathus ZHURAVLEVA, 1951 [*N. mirabilis]
-      Howellicyathus VOLOGDIN, 1962 | | LCAM
-    Superfamily NOCHOROICYATHACEA Zhuravleva, 1956
-    Family NOCHOROICYATHIDAE Zhuravleva, 1956
+      Family DOKIDOCYATHIDAE R. Bedford & W. R. Bedford, 1936
+        Dokidocyathus TAYLOR, 1910 [*D. simplicissimus] | Lower Cambrian (Tommot-Botom.): S.Australia-USSR (S | LCAM
+        Dokidocyathella ZHURAVLEVA, 1960b [*D. incognita] | Lower Cambrian (up.Tommot.-Batom.): USSR(Altay-Sayan-central R.Lena-?Far East | LCAM
+        Incurvocyathus ROZANOV in ROZANOV & MISSARZHEVSKIY, 1966 [*I. voronovae] | Lower Cambrian (Batom.): USSR(Tuva) | LCAM
+      Family ACANTHINOCYATHIDAE R. Bedford & W. R. Bedford, 1934
+        Acanthinocyathus R. BEDFORD & W. R. BEDFORD, 1936 [*Acanthocyathus apertus R. BEDFORD & W. R. BEDFORD, 1934, p. 4] | Lower Cambrian (up. Atdaban. or low.Batom.): S.Australia(Ajax) | LCAM
+      Family SOANICYATHIDAE Rozanov, 1964
+        Soanicyathus ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*S. admirandus] | Lower Cambrian (Batom.): USSR(Altay-Sayan) | LCAM
+        Zhuravlevaecyathus ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*Z. pulchellus] | Lower Cambrian (Batom.): USSR(W.Sayan) | LCAM
+      Family KIDRJASOCYATHIDAE Rozanov, 1964
+        Kidrjasocyathus ROZANOV, 1960 [*K. uralensis] | Lower Cambrian (up.Atdaban.-low.Batom.): USSR(S.Ural-E.Sayan) | LCAM
+        Tchojacyathus ROZANOV, 1960 [*T. validus] | Lower Cambrian (Atdaban.): USSR(Altay) | LCAM
+      Family KALTATOCYATHIDAE Rozanov, 1964
+        Kaltatocyathus ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*K. kaschinae] | Lower Cambrian (Atdaban.-low.Botom.): USSR (E.Sayan-Far East)-Can. (Yukon) | LCAM
+        Papillocyathus ROZANOV in ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*P. vacuus] | Lower Cambrian (up.Atdaban.-low.Botom.): USSR (Altay-Sayan) | LCAM
+        Sekwicyathus HANDFIELD, 1971 [*S. nahanniensis] | Lower Cambrian (up.Atdaban. or low.Botom.): Can.(NW.Terr.) | LCAM
+    Suborder AJACICYATHINA R. Bedford & J. Bedford, 1939
+      Superfamily AJACICYATHACEA R. Bedford & J. Bedford, 1939
+        Family AJACICYATHIDAE R. Bedford & J. Bedford, 1939
+          Ajacicyathus R. BEDFORD & J. BEDFORD, 1939 [*Archaeocyathus ajax TAYLOR, 1910, p. 118] | Lower Cambrian (low. Tommot.-Botom.): USSR (S.Urals.-Altay-Sayan.-Sib | LCAM
+            = Somphocyathus TAYLOR, 1910
+            = Ventriculocyathus VOLOGDIN, 1931
+            = Densocyathus VOLOGDIN, 1937b
+            = Ascocyathus VOLOGDIN, 1960
+            = Sclerocyathus VOLOGDIN, 1960
+          Ajacicyathellus DEBRENNE, 1959 [*A. hollardi] | Lower Cambrian (Atdaban.): N | LCAM
+          Archaeocyathellus FORD, 1873 [*Archaeocyathus? rensselaericus FORD, 1873, p. 211] | Lower Cambrian: USA (N.Y.); Lower Cambrian (Atdaban.-Botom.): USSR (Sayyan-Sib | LCAM
+          Dentatocyathus OKUNEVA, 1967 [*D. maritimus] | Lower Cambrian (Botom.): USSR (Far East) | LCAM
+          Loculocyathus VOLOGDIN, 1931 [*L. tolli (= Coscinocyathus irregularis VON TOLL, 1899, p. 44, for which it was invalid nom. nov.] | Lower Cambrian (Atdaban.-Botom.): USSR (S.Urals-Sib.Platf.-Altay-Sayan-Transbayk.-Far East)-S.Australia-N.Afr.-Can. (Yukon) | LCAM
+            = Mikhnocyathus MASLOV, 1957
+            = Mikhnocyathus MASLOV, 1957
+            ? = Zolacyathus VOLOGDIN, 1962
+          Nevadacyathus OKULITCH, 1943 [*Archaeocyathus septaporus OKULITCH, 1935, p. 101] | Lower Cambrian (Atdaban.-low.Botom.): N.Am. (Nev.)-USSR (Sib.Platf.) | LCAM
+          Orbiasterocyathus ZHURAVLEVA in REPINA, KHOMEENOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 [*O. geri] | Lower Cambrian (up.Atdaban. ): USSR (Shoria Mts.) | LCAM
+          Orbicyathus VOLODIN, 1937 | Lower Cambrian (up.Tommot-Botom.): Mongolia-USSR (S | LCAM
+          Pachecocyathus RINCON, 1971 [*P. cabanasi] | Lower Cambrian: Eu.(Spain) | LCAM
+          Protocyathus FORD, 1878 [*P. rarus] | Lower Cambrian: USA(N.Y.) | LCAM
+          Serratocyathus VOLOGDIN, 1960 [*S. echinatus] | Lower Cambrian: USSR(Tuva) | LCAM
+            = Echinocyathus VOLOGDIN, 1960
+          Subtilocyathus VOLOGDIN, 1960 [*Archaeocyathus subtilis VOLOGDIN, 1932, p. 41] | Lower Cambrian: USSR(Altay) | LCAM
+          Urcyathus VOLOGDIN, 1940 [*U. asteroides] | Lower Cambrian (Atdaban-Botom.): USSR(E.Sayan-Salai)-?Spain-?N.Afr.(Morocco) | LCAM
+        Family ROBUSTOCYATHIDAE Debrenne, 1964
+          Robustocyathus ZHURAVLEVA, 1960 [*Archaeocyathus robustus VOLOGDIN, 1937a, p. 25] | Lower Cambrian (low. Tommot-Botom.): USSR(S.URAL-Altay-Sayan-Sib | LCAM
+            ? = Septocyathus VOLOGDIN, 1937b
+            ? = Leecyathus VOLOGDIN, 1957
+          Afiacyathus VORONIN, 1962 [*A. lativallum] | Lower Cambrian (?Atdaban-Botom.): USSR (Tuva)-Mongolia-N.Afr. (Morocco)-N.Am | LCAM
+          Carpicyathus OSADCHAYA, in ZHURAVLEVA, ZARDOROZHNAVA, OSADCHAYA, POKROVSKAYA, RODIONOVA, & FONIN, 1967 [*C. mysticus] | Lower Cambrian (up. Botom.): USSR(Tuva) | LCAM
+          Gorskinocyathus VOLOGDIN, 1960 [*Archaeocyathus gorskineis VOLOGDIN, 1940b, p. 60] | Lower Cambrian: USSR(Salai) | LCAM
+          Halysicyathus DEBRENNE, 1965 [*H. multifurcus] | Lower Cambrian (up. Atdaban.): N | LCAM
+          Inessocyathus DEBRENNE, 1964 [*Archaeocyathus spatiozus BORNEWMANN, 1887, p. 59] | Lower Cambrian (Atdaban.-Botom.): Eu.(Sardinia-Spain)-USSR (Altay-Sayan)-Mongolia-N.Afr. (Morocco)-Antarct.-N.Am.(Nev.) | LCAM
+          Plicocyathus VOLOGDIN, 1960 [*P. krassnyi, OD] | Lower Cambrian: USSR (Far East) | LCAM
+          ?Rugocyathus VOLOGDIN, 1962b [*R. ventus, M] | Lower Cambrian (Botom.): USSR (Sayan) | LCAM
+          Rotundocyathus VOLOGDIN, 1960 [*R. rotaceus, OD] | Lower Cambrian: USSR (Altay) | LCAM
+          Sibirecyathus VOLOGDIN, 1937 [*S. naletovi, M] | Lower Cambrian (?up.Tommot.-up.Botom.): USSR (Altay-Sayan-Sib.Plat.-Mongolia-Eu.(France [Mont.Noire]-Sardinia)-N.Afr.-N.Am.(Can.)) | LCAM
+          Stapicyathus DEBRENNJ, 1964 | Lower Cambrian (up. Atdaban. or low.Botom.): S.Australia-Antarct | LCAM
+          Turgidocyathus VOLOGDIN, 1960 [*T. ippolitovensis, OD] | Lower Cambrian (Botom.): USSR (W.Sayan) | LCAM
+        Family TENNERICYATHIDAE Rozanov in Zhuravleva, Korshunov, & Rozanov, 1969
+          Tennericyathus ROZANOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*T. malycanicus] | Lower Cambrian (Atdaban.): USSR(Sib.Platf.-Altay-Sayan) | LCAM
+          Cadniacyathus R. BEDFORD & J. BEDFORD, 1937 [*C. asperatus] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+        Family ETHMOCYATHIDAE Debrenne, 1969
+          Ethmocyathus R. BEDFORD & W. R. BEDFORD, 1934 [*E. lineatus] | Lower Cambrian (up.Atdaban. or low. Botom.): S.Australia (Ajax Mine) | LCAM
+          Denaecyathus ZHURAVLEVA in ZHURAVLEVA, ZADOROZHNAJA, OSADCHAYA, POKROVSKAYA, RODIONOVA, & FONIN, 1967 [*D. biporus] | Lower Cambrian (Botom.): USSR(Tuva)-Mongolia | LCAM
+        Family COMPOSITOCYATHIDAE Zhuravleva, 1967
+          Compositocyathus ZHURAVLEVA, 1960 [*Thalamocyathus muchattensis ZHURAVLEVA in ZHURAVLEVA, & ZELENOV, 1955, p. 71] | Lower Cambrian (up.Tommot.-Botom.): USSR(Altay-Sayan.Sib | LCAM
+          ?Leptosocyathus VOLOGDIN, 1937 | Lower Cambrian (up. Tommot.-Botom.): USSR (S.Urals-Altay-Sayan-Sib | LCAM
+        Family CYCLOCYATHELLIDAE Zhuravleva, 1960
+          Cyclocyathella VOLOGDIN in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHCHEVA in KHALFIN, 1960 | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan) | LCAM
+            = Cyclocyathus yakovlevi VOLOGDIN, 1931
+            = Cyclocyathus SIMON, 1939
+            = Cyclocyathus VOLEDIN, 1931
+          Cyathocricus DEBRENNE, 1969 | |
+            = Archaeocyathus tracheodentatus R. BEDFORD & W. R. BEDFORD, 1934
+            = Cricopectinus DEBRENNE, 1970
+          Gordonicyathus ZHURAVLEVA, 1959 [*Thalamocyathus gerassimovensis KRASNOPEEVA, 1955, p. 95] | |
+          Gordonifungia ROZANOV IN REPINA, KHOMENOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 [*G. batinensis] | Lower Cambrian (up.Atdaban., Kamesh'ki): USSR(Sayan) | LCAM
+          Hemithalamocyathus TING, 1937 [*Archaeocyathus sibiricus VON TOLL, 1899, p. 40] | Lower Cambrian (up.Atdaban.): USSR (Sayan) | LCAM
+          Svetlanocyathus MISSARZHEVSKIY & ROZANOV, 1962 [*S. primus] | Lower Cambrian (Botom.): USSR(Tuva) | LCAM
+          Taylorcyathus VOLOGDIN, 1955 [*Cyclocyathus subtiensisensis VOLOGDIN, 1940, p. 63] | |
+          Tersicyathus VOLOGDIN, 1955 [*Cyclocy-] | |
+        Family CHANKACYATHIDAE Yakovlev, 1959
+          Chankacyathus YAKOVLEV, 1959 [*C. strachovi] | |
+        Family ETHMOPHYLLIDAE Okulitch, 1943
+          Ethmophyllum MEEK, 1868 [*E. whitneyi] | Lower Cambrian(Atdaban.)-Middle Cambrian (low.Amg.): N | LCAM-MCAM
+          ?Degeletticyathus ZHURAVLEVA, in ZHURAVLEVA, KORSHUNOV, & ROZHANOV, 1969 [*Ethmophyllum? galuschkoi ZHURAVLEVA, 1960, p. 169] | Lower Cambrian (Atdaban.-Botom.): USSR (Sib.Platt.) | LCAM
+          ?Mackenziecyathus HANDFIELD, 1971 [*M. bukryi] | Lower Cambrian (up.Atdaban.): Can.(Yukon) | LCAM
+          ?Palmericyathus HANDFIELD, 1971 [*Ethmophyllum lineatum GREGGS, 1959, p. 66] | Lower Cambrian (up.Atdaban. or low.Botom.): Can.(B.C.-NW.Terr.), FIG. 44,1. *P. lineatus (GREGGS), NW.Terr.; 1a, transv. sec., x4; 1b, long. sec., x5 (Handfield, 1971) | LCAM
+          ?Salopicyathus VOLOGDIN, 1962 [*S. complanatoporus] | Lower Cambrian: USSR (Transbayk.) | LCAM
+          ?Zonacyathus R. BEDFORD & J. BEDFORD, 1937 [*Archaeocyathus retevullum R. BEDFORD & W. R. BEDFORD, 1934, p. 2] | Lower Cambrian (up.Atdaban.-low.Botom.): S.Australia-USSR (Altay-Sayan)-Mongolia-Can.(Yukon-NW.Terr.-B.C.) | LCAM
+      Superfamily ERBOCYATHACEA Vologdin & Zhuravleva, 1956
+        Family ERBOCYATHIDAE Vologdin & Zhuravleva in Vologdin, 1956
+          Erbocyathus ZHURAVLEVA, 1950a [*Polycyathus heterovallum VOLOGDIN, 1928, p. 32] | Lower Cambrian (L.): USSR (Altay-Sayan-Sib | LCAM
+            = Pluralicyathus OKULITCH, 1950
+          Krasnopeevaecyathus ROZHANOV, in REPINA, KHO-MENTOVSKIY, ZHURAVLEVA, & ROZHANOV, 1964 [*K. tyrgaensis] | Lower Cambrian (Botom.): USSR (Altay) | LCAM
+          ?Krishnanicyathus VOLOGDIN, 1964 [*K. elegans] | Lower Cambrian (Botom.): USSR (Sayan) | LCAM
+          Ladaecyathus ZHURAVLEVA, 1960a [*Tegerocyathus limbatus ZHURAVLEVA, 1955, p. 46] | Lower Cambrian (Attaban-Botom.): USSR (Altay-Sayan-Sib.Platt.-Far East)-Can. (Yukon)-Antarctic | LCAM
+            ? = Neocyathus VOLOGDIN, 1960
+          Schidertycyathellus KONYUSHKOV, 1967 [*S. borucae] | Lower Cambrian-base Middle Cambrian: USSR (Kazakhstan) | LCAM-MCAM
+          Tegerocyathella KONYUSHKOV, 1967 [*T. borovikovi] | Lower Cambrian-base Middle Cambrian: USSR (Kazakhstan) | LCAM-MCAM
+          Tegerocyathus KRASNOPEEVA, 1953 [*T. edelsteini (= Ethmophyllum edelsteini VOLOGDIN, 1931, p. 47, fide ZHURAVLEVA, 1960, p. 193)] | Lower Cambrian (Botom.-Len.): USSR (Altay-Sayan-Sib.Platt.).— [KRASNOPEEVA (1953b, p. 52, 56) cited Tegerocyathus as a new genus, but mentioned and illustrated only two (new) species, T. poiaechini (cited as gen. et. sp. nov.) and T. tannu-ola | LCAM
+        # the book marks this rank as questionably placed: ?Family SAJANOCYATHIDAE
+        Family SAJANOCYATHIDAE Vologdin, 1956
+          Sajanocyathus VOLOGDIN, 1940b [*S. ussowi] | Lower Cambrian (Botom.-low. Len., USSR (Altay-Sayan) | LCAM
+            ? = Leiocyathus VOLOGDIN, 1959
+          Serligocyathus VOLOGDIN, 1959 [*S. lukashevi] | Lower Cambrian: USSR (Tuva) | LCAM
+      Superfamily PRETIOSOCYATHACEA Rozanov, 1969
+        Family PRETIOSOCYATHIDAE Rozanov, 1969
+          Pretiosocyathus ROZANOV, in ROZANOV & MISSARZHEVSKIY, 1966 [*P. subtilis] | Lower Cambrian (up. Atdaban.): USSR (Kuznetsk Alatau) | LCAM
+        Family ROBERTOCYATHIDAE Rozanov, 1969
+          Robertocyathus ROZANOV, 1969 [*R. polaris] | Lower Cambrian (Atdaban.-Botom.): USSR (Sib.Platf.-Altay-Sayan) | LCAM
+        Family PEREGRINICYATHIDAE Zhuravleva, 1967
+          Peregrinicyathus ZHURAVLEVA IN ZHURAVLEVA, ZADOROZHNAYA, et al., 1967 [*P. dorotheae] | Lower Cambrian (Botom.): USSR (Tuva) | LCAM
+          Urcyathella ZHURAVLEVA, 1961 [*U. tercياتoides] | |
+      Superfamily HUPECYATHELLACEA Rozanov, 1969
+        Family HUPECYATHELLIDAE Rozanov, 1969
+          Hupecyathellus ROZANOV, IN DATZENKO, ZHURAVLEVA, et al., 1968 [*H. schuberti] | Lower Cambrian (Botom.): USSR (NW. Sib.Platf.) | LCAM
+      Superfamily BOSCECULCYATHACEA Krasnopeeva, 1959
+        Family BOSCECULCYATHIDAE Krasnopeeva, 1959
+          Bosceculcyathus KRASNOPEEVA, 1959 [*B. agyrekensis] | Lower Cambrian(Botom., or ?Len.,) or ?base Middle Cambrian: USSR (Kazakh) | LCAM-MCAM
+        Family SCHIDERTYCYATHIDAE Krasnopeeva, 1969
+          Schidertycyathus KRASNOPEEVA, 1959 [*S. borucae] | ?Lower Cambrian: USSR(Mt.Agyrek, Kazakhstan) | LCAM
+          ?Syringocyathus VOLOGDIN, 1940 [*S. aspectabilis] | Lower Cambrian (Botom.-up.Len., or ?base Middle Cambrian): USSR(Altay-Sayan-Kazakh).—?Antarct.—?Can | LCAM-MCAM
+      Superfamily TUMULOCYATHACEA Krasnopeeva, 1953
+        Family TUMULOCYATHIDAE Krasnopeeva, 1953
+          Tumulocyathus VOLOGDIN, 1937 [*T. pustulatus] | Lower Cambrian (up.Tommot.-Botom.): USSR (Altay-Sayan-Transbayk.-Far East)-Mongolia?Antarc.-N.Afr.(Morocco) | LCAM
+          Dailycyathus DEBBRENNE, 1970 [*Paranacyathus margarita BEDFORD, & J. BEDFORD, 1937, p. 34] | Lower Cambrian (up.Atdaban. or low.Botom.): S | LCAM
+          Tumulocyathellus ZHURAVLEVA, 1960 [*Tumulocyathus admirabilis VOLOGDIN, 1940b, p. 72] | Lower Cambrian (up.Tommot.-Botom.): USSR (Altay-Sayan-Transbayk.-Sib Platf.-?Far East) | LCAM
+        Family SANARKOCYATHIDAE Hill, new family
+          Sanarkocyathus ZHURAVLEVA, 1963 [*S. mampaevii] | Lower Cambrian (Botom.): USSR (S.Urals) | LCAM
+        Family VOLOGDINOCYATHIDAE Yaroshevich, 1957
+          Vologdinocyathus YAROSHEVICH, 1957 [*V. erbiensis] | Lower Cambrian (up.Atdaban.-up.Len.): USSR (Altay-Sayan-Far East) | LCAM
+          Gagarinicyathus ZHURAVLEVA IN DATZENKO, ZHURAVLEVA, et al., 1958 [*G. ethmophylloides] | Lower Cambrian (Atdaban.-low.Botom.): USSR (NW.Sib.Platf.) | LCAM
+      Superfamily ANNULOCYATHACEA Krasnopeeva, 1953
+        Family ANNULOCYATHIDAE Krasnopeeva, 1953
+          Annulocyathus VLOGDIN, 1937 [*A. pulcher] | Lower Cambrian (Botom.): USSR (Altay-Sayan-Transbayk.) | LCAM
+          Annulofungia KRASNOPEEVA, 1955 [*A. taylori] | Lower Cambrian (Botom.): USSR (Altay-Sayan); Lower Cambrian (with Holmia and Nevadia): N.Am. (Nev.) | LCAM
+        Family KIJACYATHIDAE Zhuravleva, 1964
+          Kijacyathus ZHURAVLEVA, 1959 [*K. chomentovskii] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan-Transbayk.) | LCAM
+            = Annulocyathella VOLOGDIN, 1962d
+        Family GLORIOSOCYATHIDAE Rozanov, 1969
+          Gloriosocyathus ROZANOV, 1969 [*G. permultus] | Lower Cambrian (Botom.): USSR (Sib.Platf.) | LCAM
+          Ringifungia KORSHUNOV in ZHURAVLEVA, KORSHUNOV & ROZANOV, 1969 [*R. vavilovi] | Lower Cambrian (Atdaban.): USSR (Sib.Platf.) | LCAM
+          Rossocyathella ZHURAVLEVA, 1960 [*R. ninaekosti] | Lower Cambrian (up.Atdaban.-Botom.): USSR (Altay-Sayan-Sib | LCAM
+          Russocyathus ZHURAVLEVA, 1955 [*R. basaichensis] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan) | LCAM
+          ?Tumulifungia ZHURAVLEVA in DATZENKO, ZHURAVLEVA, et al., 1968 [*T. datzenkoi] | Lower Cambrian (up.Atdaban.-Botom.): USSR (Sib.Platf.-Tuva-Far East) | LCAM
+        Family POROCYATHIDAE Zhuravleva, 1957
+          Porocyathus ZHURAVLEVA in VOLOGDIN, p. 206 [*Etrophicillum caveaquadratum VOLOGDIN, 1932 | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan-Sib.Platf.-Transbayk.).—Antarct.-Can.(Yukon) | LCAM
+          ?Cordilleracyathus HANDFIELD, 1971 [*C. blussoni] | Lower Cambrian (Atdaban. or Botom.): Can.(Yukon) | LCAM
+          Squamosocyathus ZHURAVLEVA, 1960 [*.S. tautomus] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan-Sib.Platf.) | LCAM
+          ?Yukonocyathus HANDFIELD, 1971 [*Y. francesi] | Lower Cambrian (?Atdaban.): Can. (Yukon) | LCAM
+      Superfamily SIGMOCYATHACEA Krasnopeeva, 1953
+        Family SIGMOCYATHIDAE Krasnopeeva, 1953
+          Sigmocyathus R. BEDFORD & J. BEDFORD, 1936 [*Coscinocyathus didymoteichus TAYLOR, 1910, p. 140] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+            = Hemistillicidocyathus TING, 1937
+      Superfamily TERCYATHACEA Vologdin, 1937
+        Family TERCYATHIDAE Vologdin, 1937
+          Tercyathus SIMON, 1939 [*T. duplex VOLOGDIN, 1932, p. 55] | Lower Cambrian (Botom.-low.Len.): USSR (Altay-Sayan) | LCAM
+          Clathricyathus SIMON, 1939 [*C. firmus VOLOGDIN, 1932] | Lower Cambrian (Botom.-low.Len.): USSR (Altay-Sayan) | LCAM
     Suborder NOCHOROICYATHINA Zhuravleva, 1956
-      Nochoroicyathidae ZHURAVLEVA in VOLOCDIN, 1956 | | LCAM
-      Trininaecyathidae DEBRENNE, 1964 | | LCAM
-      Trininaecyathus ZHURAVLEVA, 1960 [*T. macroporus] | | LCAM
-      Bronchocyathidae BEDFORD & J. BEDFORD, 1936 [*Archaeocyathus trachealis TAYLOR] | | LCAM
-      Thalamocyathidae ZHURAVLEVA, 1951 [*Archaeocyathus trachealis TAYLOR] | | LCAM
-      Thalamocyathus GORDON, 1920 [*Archaeocyathus trachealis TAYLOR]
-      Bronchocyathus R. BEDFORD & J. BEDFORD, 1936
-      Cricopectinus DEBRENNE, 1970 [*C. dentu- Ius]
-      Cyathocricus DEBRENNE, 1969 [*Bronchocyathus sigmoideus BEDFORD & J. BEDFORD] | | LCAM
-      Glaessnericyathus DEBRENNE, 1970 [*Bronchocyathus sigmoideus BEDFORD & J. BEDFORD] | | LCAM
-    Family ETHMOPECTINIDAE Debrenne, 1970
-      Elhmopectinidae DEBRENNE, 1970 [*E. walteri] | | LCAM
-      Ethmopectinus DEBRENNE, 1970 [*E. walteri]
-      Ethmocyathus R. BEDFORD & W. R. BEDFORD, 1934
-    Family FORMOSOCYATHIDAE Rozanov, 1963
-      Formosocyalhidae ROZANOV, 1963 [*F. bulynnikovi] | | LCAM
-      Heckericyathus ZHURAVLEVA, 1960 [*Ethmophyllum heckeri ZHURAVLEVA]
-    Superfamily KORDECYATHACEA Missarzhevskiy, 1961
-    Family KORDECYATHIDAE Missarzhevskiy, 1961
-      Kordecyathus MISSARZHEVSKIY, 1961 | | LCAM
-    Superfamily LENOCYATHACEA Zhuravleva, 1956
-      Lenocyathidae ZHURAVLEVA in VOLOGDIN, 1956 | | LCAM
-    Family LENOCYATHIDAE Zhuravleva, 1956
-      Lenocyathidae ZHURAVLEVA in VOLOGDIN, 1956 | | LCAM
-      Lenocyathus ZHURAVLEVA in ZHURAVLEVA & ZELENOV, 1955 [*L. IenaiclIs] | | LCAM
-      Japhanicyathus KORSHUNOV, in ZHURAVLEVA, KOR- SHUNOV, & ROZANOV, 1969 [*'. genlll'osus] | | LCAM
-    Family GEOCYATHIDAE Debrenne, 1964
-      Geocyathidae DEBRENNE, 1964 | | LCAM
-      Geocyathus ZHURAVLEVA, 1960
-    Family FALLOCYATHIDAE Rozanov, 1969
-      Fallocyathidae ROZANQV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969
-    Superfamily FANSYCYATHACEA Korshunov & Rozanov, 1969
-      Jakutocyathus ZHURAVLEVA, 1960
-      Kotuyicyathus ZHURAVLEVA, 1960
-      Fansycyathidae KORSHUNOV & ROZANOV in ZHURAVLEVA, KORSHUNOY, & ROZANOV, 1969 | | LCAM
-      Piamaecyathacea E91 & ROZANOV, 1969 [*F. dubius] | | LCAM
-    Family FANSYCYATHIDAE Korshunov & Rozanov, 1969
-      Fansycyathus KORSHUNOV & ROZANOV in ZHURA- VLEVA, KORSHUNOV, & ROZANOV, 1969 [*F. lermontolJae] | | LCAM
-    Family CARINACYATHIDAE Krasnopeeva, 1953
-      # OCR: genus name lost: See ROZANOV, 1969 [*C. loeulatus] | | LCAM
-      Carinacyathus VOLOGDIN, 1932 [*C. loeulatus] | | LCAM
-      Carinoeyathus VOLOGDIN, 1937 [*A. eyrenolJi] | | LCAM
-      Angaricyathus ZHURAVLEVA, 1965 [*A. eyrenolJi] | | LCAM
-    Superfamily PIAMAECYATHACEA Zhuravleva, 1960
-      Piamaecyathidae ZHURAVLEVA, 1960 | | LCAM
-    Family PIAMAECYATHIDAE Zhuravleva, 1960
-      Piamaecyathidae ZHURAVLEVA, 1960 [*P. sajanieus] | | LCAM
-      Piamaecyathus ZHURAVLEVA, 1960 [*P. sajanieus] | | LCAM
-      Piamaecyathellus ROZANOV in REPINA, KHOMEN- TOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 [*P. simplex] | | LCAM
-    Family BOTOMOCYATHIDAE Zhuravleva, 1955
-      Botomocyathidae ZHURAVLEVA, 1955 | | LCAM
+      Superfamily NOCHOROICYATHACEA Zhuravleva, 1956
+        Family NOCHOROICYATHIDAE Zhuravleva, 1956
+          Nochoroicyathus ZHURAVLEVA, 1951 [*N. mirabilis] | Lower Cambrian(Tommot.-Botom., rare Len.), ?Middle Cambrian (base Amg.): USSR (S.Urals-Altay-Sayan-Sib Platf.-Transbayk.-Far East) | LCAM-MCAM
+            = Howellicyathus VOLOGDIN, 1962
+          Pectenocyathus KASHINA in REPINA, KHOMENOVSKIY, ZHURAVLEVA, and ROZANOV, 1964 [*P. torgaschinicus] | Lower Cambrian (up.Atdaban.-Botom.): USSR(Altay-Sayan) | LCAM
+          Trininaecyathus ZHRURAVEVA, 1960 [*T. macroporus] | Lower Cambrian (Atdaban.-Botom.): USSR(Altay-Sayan-Sib.Platt.) | LCAM
+        Family BRONCHOCYATHIDAE R. Bedford & J. Bedford, 1936
+          Thalamocyathus GORDON, 1920 [*Archaeocyathus trachealis TAYLOR, 1910, p. 125] | Lower Cambrian (Atdaban.-Botom.): USSR(Altay-Sayan-Transbayk.).Antarct.-S | LCAM
+            = Bronchocyathus R. BEDFORD & J. BEDFORD, 1936
+          Cricopectinus DEBRENNE, 1970 [*C. dentulus] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+          Glaessnericyathus DEBRENNE, 1970 [*Bronchocyathus sigmoides BEDFORD & J. BEDFORD, 1936, p. 25] | Lower Cambrian (up.Atdaban.-low.Botom.): S.Australia | LCAM
+        Family ETHMOPECTINIDAE Debrenne, 1970
+          Ethmopectinus DEBRENNE, 1970 [*E. Walteri] | Lower Cambrian (up.Atdaban.-low.Botom.): S.Australia | LCAM
+            = Ethmocyathus R. BEDFORD & W. R. BEDFORD, 1934
+        Family FORMOSOCYATHIDAE Rozanov, 1963
+          Formosocyathus VOLOGDIN, 1937b [*F. bulynnikovi] | Lower Cambrian (up.Tommot.-Botom.): USSR(Altay-Sayan-Sib | LCAM
+          Heckericyathus ZHRUAVLEVA, 1960 [*Eithmophyllum heckeri ZHRUAVLEVA, 1955, p. 69] | Lower Cambrian (Atdaban.): USSR (Sib | LCAM
+      Superfamily KORDECYATHACEA Missarzhevskiy, 1961
+        Family KORDECYATHIDAE Missarzhevskiy, 1961
+          Kordecyathus MISSARZHEVSKIY, 1961 [*K. shiveligensis] | Lower Cambrian (?up.Atdaban.-Botom.): USSR(Tuva) | LCAM
+      Superfamily LENOCYATHACEA Zhuravleva, 1956
+        Family LENOCYATHIDAE Zhuravleva, 1956
+          Lenocyathus ZHURAVLEVA in ZHURAVLEVA & ZELENOV, 1955 [*L. lenaicus] | Lower Cambrian (Atdaban.): USSR(Sib.Platf.) | LCAM
+          Japhanicyathus KORSHUNOV, in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*J. genuerosus] | Lower Cambrian (?Atdaban.): USSR(Sib.Platf.) | LCAM
+        Family GEOCYATHIDAE Debrenne, 1964
+          Geocyathus ZHURAVLEVA, 1960 [*Thalamocyathus botomanensis ZHURAVLEVA in ZHURAVLEVA & ZELENOV, 1955, p. 71 (= T. botomaensis ZHURAVLEVA, 1960b, p. 234, nom. null.)] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan-Sib展板.-Transbayk.) | LCAM
+          Jakutocyathus ZHURAVLEVA, 1960 [*J. latini] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan-Sib心血管.) | LCAM
+          Kotuyicyathus ZHURAVLEVA, 1960 [*K. kotuyakensis] | Lower Cambrian (up. Tommot.-Botom.): USSR (Kuznetsk Alatau-Sib | LCAM
+      Superfamily FANSYCYATHACEA Korshunov & Rozanov, 1969
+        Family FALLOCYATHIDAE Rozanov, 1969
+          Fallocyathus ROZANOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*F. dubius] | Lower Cambrian (Atdaban.): USSR (Sib.Platf.) | LCAM
+        Family FANSYCYATHIDAE Korshunov & Rozanov, 1969
+          Fansycyathus KORSHUNOV & ROZANOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*F. lemmontovae] | Lower Cambrian (Atdaban.): USSR (Sib.Platf.) | LCAM
+        Family CARINACYATHIDAE Krasnopeeva, 1953
+          ?Angaricyathus ZHURAVLEVA, 1965 [*A. cyrenovi] | Lower Cambrian (low.Len.): USSR (N. Baykal uplands) | LCAM
+          Carinacyathus VOLOGDIN, 1932 [*C. loculatus] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan-Sib.Platf.) | LCAM
+      Superfamily PIAMAECYATHACEA Zhuravleva, 1960
+        Family PIAMAECYATHIDAE Zhuravleva, 1960
+          Piamaecyathus ZHURAVLEVA, 1960 [*P. sajanicus] | Lower Cambrian (Botom.): USSR (Altay-Sayan) | LCAM
+          Piamaecyathellus ROZANOV in REPINA, KHOMENTOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 [*P. simplex] | Lower Cambrian (Botom.): USSR (Altay) | LCAM
+        Family BOTOMOCYATHIDAE Zhuravleva, 1955
+          Botomocyathus ZHURAVLEVA, 1955 [*B. zelenovi] | Lower Cambrian (up.Atdaban.-Botom.): USSR (Sib.Platt.) | LCAM
     Suborder COSCINOCYATHINA Zhuravleva, 1955
-    Family COSCINOCYATHIDAE Taylor, 1910
-      Asterocyathidae VOLOCDIN, 1956
-      Erismacoscinidae DEBRENNE, 1964
-      Coscinocyathus BORNEMANN, 1884
-      # OCR: genus name lost: See DEBRENNE, 1964
-      Asterocyathellus VOLOGDIN, 1962
-    Superfamily COSCINOCYATHACEA Taylor, 1910
-      Coscinocyathidae TAYLOR, 1910 | | LCAM
-      Erismacoscinacea DEBRENNE, 1964 | | LCAM
-      Erismacoscinidae DEBRENNE, 1964 | | LCAM
-      Botomocyathus ZHURAVLEVA, 1955 | | LCAM
-      Asterocyathus VOLOGDIN, 1940 | | LCAM
-      Coscinoteichus DEBRENNE, 1964 [*C. minimiportls (=c. microporosllS DEBRENNE] | | LCAM
-      Erismacoseinus DEBRENNE, 1959 [*E. maroeanllS]
-      Geniculicyathus DEBRENNE, 1960 [*G. varius] | | LCAM
-      Pluralicoscinus DEBRENNE, 1963 [*P. alanisensis] | | LCAM
-      Retecoscinus ZHURAVLEVA, 1960 [*Coscinocyathus retetabulae VOLOGDIN] | | LCAM
-      Rozanovicoscinus DEBRENNE, 1970 [*R. fonini] | | LCAM
-    Family STILLICIDOCYATHIDAE Ting, 1937
-      Stillicidocyathidae TING, 1937 [*Coscinocya- E95 ~t ~ ~.. I a ~.... ~] | | LCAM
-      Salairocyathidae ZHURAVLEVA in VOLOGDIN, 1956 [*Coscinocya- E95 ~t ~ ~.. I a ~.... ~] | | LCAM
-      Stillicidocyathus TING, 1937 [*Coscinocya- E95 ~t ~ ~.. I a ~.... ~]
-      Salairocyathus VOLOGDIN, 1940 [*So zenko- E96 Archaeocyatha-Regulares [Coscinocyathellidae Z] | | LCAM
-      Coscinocyathellidae ZHURAVLEVA in VOLOCDIN, 1956 | | LCAM
-    Family COSCINOCYATHELLIDAE Zhuravleva, 1956
-      Coscinocyathellus VOLOGDIN, 1940 | | LCAM
-    Family AGYREKOCYATHIDAE Konyushkov, 1967
-      Agyrekocyathus KONYUSHKOV, 1967 | | LCAM
-      Tannuolacyathidae DEBRENNE, 1964 | | LCAM
-      Tannuolacyathus VOLOGDIN, 1957 | | LCAM
-    Superfamily CLATHRICOSCINACEA Rozanov, 1964
-    Family CLATHRICOSCINIDAE Rozanov, 1964
-      Clathricoscinus ZHURAVLEVA, 1955
-      Alataucyathacea E97 ZHURAVLEVA, 1955 | | LCAM
-    Superfamily ANAPTYCTOCYATHACEA Debrenne, 1970
-      Anaptyctocyathacea DEBRENNE, 1970 | | LCAM
-    Family ANAPTYCTOCYATHIDAE Debrenne, 1970
-      Anaptyctocyathidae DEBRENNE, 1970 [*Coscinoeyathus eribripora R. BEDFORD & W. R. BEDFORD] | | LCAM
-      Anaptyctocyathus DEBRENNE, 1969 [*Coscinoeyathus eribripora R. BEDFORD & W. R. BEDFORD]
-      Alataueyathus ZHURAVLEVA, 1955 [*Coscinoeyathus eribripora R. BEDFORD & W. R. BEDFORD]
-    Superfamily ALATAUCYATHACEA Zhuravleva, 1955
-      Alataucyathidae ZHURAVLEVA, 1955 | | CAM
-      Sigmocoscinacea DEBRENNE, 1970 | | CAM
-    Family ALATAUCYATHIDAE Zhuravleva, 1955
-      Alataucyathidae ZHURAVLEVA, 1955 [*A. jaroschevitsehi] | | LCAM
-      Alataucyathus ZHURAVLEVA, 1955 [*A. jaroschevitsehi] | | LCAM
-    Family ETHMOCOSCINIDAE Zhuravleva, 1957
-      Ethmocoscinidae ZHURAVLEVA in VOLOGDIN, 1957 | | LCAM
-      Tumulocoscininae ZHURAVLEVA, 1960 [*Coscinoeyathus papi] | | LCAM
-      Ethmocoscinus SIMON, 1939 [*Coscinoeyathus papillipora R. BEDFORD & W. R. BEDFORD] | | LCAM
-      Asterotumulus KASHINA in REPINA, KHOMENTOVS- KIY, ZHURAVLEVA, & ROZANOV, 1964 [*A. reeeptori] | | LCAM
-    Superfamily ROZANOVICYATHACEA Korshunov, 1969
-      Coscinoptyeha TAYLOR, 1910
-      Coscinoptyeha MEYRICK, 1881
-      Tumulocoscinus ZHURAVLEVA, 1960 | | LCAM
-      Sigmocoscinidae R. BEDFORD & J. BEDFORD, 1939
-      Sigmocoscinus R. BEDFORD & J. BEDFORD, 1936
-      Schumnyieyathus ZHURAVLEVA, 1968 | | LCAM
-      Rozanovicyathacea KORSHUNOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969
-    Family ROZANOVICYATHIDAE Korshunov, 1969
-      Rozanovicyathidae KORSHVNOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969
-      Rozanovieyathus KORSHUNOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 | | LCAM
-    Family POROCOSCINIDAE Debrenne, 1964
-      Porocoscinidae DEBRENNE, 1964 | | LCAM
-      Porocoscinus DEBRENNE, 1964
-    Superfamily MRASSUCYATHACEA Vologdin, 1960
-      Mrassucyathidae VOLOGDIN in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960
-    Family MRASSUCYATHIDAE Vologdin, 1960
-      Mrassucyathidae VOLOGDIN in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960 | | LCAM
-      Mrassocyathidae VOLOGDIN, 1956 | | LCAM
-      Mrassucyathus KRASNOPEEVA in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960
-      Mrassocyathus KRASNOPEEVA in VOLOGDIN, 1956 | | CAM
-      Mrassocyathus KRASNOPEEVA, 1960 | | CAM
-    Family KASYRICYATHIDAE Zhuravleva, 1961
-      Kasyricyathidae ZHURAVLEVA, 1961 | | LCAM
-      Kasyricyathus ZHURAVLEVA, 1961 | | LCAM
-      Orienticyathus BELYAEVA, 1969 | | LCAM
-    Family POLYCOSCINIDAE Debrenne, 1964
-      Polycoscinidae DEBRENNE, 1964 [*P. contortus]
-      Polycoscinus R. BEDFORD & J. BEDFORD, 1937 [*P. contortus]
-      Erugatocyathus DEBRENNE, 1969 [*Coscinocyathus papillatus R. BEDFORD & W. R. BEDFORD] | | LCAM
-      Tomocyathus ROZANOV, 1960 [*T. operosus] | | LCAM
-    Family CALYPTOCOSCINIDAE Debrenne, 1964
-      Calyptocoscinus DEBRENNE, 1964 | | LCAM
-  Order ARCHAEOCYATHIDA Okulitch, 1935
-    Metacyathina R. BEDFORD & W. R. BEDFORD, 1936
-    Spirocyathida ZHURAVLEVA, 1950
-    Metacyathida OKULITCH, 1955
-    Dictyocyathida VOLOGDIN, 1956
-    Bicyathida VOLOGDIN, 1956
-    Bicyathina VOLOGDIN, 1962
-    Chouberticyathida DEBRENNE, 1970
-    Archaeopharetrida DEBRENNE, 1970
-    Metaldetida DEBRENNE, 1970
-    Paracoscinida DEBRENNE, 1970
-    Bacatocyathus VOLOGDIN, 1940 [*B. kazakevici]
-    Bacatocyathus VOLOGDIN, 1940 [*B. kazakevici]
-    Cysticyathus ZHURAVLEVA, 1955 | | LCAM
-    Batschatocyathus VOLOGDIN, 1956 | | LCAM
-    Batchatocyathus ZHURAVLEVA, 1960 | | LCAM
-    Thalassocyathus VOLOGDIN, 1957 [*T. acutatus] | | LCAM
-  Order THALASSOCYATHIDA Vologdin, 1%2 Class IRREGULARES Vologdin, 1937
-    Thalassocyathida VOLOGDIN, 1962
-    Rhizacyathida ZHURAVLEVA, 1955
-    Rhizacyathus R. BEDFORD & J. BEDFORD, 1939 | | LCAM
-    Membranacyathus ROZANOV, 1960 [*M. repinae] | | LCAM
-    Anthocyathea OKULITCH, 1955
-    Anthocyatha OKULITCH, 1943
+      Superfamily COSCINOCYATHACEA Taylor, 1910
+        Family COSCINOCYATHIDAE Taylor, 1910
+          Asterocyathellus VOLOGDIN, 1962 [*A. compositus] | Lower Cambrian (?Bottom.): USSR (Salair) | LCAM
+          Asterocyathus VOLOGDIN, 1940 | Lower Cambrian (Atdaban.-Botom.): USSR (S | LCAM
+          Coscinoteichus DEBRENNE, 1964 [*C. minimiporus (= C. microporosus DEBRENNE, 1964 (expl. to pl. 26, fig. 1.2), nom. null.] | |
+          Erismacoscinus DEBRENNE, 1959 [*E. marocanus] | |
+            ? = Tuvacyathus VOLOGDIN, 1940
+            = Tuvacyathus VOLOGDIN, 1937
+          Geniculicyathus DEBRENNE, 1960 | Lower Cambrian (Atdaban.): N.Afr.(Morocco) | LCAM
+          Pluralicoscinus DEBRENNE, 1963 | Lower Cambrian: Spain(Alanis)-S.Australia | LCAM
+          Retecoscinus ZHURAVLEVA, 1960 | Lower Cambrian (mid.Tomot.-low.Botom.): USSR(Altay-Sayan-Sib.Platt.)-Eu.(France [Montagne Noire])-N.Afr.(Morocco) | LCAM
+          Rozanovicoscinus DEBRENNE, 1970 | Lower Cambrian (up.Atdaban.-low.Botom.): S.Australia | LCAM
+          Torgaschinocyathus VOLOGDIN, 1957d | Lower Cambrian (?Botom.): USSR(Sayan)-Antarct | LCAM
+        Family STILLICIDOCYATHIDAE Ting, 1937
+          Stillicidocyathus TING, 1937 [*Coscinyatha- thusaulax TAYLOR, 1910] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+          Salairocyathus VOLOGDIN, 1940 [*S. zenko- vae] | Lower Cambrian (up.Atdaban.-Btom.): USSR(Salair)-N | LCAM
+        Family COSCINOCYATHELLIDAE Zhuravleva, 1956
+          Coscinocyathellus VOLOGDIN, 1940 [*C. parvus] | Lower Cambrian (Btom.): USSR(Altay-Sayan) | LCAM
+        Family AGYREKOCYATHIDAE Konyushkov, 1967
+          Agyrekocyathus KONYUSHKOV, 1967 [*A. malovi] | Lower Cambrian-base of ?Middle Cambrian: USSR(Kazakhstan) | LCAM-MCAM
+        Family TANNUOLACYATHIDAE Debrenne, 1964
+          Tannuolacyathus VOLOGDIN, 1957 [*T. multiplex] | Lower Cambrian (low.Botom.): USSR (Tuva), N. Africa (Morocco) | LCAM
+      Superfamily CLATHRICOSCINACEA Rozanov, 1964
+        Family CLATHRICOSCINIDAE Rozanov, 1964
+          Clathricoscinus ZHURAVLEVA, 1955 [*Coscinocyathus infirmus VOLOGDIN ("1937") in Ajaciacyathida—Coscinocyathina—Anaptyctocyathacea—Alataวยathacea E97 ZHURAVLEVA, 1955, p. 627] | Lower Cambrian (Atdaban.-low.Len.): USSR (Altay-Sayan-Sib.Platt.-Transbayk.-Far East)—Mongolia | LCAM
+      Superfamily ANAPTYCTOCYATHACEA Debrenne, 1970
+        Family ANAPTYCTOCYATHIDAE Debrenne, 1970
+          Anaptyctocyathus DEBRENNE, 1969 [*Coscinocyathus cribripora R. BEDFORD & W. R. BEDFORD, 1934, p. 3] | Lower Cambrian (Atdaban.-Botom.): S.Australia-USSR (Altay-Sayan) | LCAM
+      Superfamily ALATAUCYATHACEA Zhuravleva, 1955
+        Family ALATAUCYATHIDAE Zhuravleva, 1955
+          Alataucyathus ZHURAVLEVA, 1955 [*A. jaroschevitschi] | Lower Cambrian (Atdaban.-Botom.): USSR (Altay-Sayan) | LCAM
+        Family ETHMOCOSCINIDAE Zhuravleva, 1957
+          Ethmocoscinus SIMON, 1939 [*Coscinocyathus papillipora R. BEDFORD & W. R. BEDFORD, 1934, p. 4] | Lower Cambrian (up. Atdaban. or low. Botom.): S.Australia-?Can | LCAM
+          Asterotumulus KASHINA inREPINA, KHOMENTOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 [*A. receptori] | Lower Cambrian (Atdaban.-Botom.): USSR (Sayan-Sib.Platt.) | LCAM
+          Coscinoptycta BROILI, 1915 [*Coscinocyptacta convoluta TAYLOR, 1910, p. 141] | Lower Cambrian (up. Atdaban. or low. Botom.): S.Australia-Antarct.-Eu. (?Sardinia) | LCAM
+          Tumulocoscinus ZHURAVLEVA, 1960 [*T. atdabanensis] | Lower Cambrian (Atdaban.-low. Botom.): USSR (Sib.Platf.)—N.Afr. (Morocco) | LCAM
+        Family SIGMOCOSCINIDAE R. Bedford & J. Bedford, 1939
+          Sigmocoscinus R. BEDFORD & J. BEDFORD, 1936 [*S. sigma] | Lower Cambrian (up. Atdaban. or low. Botom.): S.Australia | LCAM
+          ?Schumnyicyathus ZHURAVLEVA, 1968 [*S. validus] | |
+      Superfamily ROZANOVICYATHACEA Korshunov, 1969
+        Family ROZANOVICYATHIDAE Korshunov, 1969
+          Rozanovicyathus KORSHUNOV in ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*R. alexi] | Lower Cambrian (Botom.): USSR (Sib | LCAM
+        Family POROCOSCINIDAE Debrenne, 1964
+          Porocoscinus DEBBRENNE, 1964 [*P. flexibilis] | Lower Cambrian (up.Atdaban. or Bantom.): Eu.(Sardinia) | LCAM
+      Superfamily MRASSUCYATHACEA Vologdin, 1960
+        Family MRASSUCYATHIDAE Vologdin, 1960 [Mrossocytathidae VOLOGDIN in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960, p. 130] [=Mrossocyathidae VOLOGDIN, 1956, p. 879, nom. nud.]
+          Mrassocyathus KRASNOPEEVA in ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960 [*M. schoriensis] | Lower Cambrian (Atdaban.): USSR(Shoria Mts.) | LCAM
+        Family KASYRICYATHIDAE Zhuravleva, 1961
+          Kasyricyathus ZHURAVLEVA, 1961 [*K. schirokovae] | Lower Cambrian (Btom.): USSR(Sayan) | LCAM
+          Orienticyathus BELYAEEVA, 1969 [*O. mamontovi] | Lower Cambrian (Atdaban.): USSR(Far East) | LCAM
+        Family POLYCOSCINIDAE Debrenne, 1964
+          Polycoscinus R. BEDFORD & J. BEDFORD, 1937 [*P. contortus] | Lower Cambrian (?Botom.): S | LCAM
+          Erugatocyathus DEBRENNE, 1969 [*Coscinocyathus papillatus R. BEDFORD & W. R. BEDFORD, 1934, p. 3] | Lower Cambrian (Atdaban-low. Botom.): S | LCAM
+          Tomocyathus ROZANOV, 1960 [*T. operosus] | Lower Cambrian (Atdaban-Botom.): USSR (Altay-Sayan-Sib | LCAM
+        Family CALYPTOCOSCINIDAE Debrenne, 1964
+          Calyptocoscinus DEBRENNE, 1964 [*Coscinocyathus cornucopiae BORNEMANN, 1887, p. 63 (partim)] | Lower Cambrian (up. Atdaban.-low.?Botom.): Eu.(Sardinia) | LCAM
+          Membranacyathus ROZANOV, 1960 [*M. repinae] | Lower Cambrian (Atdaban.): USSR (Shoria Mts.) | LCAM
+Class IRREGULARES Vologdin, 1937
+  Order THALASSOCYATHIDA Vologdin, 1962
     Family BACATOCYATHIDAE Zhuravleva, 1960
-      Thalassocyathidae VOLOGDIN, 1962
+      Bacatocyathus VOLOGDIN, 1940 [*B. kazakevici] | Lower Cambrian (Tommot.-Bodom.): USSR (S | LCAM
+        = Cysticyathus ZHURAVLEVA, 1955
+      Thalassocyathus VOLOGDIN, 1957 [*T. acutatus] | Lower Cambrian (Bodom.): USSR (Sayan) | LCAM
+  Order ARCHAEOCYATHIDA Okulitch, 1935
     Suborder ARCHAEOCYATHINA Okulitch, 1935
-      Archaeocyathida ZHURAVI.EVA, 1950
-      Metaldetida DEBRENNE, 1970 | | LCAM
-      Paranacyathida DEBRENNE, 1970 | | LCAM
-    Family ARCHAEOPHARETRIDAE Debrenne, 1970
-      Archaeopharetridae DEBRENNE, 1970 | | LCAM
-      Archaeopharetrida DEBRENNE, 1970 | | LCAM
-      Archaeopharetra R. BEDFORD & W. R. BEDFORD, 1936 [*A. typiea]
-    Family BICYATHIDAE Vologdin, 1937
-      Bicyathidae VOLOGDIN, 1937 [*B. angustus] | | LCAM
-      Terektigocyathidae VOLOGDIN, 1962 [*B. angustus] | | LCAM
-      Bicyathus VOLOGDIN, 1939 [*B. angustus]
-      Potekhinoeyathus VOLOGDIN, 1957
-      Terektigoeyathus VOLOGDIN, 1962
-      Poteehinocyathus ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964
-      Tereetigoeyathus ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 | | LCAM
-    Family DICTYOCYATHIDAE Taylor, 1910
-      Dictyocyathidae TAYLOR, 1910
-      Chouberticyathida DEBRENNE, 1970
-      Dictyocyathus BORNEMANN, 1891 [*D. tenerrimus]
-      Eehinoeyathus VOLOGDIN, 1960 | | LCAM
-      Agaslrocyathus DEBRENNE, 1964
-      Chouberticyathus DEBRENNE, 1964 | | LCAM
-      Pinacocyathus R. BEDFORD & W. R. BEDFORD, 1934
-    Family PROTOPHARETRIDAE Vologdin, 1957
-      Protopharetridae VOLOGDIN, 1957 [*P. polymorpha] | | CAM
-      Volvacyathus DEBRENNE, 1960 [*V_ proteus]
-      Metacyathidae R. BEDFORD & W. R. BEDFORD, 1934
-      Cambrocyathidae OKULITCH, 1937
-      Metaldetida DEBRENNE, 1970
-      Metaldetinae DEBRENNE, 1964
-      Paranacyathida DEBRENNE, 1970
-      Paranacyathidae DE'RENNE, 1970
-      Metaldetes TAYLOR, 1910 [*M. cylindricus]
-      Metacyathus R. BEDFORD & W. R. BEDFORD, 1934
-      Bedfordcyathus VOLOGDIN, 1957
-      Ardrossacyathus R. BEDFORD & J. BEDFORD, 1937 [*A. endotheca] | | LCAM
-      Cambrocyathellus ZHURAVLEVA, 1960 [*C. tschuranicus]
-      Cambrocyathus OKULITCH, 1937 [*Archaeocyathus profundus BILLINGS] | | LCAM
-      Dendrocyathus OKULITCH & ROOTS, 1947 [*D. unexpectans] | | LCAM
-      Metafungia R. BEDFORD & W. R. BEDFORD, 1934 [*M. reticulata]
-      Metethmophyllum OKULITCH, 1943 | | LCAM
-      Okulitchicyathus ZHURAVLEVA, 1960 | | LCAM
-      Paranacyathus R. BEDFORD & J. BEDFORD, 1937 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD]
-      Paracyathus R. BEDFORD & W. R. BEDFORD, 1936 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD]
-      Paracyathus EDWARDS & HAIME, 1848 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD]
-      # OCR: genus name lost: See DEBRENNE, 1970 [*S. tenuis]
-      Spirillicyathus R. BEDFORD & J. BEDFORD, 1937 [*S. tenuis]
-      Spiralicyathus R. BEDFORD & J. BEDFORD, 1937
-    Family ARCHAEOFUNGIIDAE Vologdin, 1962
-      Bdtanacyathidac DEBRENNE, 1970 | | LCAM
-      Archaeofungia TAYLOR, 1910
-      # OCR: genus name lost: See DEBRENNE, 1970 [*B. ioniClls]
-      Beltanacyathus R. BEDFORD & J. BEDFORD, 1936 [*B. ioniClls]
-      Sigmofungidae R. BEDFORD & W. R. BEDFORD, 1936 | | LCAM
-      Sigmofungia R. BEDFORD & W. R. BEDFORD, 1936 [*S. flindersi]
-      Sygmojllngia KRASNOPEEVA, 1955
-      Sigmojllngia R. BEDFORD & W. R. BEDFORD, 1936
-      Flindersicyathidae R. BEDFORD & J. BEDFORD, 1939
-      Pycnoidocyathidae OKULITCH, 1950
-      Syringsellidae KRASNOI'EEVA, 1961
-      Pycnoidocyathus TAYLOR, 1910 [*P. synapliCIt/oms]
-      Flindersicyatlltls R. BEDFORD & J. BED- FORD, 1937
-      Spirocyathelia VOLOGDIN, 1939
-      Syringsella KRASNOPEEVA, 1961 | | LCAM
-      Copleicyathidae R. BEDFORD & J. BEDFORD, 1937 | | LCAM
-      Copleicyathus R. BEDFORD & J. BEDFORD, 1937
-    Family PRISMOCYATHIDAE Fonin, 1960
-      Prismocyathidae FONIN, 1960 | | CAM
-      Prismocyathus FONIN, 1960 | | LCAM
-    Family PROTOCYCLOCYATHIDAE Vologdin, 1956
-      Protocyclocyathus VOLOGDIN, 1955 | | LCAM
-      Fenestrocyathus HANDFIELD, 1971
-    Family ARCHAEOCYATHIDAE Hinde, 1889
-      Archaeocyathinae HINDE, 1889 | | LCAM
-      Spirocyathidae TAYLOR, 1910 | | LCAM
-      Archaeocyathus BILLINGS, 1861
-      Retecyathus SIMON, 1939
-      Retecyathus VOLOGDIN, 1932
-    Family TABELLAECYATHIDAE Fonin, 1963
-      Tabellaecyathidae FONIN, 1963
-      Tabellaecyathus FONIN, 1963
-      Cambronanus FONIN, 1963
-    Family ANTHOMORPHIDAE Okulitch, 1935
-      Anthomorphida OKULITCH, 1935 | | LCAM
-      Anthomorphina OKULITCH, 1935 [*A. margarita] | | LCAM
-      Anthomorpha BORNEMANN, 1884 [*A. margarita]
-      Araneocyathus SIMON, 1941
-      Araneocyathus VOLOGDIN, 1940
-      Araneocyathus VOLOGDIN, 1937
-      Nellicyathus FONIN in REPINA, KHOMEN- TOVSKIY, ZHURAVLEVA, & ROZANOV, 1964
-      Utukcyathus VOLOGDIN in DEBRENNE, 1964 | | LCAM
-      Tollicyathus CHERNYSHEVA, 1960 [*T. ischensis] | | LCAM
-      Voznesenskicyathus RODIONOVA in ZHURAVLEVA, ZADOROZHNAYA, OSADCHAYA, POKROVSKAYA, RODIO- NOVA, & FONIN, 1967 [*V. florens]
+      Family ARCHAEOPHARETRIDAE Debrenne, 1970
+        Archaeopharetra R. BEDFORD & W. R. BEDFORD, 1936 [*A. typica] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+      Family BICYATHIDAE Vologdin, 1937
+        Bicyathus VOLOGDIN, 1939 [*B. angustus] | Lower Cambrian (up.Tommot.-Botom.): USSR (S | LCAM
+          = Potekhinocyathus VOLOGDIN, 1957
+          = Potekhinocyathus ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964
+          = Terektigocyathus ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964
+      Family DICTYOCYATHIDAE Taylor, 1910
+        Dictyocyathus BORNEMANN, 1891 [*D. tenerrimus] | Lower Cambrian (mid.Tommot.-Botom.): Eu.(Sardinia-Spain)-N.Afr.(Morocco)-S.Australia-?Antarct.-USSR (S | LCAM
+        Agastrocyathus DEBRENNE, 1964 [*Protophyaretra gregaria DEBRENNE, 1961, p. 21] | Lower Cambrian (Atdaban.): N.Afr.(Morocco)-Eu.(Sardinia-France [Montagne Noire]) | LCAM
+        Botomacyathus RODIONOVA in ZHURAVLEVA, ZADOROZHNAIA, OSADCHAYA, POKROVSKAYA, RODIONOVA, & FONIN, 1967 [*B. astraeformis] | Lower Cambrian (Botom.): USSR (Altay-Sayan)-N.Afr.(Morocco) | LCAM
+        Chouberticyathus DEBRENNE, 1964 [*C. clattractus] | Lower Cambrian (up.Atdaban.-Botom.): N | LCAM
+      Family PROTOPHARETRIDAE Vologdin, 1957
+        Protopharetra BORNMANN, 1884 [*P. polymorpha] | Lower Cambrian (mid. Tommot.-low. Len.): Eu. (Sardinia)-N.Afr. (Morocco)-USSR (Urals-Altay-Sayan-Sib | LCAM
+        Volvacyathus DEBREUNE, 1960 [*V. proteus] | Lower Cambrian (Atdaban.): N.Afr. (Morocco)-Eu. (Spain) | LCAM
+      Family METACYATHIDAE R. Bedford & W. R. Bedford, 1934
+        Metaldetes TAYLOR, 1910 [*M. cylindricus] | Lower Cambrian (up.Atdaban--low.Botom.): S | LCAM
+          = Metacyathus R. BEDFORD & W. R. BEDFORD, 1934
+        Ardrossacyathus R. BEDFORD & J. BEDFORD, 1937 [*A. endotheca] | Lower Cambrian: S.Australia (Ardrossan) | LCAM
+        Cambrocyathellus ZHURAVLEVA, 1960 [*C. tschuranicus] | Lower Cambrian (mid.Tommot.--Atdaban.): USSR (Sib.Platf.--Far East); Lower Cambrian: Antarc | LCAM
+        Cambrocyathus OKULITCH, 1937 [*Archaocyathus profundus BILLINGS, 1865, p. 4] | Lower Cambrian: Can. (Labrador) | LCAM
+        Dendrocyathus OKULITCH & ROOTS, 1947 [*D. unexpectans] | Lower Cambrian: Can. (B.C.) | LCAM
+        Metafungia R. BEDFORD & W. R. BEDFORD, 1934 [*M. reticulata] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+        ?Metethmophyllum OKULITCH, 1943 [*Ethmophyllum meeki WALCOTT, 1889, p. 34] | Lower Cambrian (?Atdaban.): USA (Silver Peak, Nev.).--USSR | LCAM
+        Okulitchicyathus ZHURAVLEVA, 1960 [*Ajaciacythus discoformis ZHURAVLEVA, in ZHURAVLEVA & ZELENOV, 1955, p. 68] | Lower Cambrian (low.Tommot.--low.Atdaban.): USSR (Sib.Platf.--Kuznetsk Alatau) | LCAM
+        Paranacyathus R. BEDFORD & J. BEDFORD, 1937 [*Paracyathus parvus R. BEDFORD & W. R. BEDFORD, p. 17] | Lower Cambrian (mid.Tommot.--Botom.): S.Australia-USSR (Altay-Sayan-Sib | LCAM
+        ?Spirillicyathus R. BEDFORD & J. BEDFORD, 1937 [*S. tenuis] | Lower Cambrian (?Botom.): S.Australia (“Paint Mine”) | LCAM
+      Family ARCHAEOFUNGIIDAE Vologdin, 1962
+        Archaeofungia TAYLOR, 1910 [*A. aji] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+        Beltanacyathus R. BEDFORD & J. BEDFORD, 1936 [*B. ionicus] | |
+      Family SIGMOFUNGIIDAE R. Bedford & W. R. Bedford, 1936
+        Sigmofungia R. BEDFORD & W. R. BEDFORD, 1936 [*S. findersi] | Lower Cambrian (up. Atdaban. or low. Bottom.): S.Australia | LCAM
+      Family FLINDERSICYATHIDAE R. Bedford & J. Bedford, 1939
+        Pycnoidocyathus TAYLOR, 1910 | Lower Cambrian (?Atdaban.-Len.): S.Australia–Antarctica–USSR (S | LCAM
+          = Flindersicyathus R. BEDFORD & J. BEDFORD, 1937
+        Syringsella KRASNOPEEVA, 1961 [*S. ynrgensis] | Lower Cambrian (up. ?Len.): USSR (Altay–Sayan) | LCAM
+      Family COPLEICYATHIDAE R. Bedford & J. Bedford, 1937
+        Copleicyathus R. BEDFORD & J. BEDFORD, 1937 [*C. confertus] | Lower Cambrian (up. Atdaban. or low. Botom.): S.Australia (Paint Mine, Beltana) | LCAM
+      Family PRISMOCYATHIDAE Fonin, 1960
+        Prismocyathus FONIN, 1960 [*P. praesignis] | Lower Cambrian (Botom.): USSR (Altay–Sayan) | LCAM
+      Family PROTOCYCLOCYATHIDAE Vologdin, 1956
+        Protocyclocyathus VOLOGDIN, 1955 [*Cyclocyathus irregularis VOLOGDIN, 1940, p. 62] | Lower Cambrian: USSR (Salatr) | LCAM
+        Fenestrocyathus HANDFIELD, 1971 [*F. complexus] | Lower Cambrian (up. Atdaban. or low. Botom.): Can. (NW | LCAM
+      Family ARCHAEOCYATHIDAE Hinde, 1889
+        Archaeocyathus BILLINGS, 1861 [*A. atlanticus] | Lower Cambrian(Bottom.-Len.)-Middle Cambrian: Can. (Labrador)-Antarct.-Australia(S. and C.)-Eu. (Spain)-USSR (S.Urals-Altay-Sayan Transbayk.-Far East)-Mongolia-China | LCAM-MCAM
+          = Spirocyathus HINDE, 1889
+          = Retecyathus SIMON, 1939
+      Family TABELLAECYATHIDAE Fonin, 1963
+        Tabellaecyathus FONIN, 1963 [*T. totus] | Lower Cambrian (Bottom.): USSR (Sayans) | LCAM
+        Cambronanus FONIN, 1963 [*C. multicavitatus] | Lower Cambrian (Botom., USSR (Sayan)) | LCAM
+        Taeniaecyathellus ZHURAVLEVA, 1960a [*T. semenovi] | Lower Cambrian (Botom.-low. Len.): USSR (Altay-Sayan) | LCAM
+      Family ANTHOMORPHIDAE Okulitch, 1935
+        Anthomorpha BORNEMANN, 1884 [*A. margarita] | Lower Cambrian (up.Atdaban.-low.Len.): Europe (Sardinia, France [Montagne Noire]), N. Africa (Morocco), USSR (Altay-Sayan, Transbaykal, Far East), Mongolia | LCAM
+          = Araneocyathus SIMON, 1941
+          = Nellicyathus FONIN in REPINA, KHOMENTOVSKIY, ZHURAVLEVA, & ROZANOV, 1964
+          ? = Utukcyathus VOLOGDIN in DEBRENNE, 1964
+        Shiveligocyathus MISSARZHEVSKIY, 1961 | Lower Cambrian (up.Botom.): USSR (Tuva) | LCAM
+        Tollicyathus CHERNYSHEVA, 1960 | Lower Cambrian (Botom.): USSR (Altay-Tuva) | LCAM
+        Voznesenskicyathus RODIONOVA IN ZHURAVLEVA, ZADOROZHNAVA, OSADCAYA, POKROVSKAYA, RODIONOVA, & FONIN, 1967 [*V. florens] | Lower Cambrian (up. Botom.): USSR (Tuva) | LCAM
     Suborder ARCHAEOSYCONINA Zhuravleva, 1950
-      Archaeosyconiina ZHURAVLEVA, 1960
-      Archaeosyconida ZHURAVLEVA, 1950
-      Tabulacyathida VOLOGDIN, 1956
-      Tabulocyathida VOLOGDIN, 1956
-      Paracoscinida DEBRENNE, 1970
-    Family ARCHAEOSYCONIDAE Zhuravleva, 1950
-      Archaeosyconidae ZHURAVLEVA, 1950
-      Archaeosycon TAYLOR, 1910 [*ArchaeocyathtlS bi/lingsi WALCOTT] | | LCAM
-      Hupecyathus DEBRENNE, 1964 | | LCAM
-      Sphinctocyathus ZHURAVLEVA, 1960
-    Family TABULACYATHIDAE Vologdin, 1956
-      Tabulocyathidae VOLOGDIN, 1956
-      Tabulacyathus VOLOGDIN, 1932
-      Tabuloeyathtls VOLOGDIN, 1956
-      Abakanicyathus KONYUSHKOV in ZHURAVLEVA, KONYUSHKOV & ROZANOV, 1964 | | LCAM
-      Tabulacyathellus MISSARZHEVSKIY in REPINA, KHO- MENTOVSKIY, ZHURAVLEVA, & ROZANOV, 1964 | | LCAM
-      Dictyocoscinidae R. BEDFORD & W. R. BEDFORD, 1936 | | LCAM
-      Dictyocoscinus R. BEDFORD & W. R. BEDFORD, 1936 | | LCAM
-      Metacoscinidae R. BEDFORD & W. R. BEDFORD, 1936 | | LCAM
-      Paracoscinidae DEBRENNE, 1970 | | LCAM
-      Metacoscinus R. BEDFORD & W. R. BEDFORD, 1934
-      Batenevia KRASNOPEEVA, 1961 | | LCAM
-      Claruscoscinus HANDFIELD, 1971
-      Claruscyathus VOLOGDIN, 1932
-      Eucyathw VOLOGDIN, 1937
-      Coscinocyathella VOLOGDIN, 1957
-      Coscinocyathellw VOLOGDIN, 1937
-      Flindersicoscinus DEBRENNE, 1970
-      Pycnoidocyathidae OKULITCH, 1950 | | LCAM
-      Gabrielsocyathus DEBRENNE, 1964 | | LCAM
-      Paracoscinus R. BEDFORD & W. R. BEDFORD, 1936
-    Family PYCNOIDOCOSCINIDAE Debrenne, 1970
-      Pycnoidocoscinus R. BEDFORD & W. R. BEDFORD, 1936
-      Beticocyathus SIMON, 1939 [*B. betiellS] | | LCAM
-      Fragilicyathus BELYAEVA, 1969 [*F. zhuravlevae] | | LCAM
+      Family ARCHAEOSYCONIDAE Zhuravleva, 1950
+        Archaeosycon TAYLOR, 1910 [*Archaeocyathus billingsi WALCOTT, 1886, p. 29] | Lower Cambrian (up.Tommot.-up.Len.): USSR (Sib Platt.-Altay-Stayan) — N | LCAM
+        Hupecyathus DEBRENNE, 1964 [*H. sphenoides] | Lower Cambrian (Atdaban.): N | LCAM
+        Sphinctocyathus ZHURAVLEVA, 1960 [*S. (S.) oimuranicus] | Lower Cambrian (mid.Tommot.-Atdaban.): USSR (Yakutia-Altay-Sayan) | LCAM
+      Family TABULACYATHIDAE Vologdin, 1956
+        Tabulacyathus VOLOGDIN, 1932 | Lower Cambrian? (up.Atdaban.-Botom.), USSR(S.Urals-Altay-Far East.—FIG. 91,3. *T. taylori, Botom., Altay; 3a,b, transv. and long. sec., ≈6.7 (Vologdin, 1957a) | LCAM
+        Abakanicyathus KONYUSHKOV in ZHURAVLEVA, KONYUSHKOV & ROZANOV, 1964 [*A. karakinensis] | Lower Cambrian (Botom.): USSR(Sayan) | LCAM
+        Tabulacyathellus MISSARZHEVSKIY in REPINA, KHOMENTOVKIY, ZHURAVLEVA, & ROZANOV, 1964 [*T. bidzahensis] | Lower Cambrian (Atdaban.): USSR(Kuznetsk Alatau) | LCAM
+      Family DICTYOCOSCINIDAE R. Bedford & W. R. Bedford, 1936
+        Dictyocoscinus R. BEDFORD & W. R. BEDFORD, 1936 [*D. beliana] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia | LCAM
+      Family METACOSCINIDAE R. Bedford & W. R. Bedford, 1936
+        Metacoscinus R. BEDFORD & W. R. BEDFORD, 1934 [*M. reteseptatus (=“Archaecoyathus” reteseptatus TAYLOR, 1910, p. 120, see DEBRENNIE, 1970, p. 36)] | Lower Cambrian (up.Atdaban.-low.Botom.): S.Australia | LCAM
+        Batenevia KRASNOPEEVA, 1961 | Lower Cambrian (up.Len.): USSR(Kuznetsk Alatau) | LCAM
+        Claruscoscinus HANDFIELD, 1971 [*“Claruscocyathus” billingsi VOLOGDIN] | |
+        Gabrielsocyathus DEBRENNE, 1964 [*Metascinus gabrielsensis OKULITCH, 1955, p. 61] | Lower Cambrian: Can.(B.C.-Yukon) | LCAM
+        Palmericyathellus DEBRENNE, 1970 [*Sigmofungia tabularis R. BEDFORD & J. BEDFORD, 1937, p. 29] | Lower Cambrian (up. Atdaban, or low. Botom.): S | LCAM
+        Paracoscinus R. BEDFORD & W. R. BEDFORD, 1936 [*P. mirabilis] | Lower Cambrian (up. Atdaban, or low. Botom.): S | LCAM
+        Claruscyathus VOLOGDIN, 1932 [*C. cumfundus] | Lower Cambrian (Botom.-up. Len.): USSR (Altay-Sayan-Sib | LCAM
+          = Eucyathus SIMON, 1939
+          ? = Coscinocyathella VOLOGDIN, 1957
+        Flindersicoscinus DEBRENNE, 1970 [*Finderscityathus tabulatus R. BEDFORD & J. BEDFORD, 1937, p. 29] | Lower Cambrian (up | LCAM
+      Family PYCNOIDOCOSCINIDAE Debrenne, 1970
+        Pycnoidocoscinus R. BEDFORD & W. R. BEDFORD, 1936 [*P. pcynoideum*] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia-Can.(Yukon) | LCAM
   Order SYRINGOCNEMIDIDA Okulitch, 1935
     Family SYRINGOCNEMIDIDAE Taylor, 1910
-      Syringocnemina OKU- LITCH, 1935
-      Syringocnemida ZHURAVLEVA, 1950
-      Syringocnemidae TAYLOR, 1910
-      Syringocnema TAYLOR, 1910 [*5. favus]
-Class Uncertain Pseudosyringocnema HANDFIELD, 1971
-  Pseudosyringocnema HANDFIELD, 1971 | | LCAM
-  Tubocyathus VOLOCDIN, 1937 | | LCAM
-  Tubicyatlllls VOLOCDIN, 1940 | | LCAM
-  Prismocyatllus FONIN, 1960 | | LCAM
+      Syringocnema TAYLOR, 1910 [*S. javus] | |
+      ?Beticocyathus SIMON, 1939 [*B. beticus] | Lower Cambrian: Eu. (Spain) | LCAM
+      Fragilicyathus BELYAEGA, 1969 [*F. zhuravlevae] | Lower Cambrian (Botom.): USSR (Far East) | LCAM
+      Pseudosyringocnema HANDFIELD, 1971 [*P. uniporus] | Lower Cambrian (?Attaban.): Can.(Yukon) | LCAM
+      ?Tubocyathus VOLOGDIN, 1937 [*T. smolianinovae] | Lower Cambrian: Mongolia | LCAM
     Family SYRINGOCOSCINIDAE Vologdin & Yazmir, 1967
-      Syringocoscinus VOLOCDIN & YAZMIR, 1967 | | LCAM
-Class UNCERTAIN Order KAZAKHSTANICYATHIDA Konyushkov, 1967
+      Syringocoscinus VOLOGDIN & YAZMIR, 1967 [*S. angulatus] | Lower Cambrian: USSR (Transbayk.) | LCAM
+Class UNCERTAIN
+  Order KAZAKHSTANICYATHIDA Konyushkov, 1967
     Family KAZAKHSTANICYATHIDAE Konyushkov, 1967
-      Kazakhstanicyathidae KONYUSHKOV, 1967 | | LCAM
-      Kazakhstanicyathus KONYUSHKOV, 1967
-  Order UNCERTAIN Family ACANTHOPYGRIDAE Handfield, 1971
-    Acanthopyrgidae HANDFIELD, 1971
-    Vesiculoidae VOLOGDIN, 1931 [*M.yorkei] | | LCAM
-    Metaldetimorpha R. BEDFORD & J. BEDFORD, 1937 [*M.yorkei] | | LCAM
-    Nostrocyathus FONIN in VOLOGDIN & FONIN, 1966 [*N. aculeatus] | | LCAM
-    Poletaevacyathus VOLOGDIN, 1959 [*P. obrutchevi] | | LCAM
-    Rhizacyathus R. BEDFORD & J. BEDFORD, 1939 [*Protopharetra radix R. BEDFORD & J. BED- FORD] | | LCAM
-    Tersia VOLOGDIN, 1931 [*T. filiform a] | | LCAM
-    Tersiella VOLOGDIN, 1962 [*Tersia nodosa VOLOGDIN] | | LCAM
-    Usloncyathus FONIN in VOLOGDIN & FONIN, 1966 [*U. miculus] | | LCAM
-    Cavocyathus FONIN in VOLOGDIN & FONIN, 1966 [*C. pusilis] | | LCAM
-    Exocyathus R. BEDFORD & J. BEDFORD, 1937 [*E. australis] | | LCAM
-    Falsocyathus FONIN in VOLOGDIN & FONIN, 1966 [*F. vastulus] | | LCAM
-    Kameschkovia VOLOGDIN, 1957 [*K. perforata] | | LCAM
-    Kameschkovia VOLOGDIN, 1956 [*L. Order Uncertain E133 and the Poletaevacyathidae (135. VOL] | | LCAM
-    Labyrinthomorpha VOLOGDIN, 1931 [*L. Order Uncertain E133 and the Poletaevacyathidae (135. VOL]
-    Tanchocyathus VOLOGDIN, 1963 | | LCAM
-    Binatocyathus VOLOGDIN, 1963 | | LCAM
-    Tunkia R. BED- FORD & J. BEDFORD, 1936 | | LCAM
+      Kazakhstanicyathus KONYUSHKOV, 1967 [*K. fistulatus] | Lower Cambrian-?base Middle Cambrian: USSR (Kazakhstan, Mt | LCAM-MCAM
+  Order UNCERTAIN
+    Family ACANTHOPYRGIDAE Handfield, 1971
+      Acanthopyrgus HANDFIELD, 1967 [*A. yukonensis] | Lower Cambrian: N.Amer. (Yukon Terr.-Can.) | LCAM
+    Family UNCERTAIN
+      Cavocyathus FONIN in VOLOGDIN & FONIN, 1966 [*C. pusillus] | Lower Cambrian (up.Atdaban. or Botom.): USSR (Transbayk.) | LCAM
+      Exocyathus R. BEDFORD & J. BEDFORD, 1937 [*E. australis] | Lower Cambrian (Botom.): S.Australia | LCAM
+      Falsocyathus FONIN in VOLOGDIN & FONIN, 1966 [*F. vastulus] | Lower Cambrian (up.Atdaban. or Botom.): USSR (Transbayk.) | LCAM
+      Kameschkovia VOLOGDIN, 1957 [*K. perforata] | Lower Cambrian (up.-Botom.): USSR (R | LCAM
+      Labyrinthomorpha VOLOGDIN, 1931 [*L. tolli] | Lower Cambrian: USSR (Kameshki, Sayan) | LCAM
+      Metaldetimorpha R. BEDFORD & J. BEDFORD, 1937 [*M. yokkei] | Lower Cambrian (?Botom.): S | LCAM
+      Nostrocyathus FONIN in VOLOGDIN & FONIN, 1966 [*N. aculeatus] | Lower Cambrian (up.Atdaban. or Botom.): USSR (Transbayk.) | LCAM
+      Poletaevacyathus VOLOGDIN, 1959 [*P. obrutschevi] | Lower Cambrian (up.Len.): USSR (Kuznetsk Ala tau) | LCAM
+      Rhizacyathus R. BEDFORD & J. BEDFORD, 1939 [*Protaphoretra radix R. BEDFORD & J. BEDFORD, 1937, p. 28] | Lower Cambrian (up. Atdaban. or low.Botom.): S | LCAM
+      Tersia VOLOGDIN, 1931 [*T. filiformis] | Lower Cambrian: USSR (R | LCAM
+      Tersiella VOLOGDIN, 1962 [*Tersia nodosa VOLOGDIN, 1940a, p. 33] | Lower Cambrian: Mongolia (Tayshiri-ula Range) | LCAM
+      Usloncyathus FONIN in VOLOGDIN & FONIN, 1966 [*U. miculus] | Lower Cambrian (up.Atdaban. or Botom.): USSR (Transbayk.) | LCAM
+    Family UNCERTAIN
 Class APHROSALPINGOIDA Myagkova, 1955
-  Aphrosalpingoida MYAGKOVA, 1955
-  Aphrosalpingidea VOLOGDIN & MYAGKOVA, 1962 [*A. text]
   Order APHROSALPINGIDA Myagkova, 1955
-    Aphrosalpingiformes MYAGKOVA, 1955 [*A. textilis]
     Family APHROSALPINGIDAE Myagkova, 1955
-      Aphrosalpinx MYAGKOVA, 1955 [*A. textilis] | | USIL
+      Aphrosalpinx MYAGKOVA, 1955 [*A. textilis] | |
     Family NEMATOSALPINGIDAE Myagkova in Vologdin, 1956
-      Nematosalpingidae MYGAKOVA in VOLOGDIN, 1956 [*N. dichotomica] | | USIL
-      Nematosalpinx MYAGKOVA, 1955 [*N. dichotomica] | | USIL
+      Nematosalpinx MYAGKOVA, 1955 [*N. dichotomica] | |
   Order PALAEOSCHADIDA Myagkova, 1955
-    Palaeoschadiformes MYAGKOVA, 1955 [*P. crassimuralis] | | USIL
-    Family PALAEOSCHADIDAE Myagkova,1955
-      Palaeoschadidae MYAGKOVA, 1955 [*P. crassimuralis] | | USIL
-      Palaeoschada MYAGKOVA, 1955 [*P. crassimuralis] | | USIL
+    Family PALAEOSCHADIDAE Myagkova, 1955
+      Palaeoschada MYAGKOVA, 1955 [*P. crassimuralis] | |
 Class CRIBRICYATHEA Vologdin, 1961
-  Cribricyathea VOLOGDIN, 1961
-  Cribricyathea VOLOGDIN, 1964
-  Cribrocyathea VOLOGDIN, 1962
-  Cribricyathida VOLOGDIN, 1964 | | LCAM
-  Order CRIBRICYATHIDA Vologdin, 1964
-    Pubericyathus VOLOGDIN, 1964 [*P. phialiformis] | | LCAM
   Order CONOIDOCYATHIDA Vologdin, 1964
-    Conoidocyathida VOLOGDIN, 1964 [*C. artus]
     Family CONOIDOCYATHIDAE Vologdin, 1964
-      Conoidocyathidae VOLOGDIN, 1964 [*C. artus]
-      Conoidocyathus VOLOGDIN, 1964 [*C. artus] | | LCAM
-      Azyricyathus VOLOGDIN, 1964 [*A. transseptatus]
+      Conoidocyathus VOLOGDIN, 1964 [*C. artus] | Lower Cambrian (Botom.-Len.): USSR (Altay-Sayan) | LCAM
+      Azyricyathus VOLOGDIN, 1964 [*A. transeptatus] | Lower Cambrian (Len.): USSR (Kuznetsk Alatau) | LCAM
+      Pubericyathus VOLOGDIN, 1964 [*P. phialiformis] | Lower Cambrian (Botom.-Len.): USSR (Altay-Sayan) | LCAM
+  Order CRIBRICYATHIDA Vologdin, 1964
     Family CRIBRICYATHIDAE Vologdin, 1964
-      Cribticyathidae VOLOGDIN, 1964 [*C. longus] | | LCAM
-      Cribricyathus VOLOGDIN, 1964 [*C. longus] | | LCAM
-      Apocyathus VOLOGDIN, 1964 [*A. ovalis] | | LCAM
+      Cribricyathus VOLOGDIN, 1964 [*C. longus, OD] | Lower Cambrian (Botom.-Solontsov): USSR (Altay-Sayan) | LCAM
+      Apocyathus VOLOGDIN, 1964 [*A. ovalis, OD] | Lower Cambrian (Botom.): USSR (W.Sayan) | LCAM
+      Dolichocyathus VOLOGDIN, 1964a [*D. effigypatus, OD] | Lower Cambrian (Solontsov): USSR (Kuznetsk Alatau) | LCAM
+      Lagenicyathus VOLOGDIN, 1964 | Lower Cambrian (Botom.): USSR (W.Sayan) | LCAM
+      Lomatiocyathus VOLOGDIN, 1964 [*L. clathratus, OD] | Lower Cambrian (Solontsov): USSR (Altay-Sayan) | LCAM
+      Thecocyathus VOLOGDIN, 1964 [*T. tetragonus, OD] | Lower Cambrian (Botom.,np.Monok Suite): USSR (W.Sayan) | LCAM
     Family PYXIDOCYATHIDAE Vologdin, 1964
-      Pyxidocyathus VOLOGDIN, 1964 [*P. gracilis] | | LCAM
-      Pixidocyathus VOLOGDIN, 1966 | | LCAM
-      Puxidocyathus VOLOGDIN, 1966 [*L. pubescens] | | LCAM
-      Longicyathus VOLOGDIN, 1964 [*L. pubescens] | | LCAM
-      Lageniyfathus VOLOGDIN, 1964 [*L. clathratus] | | LCAM
-      Lomatiocyathus VOLOGDIN, 1964 [*L. clathratus] | | LCAM
-      Thecocyathus VOLOGDIN, 1964 [*T. tetragonus] | | LCAM
-      Thecocyathys VOLOGDIN, 1964 | | LCAM
-      Thecicyathus VOLOGDIN, 1966 | | LCAM
-      Lagenicyathus VOLOGDIN, 1964 [*L. lamellifer]
-      Peripteratocyathus VOLOGDIN, 1964 [*P. cirratus] | | LCAM
-      Radicicyathus VOLOGDIN, 1964 [*R. canaliculatus] | | LCAM
+      Pyxidocyathus VOLOGDIN, 1964 [*P. gracilis, M] | Lower Cambrian (Botom.): USSR (W.Sayan) | LCAM
+        = Pyxidocyathus VOLOGDIN, 1966
+      Longicyathus VOLOGDIN, 1964 [*L. pubescens] | Lower Cambrian (Botom.): USSR (Altay-Sayan) | LCAM
+      Peripteratocyathus VOLOGDIN, 1964 [*P. cirratus] | Lower Cambrian (Solontsov): USSR (Kuznetsk Alatau) | LCAM
+      Radicicyathus VOLOGDIN, 1964 [*R. canaliculatus] | Lower Cambrian (Solontsov): USSR (Kuznetsk Alatau) | LCAM
+      Sunicyathus VOLOGDIN, 1964 [*S. pulcher, OD] | Lower Cambrian (Botom.): USSR(W | LCAM
+      Turricyathus VOLOGDIN, 1964 [*T. procerulus, OD] | Lower Cambrian (Botom.): USSR(W | LCAM
     Family CAPILLICYATHIDAE Vologdin, 1964
-      Capillicyathidae VOLOGDIN, 1964 [*C. fimbriatus] | | LCAM
+      Capillicyathus VOLOGDIN, 1964 [*C. fimbriatus] | Lower Cambrian (Botom.): USSR(W | LCAM
   Order VOLOGDINOPHYLLIDA Radugin, 1964
-    Vologdinophylloidea RADUGIN, 1964
-    Akademiophylloidea RADUGIN, 1964
-    Pterocyathida YANKAUSKAS, 1969
-    Pterocyathidae YANKAUSKAS, 1965 | | LCAM
     Superfamily VOLOGDINOPHYLLACEA Radugin, 1964
-      Vologdinophyllidae RADUGIN, 1964 | | LCAM
-    Family LEIBAELLIDAE Yankauskas, 1965
-      Leibaellidae YANKAU'KA', 1965 [*L. elotlica] | | LCAM
-      Leibaella YANKAUSKAS, 1964 [*L. elotlica] | | LCAM
-      Coscinophylltlm RADUGIN, 1966 [*D. ttncatus] | | LCAM
-      Dubius YANKAUSKAS, 1969 [*D. ttncatus] | | LCAM
-      Ramifer YANKAUSKAS, 1965 [*R. girattts] | | LCAM
-      Cardiophyllum RADUGIN, 1964
-    Family VOLOGDINOPHYLLIDAE Radugin, 1964
-      Vologdinophyllum RADUGIN, 1962
-      Vologdinophillum YANKAUSKAS, 1965
+      Family LEIBAELLIDAE Yankauskas, 1965
+        Leibaella YANKAUSKAS, 1964 [*L. elovica] | Lower Cambrian (Aldan.): USSR(Altay-Sayan) | LCAM
+        Dubius YANKAUSKAS, 1969 [*D. uncatus] | Lower Cambrian (Aldan.): USSR(E.Sayan) | LCAM
+        Ramifer YANKAUSKAS, 1965 [*R. giratus] | Lower Cambrian (Aldan.): USSR(Altay-Sayan) | LCAM
+      Family VOLOGDINOPHYLLIDAE Rudugin, 1964
+        Vologdinophyllum RADUGIN, 1962 [*V. chachlovi, OD] | Lower Cambrian (Aldan.): USSR(Altay-Sayan) | LCAM
+        Cardiophyllum RADUGIN, 1964 [*C. kelleri, OD, but figured only] | Lower Cambrian (Aldan.): USSR (E.Sayan) | LCAM
+          = Manaella YANKAUSKAS, 1964
+        Crispus YANKAUSKAS, 1965 [*C. subdimidiatus] | Lower Cambrian (Aldan.): USSR (E.Sayan) | LCAM
+        Longaevus YANKAUSKAS, 1965 [*L. vitalis, M] | Lower Cambrian (Aldan.): USSR (E.Sayan) | LCAM
     Superfamily AKADEMIOPHYLLACEA Radugin, 1964
-      Akademiophyllidae RADUGIN, 1964
-      Pterocyathacea YANKAUSKAS, 1969
-      Manaella YANKAUSKAS, 1964 [*'C. subdimidiatus] | | LCAM
-      Crispus YANKAUSKAS, 1965 [*'C. subdimidiatus] | | LCAM
-      Longaevus YANKAUSKAS, 1965 [*'L. vitalis]
-      Achorocyathidae YANKAUSKAS, 1965 | | LCAM
-      Akademiophyllum RADUGIN, 1964 [*'E. bephylleforme] | | LCAM
-      Erphyllum RADUGIN, 1964 [*'E. bephylleforme] | | CAM
-      Arehaeobullathus YAN- KAUSKAS, 1965 | | CAM
-      Arehaeobullatus VOLOGDIN, 1966 [*'L. cuneatus] | | CAM
-      Lacerathus YANKAUSKAS, 1965 [*'L. cuneatus] | | LCAM
-      Laceratus YANKAUSKAS, 1964 [*'P. glaueus] | | LCAM
-      Pterocyathus YANKAUSKAS, 1965 [*'P. glaueus] | | LCAM
-    Family ACHOROCYATHIDAE Yankauskas, 1965
-    Family AKADEMIOPHYLLIDAE Radugin, 1964
-      Akademiophyllidae RADUGIN, 1964 | | LCAM
-      Pterocyathidae YANKAUSKAS, 1965 [*A. perbellus] | | LCAM
-      Achorocyathus YANKAUSKAS, 1965 [*A. perbellus]
-      Topolinocyathus YANKAUSKAS, 1965 [*T. popovi] | | LCAM
-Class UNCERTAIN Order ARCHAEOPHYLLIDA Okulitch, 1943
-  Archaeophyllina OKULITCH, 1943 [*A. edelsteini] | | LCAM
-  Archaeophylloidea RADUGIN, 1964 [*A. edelsteini] | | LCAM
+      Family AKADEMIOPHYLLIDAE Radugin, 1964
+        Akademiophyllum RADUGIN, 1964 [*A. conuforme, OD] | Lower Cambrian (Aldan.): USSR (R.Mana, E.Sayan) | LCAM
+        Erphyllum RADUGIN, 1964 [*E. bephylleforme] | Lower Cambrian (Aldan.): USSR (R.Mana, E.Sayan) | LCAM
+          = Archaeobullatus YANKAUSKAS, 1965
+          = Archaeobullatus VOLOGDIN, 1966
+        Lacerathus YANKAUSKAS, 1965 [*L. cuneatus] | Lower Cambrian (Aldan.): USSR (E.Sayan) | LCAM
+        Pterocyathus YANKAUSKAS, 1965 [*P. glaucus] | Lower Cambrian (Aldan.): USSR (Altay-Sayan) | LCAM
+      Family ACHOROCYATHIDAE Yankauskas, 1965
+        Achorocyathus YANKAUSKAS, 1965 [*A. perbellus, M] | Lower Cambrian (Alidan.): USSR(E.Sayan) | LCAM
+        Topolinocyathus YANKAUSKAS, 1965 [*T. popovi, M] | Lower Cambrian (Alidan.): USSR(E.Sayan) | LCAM
+Class UNCERTAIN
+  Order ARCHAEOPHYLLIDA Okulitch, 1943
     Family ARCHAEOPHYLLIDAE Vologdin, 1931
-      Archaeophyllidae VOLOGDIN, 1931 [*A. edelsteini] | | LCAM
-      Archaeophyllum SIMON, 1939 [*A. edelsteini] | | LCAM
-      Butovia VOLOGDIN, 1931 [*B. serrata] | | LCAM
-  Order UNCERTAIN Family MANACYATHIDAE Yankauskas, 1969
-    Manacyathidae YANKAUSKAUS, 1969 [*M. mikroporostlS] | | LCAM
-    Manacyathus YANKAUSKAS, 1969 [*M. mikroporostlS] | | LCAM
-Class RADIOCYATHA Debrenne, H. Termier, & (;. Termier, 1971
-  Radiocyatha DEBRENNE, H. TERMIER, & G. TERMIER, 1971 | | LCAM
-  Hetairacyathina R. BEDFORD & J. BEDFORD, 1937
-  Heterocyathina OKULITCH, 1935
-  Heterocyathidae R. BEDFORD & W. R. BEDFORD, 1934 [*Heterocyatltus minor R. BEDFORD & W]
-  Heterocyathtts R. BEDFORD & W. R. BEDFORD, 1934 [*Heterocyatltus minor R. BEDFORD & W. R. BEDFORD]
-  Heterocyathtts EDWARDS & HAIME, 1848 [*Heterocyatltus minor R. BEDFORD & W. R. BEDFORD]
-  Hetairacyathtts R. BEDFORD & J. BEDFORD, 1937 | | LCAM
-  Heterocyathus R. BEDFORD & W. R. BEDFORD, 1934 | | LCAM
-  Order UNCERTAIN Family MATTHEWCYATHIDAE Okulitch, 1943
-    Matthewcyathidae OKULITCH, 1943 [*Archaeocyathus pavonoides MATTHEW] | | MCAM
+      Archaeophyllum SIMON, 1939 [*A. edelsteinii] | ?Lower Cambrian (up.Atdaban.): USSR(Kameshki, Kuznetski Alatau) | LCAM
+      Butovia VOLOGDIN, 1931 [*B. serrata] | ?Lower Cambrian (up.Atdaban.): USSR(Kameshki, Kuznetski Alatau) | LCAM
+  Order UNCERTAIN
+    Family MANACYATHIDAE Yankauskas, 1969
+      Manacyathus YANKAUKAS, 1969 [*M. mikroporosus] | Lower Cambrian (Alidan.): USSR(E.Sayan) | LCAM
+Class RADIOCYATHA Debrenne, H. Termier, & G. Termier, 1971
+  Order HETAIRACYATHIDA R. Bedford & J. Bedford, 1937
+    Family HETAIRACYATHIDAE R. Bedford & J. Bedford, 1934
+      Radiocyathus OKULITCH, 1937 [*Heterocyathus minor R. BEDFORD & W. R. BEDFORD, 1934, p. 7] | Lower Cambrian (up.Atdaban. or low.Botom.): S.Australia(Ajax Mine, Beltana) | LCAM
+        = Hetairacyathus R. BEDFORD & J. BEDFORD, 1937
+  Order UNCERTAIN
+    Family MATTHEWCYATHIDAE Okulitch, 1943
+      Matthewcyathus OKULITCH, 1940 [*Archaeocyathus pavonoides MATTHEW, 1886, p. 29] | Middle Cambrian: Can.(N.B.) | MCAM
     Family KOROVINELLIDAE Khalfina, 1960
-      Korovinellidae KHALFINA, 1960
-      Altaicyathus VOLOGDIN, 1932 [*A. notabilis] | | LCAM
-    Family UNCERTAIN Atikokania WALCOTT, 1912
-      Atikokania WALCOTT, 1912 [*A. lawsoni] | | LCAM
-      Cambrostroma VLASOV, 1961 [*C. rossicum] | | LCAM
-      Miassocyathus FOMIN, 1963 [*M. lobanovae] | | UCAM
-      Misracyathus VOLOGDIN, 1959 [*M. vindhianus] | | LCAM
-      Orlinocyathus KRASNOPEEVA in VOLOGDIN, 1957 [*0. olgae] | | LCAM
-      Praeactinostroma KHALFINA, 1960 [*Actinostroma vologdini YAWORSKY] | | LCAM
-      Spongiosicyathus ZHURAVLEVA, 1968 [*Dictyocyathus translucidus ZHURAVLEVA]
+      Altaicyathus VOLOGDIN, 1932 [*A. notabilis] | Lower Cambrian (up.Botom.): USSR (Sayano-Altay) | LCAM
+        = Korovinella RADUGIN in KHALFINA, 1960
+    Family UNCERTAIN
+      Atikokania WALCOTT, 1912 [*A. lawsoni] | ?Precambrian (Steeprock Series): Canada | PRECAM
+      Cambrostroma VLASOV, 1961 [*C. rossicum] | Lower Cambrian (up.Botom.): USSR (Sayano-Altay) | LCAM
+      Miassocyathus FOMIN, 1963 [*M. lobanovae] | Middle Devonian: USSR (S.Urals) | MDEV
+      Misracyathus VOLOGDIN, 1959 [*M. vindhianus] | Upper Proterozoic (Vindhyan): India | PRECAM
+      Orlinocyathus KRASNOPEEVA in VOLOGDIN, 1957 [*O. olgae] | Upper Cambrian: USSR (Salair) | UCAM
+      Praeactinostroma KHALFINA, 1960 [*Actinostroma vologdini YAWORSKY, 1932, p. 613] | Lower Cambrian (up.Botom.): USSR (Sayano-Altay) | LCAM
+      Spongiosicyathus ZHURAVLEVA, 1968 [*Dictyocyathus translucidus ZHURAVLEVA, 1960, p. 275] | Lower Cambrian (up.Tommot.-low.Botom.): USSR (Sib.Platf.) | LCAM
+

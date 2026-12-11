@@ -62,3 +62,22 @@ def clean_taxon_name(name, has_explicit_rank):
         SKIPPED.append((raw, "not a single Latin word"))
         return None, False
     return name, questionable
+
+
+_REPLACEMENT_CLAUSE = re.compile(r',?\s*(\bnom\.\s*(nov|subst|correct)\b|\bpro\s+[A-Z]|\bnon\s+[A-Z])')
+_YEAR = re.compile(r'\b(1[5-9]\d\d|20\d\d)([a-z])?\b')
+
+
+def parse_authority(authority):
+    """Split 'AUTHOR, YEAR …' into (author, year).
+
+    The replacement clause of a new name is ignored, so
+    'DELAUB., 1955, nom. nov. pro Asteroderma SCHRAM., 1901' gives
+    ('DELAUB.', '1955'), not the replaced name's year. Page references after
+    the year ('CAMPBELL, 1965, p. 24') are dropped from the author.
+    """
+    s = _REPLACEMENT_CLAUSE.split(authority, maxsplit=1)[0].strip()
+    m = _YEAR.search(s)
+    if not m:
+        return s.strip(" ,"), ""
+    return s[:m.start()].strip(" ,"), m.group(0)

@@ -1,319 +1,882 @@
 ---
-reference: Selden, P.A. (ed.), 2015. Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volume 5 (Hypercalcified Porifera, continued). University of Kansas Paleontological Institute, liii + 1223 p. (combined with vol. 4)
+reference: Selden, P.A. (ed.), 2015. Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volume 5 (Hypercalcified Porifera, continued). University of Kansas Paleontological Institute, Lawrence, xliii + 1223 p. (vols. 4-5 paginated together)
 scope:
   - taxon: Stromatoporoidea
     coverage: comprehensive
+  - taxon: Pulchrilaminida
+    coverage: comprehensive
+  - taxon: Archaeocyatha
+    coverage: comprehensive
+  - taxon: Radiocyatha
+    coverage: comprehensive
+  - taxon: Cribricyatha
+    coverage: comprehensive
 notes: |
-  Covers Paleozoic Stromatoporoidea (Class Stromatoporoidea):
-  Orders Labechiida, Clathrodictyida, Actinostromatida, Stromatoporellida,
-  Syringostromatida, and related groups.
-  Authors: Webby, Kershaw, Nestor, Stearn, Stock, and others. Pages 293-760 extracted.
+  Regenerated 2026-12-11 from the PDF text layer (PaperMeister doc 3894), with the Chandra OCR
+  used only for cross-checking. Systematic part: PDF pp. 293-690 = printed pp. 707-1104
+  (Paleozoic Stromatoporoidea, Class UNCERTAIN Order Pulchrilaminida, Archaeocyatha,
+  Radiocyatha and allied taxa, Cribricyatha).
+  Excluded: archaeocyath "Nomina dubia" (PDF pp. 664-670), "Nomina nuda; taxa not
+  Archaeocyatha, Radiocyatha, or Cribricyatha" (PDF pp. 691-692), subgenera, and names
+  mentioned only in remarks.
+  Every genus name was checked against the book's index (PDF pp. 786-809).
+  Archaeocyath ages are given in the book as lower Cambrian stages (Tom., Atd., Bot., Toy.);
+  they are coded LCAM.
+  Uses ALL CAPS author name format for genera.
 ---
 
-Class STROMATOPOROIDEA
-  Order LABECHIIDA Kühn, 1927
-    Pseudostylodictyon Ozaki, 1938 [*P. posha­ nense Ozaki, 1938, p. 208, pl. 24,2]
-    Rosenellinella Yavorsky, 1967 [*R. venusta] | | SIL
+Class STROMATOPOROIDEA Nicholson & Murie, 1878
+  Order LABECHIIDA Kuhn, 1927
+    Family ROSENELLIDAE Yavorsky in Khalfina & Yavorsky, 1973
+      Rosenella NICHOLSON, 1886a [*R. macrocystis Nicholson, 1886a, p. 84, pl. 7, 12–13] | Middle Ordovician (Darriwilian)–Upper Devonian: China (Anhui, Shandong), Malaysia, Darriwilian; Australia (New South Wales, Tasmania), China, Mongolia, Russia (Gornaya Shoriya), USA (New York), Sandbian– Katian; China (Guizhou), Estonia, lower Silurian; Australia (New South Wales), Canada (Ontario), Sweden (Gotland), Russia (Tuva), Wenlock; Ukraine (Podolia), upper Silurian; Australia (northern Queensland), Lower Devonian–Middle Devonian (lower Eifelian); China (Sichuan), Russia (Urals, Kuznetsk Basin, Vaigach Island, Pay Khoy), Ukraine (Donets Basin), Vietnam, Upper Devonian | MORD-UDEV
+      Cystostroma GALLOWAY & ST. JEAN IN GALLOWAY, 1957 [*C. vermontense Galloway & St. Jean in Galloway, 1957, p. 421, pl. 31, 1, pl. 32, 1] | Middle Ordovician (Darriwilian)–Upper Devonian: USA (Vermont), Darriwilian; Australia (New South Wales, Tasmania), Canada (Ontario), Central Asia, China (Xinjiang), Estonia, Russia (Urals, Siberian platform, Tuva), USA (Tennessee, Kentucky), Sandbian–Katian; Russia (Urals), lower Silurian; Australia (northern Queensland), Russia (northeastern Siberia), Emsian; China (Sichuan), Russia (Urals, ?North Caucasus), ?Uzbekistan, Upper Devonian | MORD-UDEV
+      Forolinia NESTOR, 1964a [*Rosenella pachyphylla Nicholson, 1886c, p. 21, pl. 1, 6, 7] | lower Silurian: China (Guizhou), Estonia | LSIL
+      Priscastroma KHROMYKH, 1999a [*P. gemina Khromykh, 1999a, p. 801, fig. 1a–b, 2a–e] | Middle Ordovician (Darriwilian): Siberian platform, Russia | MORD
+      Pseudostylodictyon OZAKI, 1938 [*P. poshanense Ozaki, 1938, p. 208, pl. 24, 2] | Middle Ordovician (Darriwilian)–upper Silurian: China (Shandong), USA (Vermont, New York), Darriwilian; Australia (New South Wales, Tasmania), ?Kazakhstan, Russia (Chukotsk Peninsula, Urals), USA (Texas), Sandbian–Katian; Norway, lower Silurian; Sweden (Gotland), middle Silurian; Australia (New South Wales), China (Inner Mongolia), middle Silurian–upper Silurian | MORD-USIL
+        = Parksodictyon Bogoyavlenskaya in Bogoyavlenskaya & Lobanov, 1990
+      Rosenellinella YAVORSKY, 1967 [*R. venusta] | lower Silurian–middle Silurian: Russia (Tuva) | LSIL-SIL
     Family LABECHIIDAE Nicholson, 1879
-      Labechia Edwards & Haime, 1851 [*Monticularia conferta Lonsdale, 1839, p. 688, pl. 16,5,5a] | | MORD
-      Labechiella Yabe & Sugiyama, 1930 [*Labechia serotina Nicholson, 1886c, p. 15, pl. 2,3,4] | | ORD
-      Stratodictyon Webby, 1969 [*S. ozakii] | | UORD
-      Stromatocerium Hall, 1847 [*S. rugosum Hall, 1847, pl. 12,2]
-      Cystistroma Etheridge, 1895 [*Labechia(?) (Cystistroma) donnellii Etheridge 1895, p. 134, pl. 14,1–6] | | UORD
-      Platiferostroma Khalfina & Yavorsky, 1973 [*Stromatocerium hybridum Dong, 1964, p. 284 [294] | | UDEV
-      Cystocerium Nestor, 1976 [*C. sincerum Nestor, 1976, p. 42] | | SIL
-      Pleostylostroma Wang, 1982 [*Labechia shini­ ulanense Wang, 1978a, p. 14, pl. 2,1a–b]
-      ?Stromatodictyon Khalfina, 1972 [*S. repen­ tinium Khalfina, 1972, p. 152, pl. C-12, fig. 4-5, M] | | ORD
-      Stylostroma Gorsky, 1938 [*S. crassum] | | UORD
-      Pennastroma Dong, 1964 [*P. yangi] | | UDEV
-    Family AULACERATIDAE Kühn, 1927
-      Aulacera Plummer, 1843 [*A. plummeri Galloway & St. Jean in Galloway, 1957, p. 422]
-      Alleynodictyon Webby, 1971 [*A. nicholsoni Webby, 1971, p. 11] | | UORD
-      Cryptophragmus Raymond, 1914 [*C. anti­ quatus] | | UORD
-      Ludictyon Ozaki, 1938 [*L. vesiculatum Ozaki, 1938, p. 219, pl. 33,3a–c, pl. 34,3] | | MORD
-      Sinodictyon Yabe & Sugiyama, 1930 [*S. colum­ nare] | | MORD
-      Dermatostroma Parks, 1910 [*Stromato­ pora papillata James, 1878, p. 2] | | UORD
-      Stromatodictyon Khalfina, 1972 | | SIL
-      Clathrodictyon Nicholson & Murie, 1878 [*C. vesiculosum] | | UORD
-      Bullulodictyon Yavorsky, 1967 [*B. patokense] | | LDEV
-      Oslodictyon Mori, 1978 [*O. henningsmoeni Mori, 1978, p. 135, holotype, PMO 45420] | | SIL
-      Actinodictyon Parks, 1909 [*A. canadense Parks, 1909, p. 32] | | UORD
-      Neobeatricea Rukhin, 1938 [*Beatricea tenuitextilis Yavorsky, 1929, p. 92] | | UORD
-      Yabeodictyon Mori, 1968 [*Y. balticum Mori, 1968, p. 68] | | SIL
-      Gerronostromaria Nestor, 2011 [*Gerronostroma elegans Yavorsky, 1931, p. 1393]
-      Petridiostroma Stearn, 1992
-      Petrostroma Stearn, 1991 [*Simplexodictyon simplex Nestor, 1966a, p. 25] | | SIL
-      Hammatostroma Stearn, 1961 [*H. albertense Stearn, 1961, p. 940] | | LDEV
-      Intexodictyides Nestor, 2011
-      Intexodictyon Yavorsky, 1963 [*Intexo­dictyon perplexum Yavorsky, 1963, p. 36] | | SIL
-      Anostylostroma Parks, 1936 [*A. hamiltonense Parks, 1936, p. 46] | | MDEV
-      Belemnostroma Stearn, 1990 [*B. hastatum Stearn, 1990, p. 505] | | LDEV
-      Nexililamina Mallett, 1971 [*N. dipcreekensis] | | SIL
-      Atelodictyon Lecompte, 1951 [*A. fallax Lecompte, 1951 in 1951–1952, p. 125]
-      ?Cubodictyon Yang & Dong, 1979 [*C. sinense] | | MDEV
-      Crumplestroma Khalfina, 1972 [*C. laceri­ laminatum] | | SIL
-      Pseudolabechia Yabe & Sugiyama, 1930 [*P. granulata] | | SIL
-      Pachystroma Nicholson & Murie, 1878 [*P. antiqua] | | SIL
-      Plumatalinia Nestor, 1960 [*P. ferax Nestor, 1960, p. 226] | | UORD
-      Actinostromella Boehnke, 1915 [*A. tubu­ lata Boehnke, 1915, p. 163] | | SIL
-      Araneosustroma Lessovaya, 1970 [*A. fistulosum Lessovaya, 1970, p. 81] | | SIL
-      Clathrocoilona Yavorsky, 1931 [*C. abeona] | | LDEV
-      Dendrostroma Lecompte, 1952 [*Idiostroma oculatum Nicholson, 1886a, p. 101] | | LDEV
-      Stictostroma Parks, 1936 [*Stromatopora mammillata Nicholson, 1873, p. 94]
-      Styloporella Khalfina, 1956 [*Stromatoporella (Styloporella) grata Khalfina, 1956, p. 62] | | LDEV
-      Trupetostroma Parks, 1936 [*T. warreni] | | LDEV
-      Hermatoporella Khromykh, 1969 [*Trupetostroma maillieuxi Lecompte, 1952 in 1951–1952, lcified Sponges tidae (p. 794–796). p. 237–239] | | MDEV
-      Synthetostroma Lecompte, 1951 [*S. actinostromoides Lecompte, 1951 in 1951–1952, p. 194] | | MDEV
-      Idiostroma Winchell, 1867 [*Stromatopora caespitosa Winchell, 1866, p. 91] | | SIL
-      Stromatoporidae Winchell, 1867 | | SIL
-      Stromatopora Goldfuss, 1826 [*S. concentrica Goldfuss, 1826, p. 22] | | SIL
-      Climacostroma Yang & Dong, 1979 [*C. guangxiense] | | MDEV
-      Lineastroma Khalfina & Yavorsky, 1973 [*Stromatopora vorkutensis Yavorsky, 1961, p. 39] | | SIL
-      Taleastroma Galloway, 1957 [*Stromatopora cumingsi Galloway & St. Jean, 1957, p. 182] | | LDEV
-      Ferestromatopora Yavorsky, 1955 [*F. krupennikovi] | | LDEV
-      Arctostroma Yavorsky, 1967 [*A. ignotum] | | MDEV
-      ?Zeravshanella Lessovaja, 1986 [*Z. cavernosa] | | SIL
-      Coenostroma Winchell, 1867 [*Stromatopora monticulifera Winchell, 1866, p. 91]
-      Atopostroma Yang & Dong, 1979 [*A. tuntouense] | | LDEV
-      Habrostroma Fagerstrom, 1982 [*Stromatopora proxilaminata Fagerstrom, 1961, p. 8] | | SIL
-      Syringostroma Nicholson, 1875 [*S. densum] | | SIL
+      Labechia EDWARDS & HAIME, 1851 [*Monticularia conferta Lonsdale, 1839, p. 688, pl. 16, 5, 5a] | Middle Ordovician (Darriwilian)–Upper Devonian (Famennian): Canada (Quebec), China (Shandong), ?Korea, USA (New York, Vermont), Darriwilian; Australia (Tasmania), Canada (Ontario, Akpatok Island, Newfoundland), China (Xinjiang), Mongolia, Norway, Kazakhstan, Russia (Urals, Gornaya Shoriya, Tuva), Scotland, USA (Alabama, Tennessee, Virginia, Kentucky, Indiana, Ohio, Michigan), Sandbian–Katian; China (Guizhou), Estonia, Russia (Siberian platform, Tuva), lower Silurian; Central Asia, England, Sweden (Gotland), Russia (Russian and Siberian platforms, Urals, Kolyma, Tuva), Ukraine (Podolia), USA (Indiana), middle Silurian; Russia (Siberian platform, Urals, Altai Mountains), Sweden (Gotland), upper Silurian; Canada (Ellesmere Island), China (Sichuan, Guizhou, Hunan), Russia (Kolyma), Lower Devonian; Canada (Alberta), Russia (Russian platform, Novaya Zemlya, Vaigach Island, Urals, northern Caucasus), Ukraine (Donets basin), Frasnian–Famennian | MORD-UDEV
+      Labechiella YABE & SUGIYAMA, 1930 [*Labechia serotina Nicholson, 1886c, p. 15, pl. 2, 3, 4] | Middle Ordovician (Darriwilian)–Upper Devonian: China (Anhui, Liaoning, Shandong), Korea, Malaysia, Darriwilian; Australia (New South Wales, Tasmania), China (Xinjiang), Kazakhstan, Mongolia, Russia (?Altai Mountains, Chukotsk Peninsula, Siberian platform, eastern Siberia, Tuva), USA (Alabama), Sandbian–Katian; Russia (Urals), upper Silurian; Australia (Queensland), Lower Devonian; England, Russia (Urals, ?Altai Mountains, ?Salair), Middle Devonian; China (Sichuan, Hunan), Upper Devonian | MORD-UDEV
+        ? = Columna Ivanov in Ivanov & Myakova, 1955
+      Stratodictyon WEBBY, 1969 [*S. ozakii] | Upper Ordovician (Sandbian– Katian): Australia (New South Wales, Tasmania), Russia (Tuva, northeastern Russia), USA (Alabama, New York) | UORD
+    Family STROMATOCERIIDAE Bogoyavlenskaya, 1969
+      Stromatocerium HALL, 1847 [*S. rugosum Hall, 1847, pl. 12, 2] | Upper Ordovician (Sandbian–Katian): Australia (Tasmania), Canada (Manitoba, Ontario, Quebec), China (Xinjiang, Qinghai) ?Mongolia, Russia (Taimyr Peninsula, Urals, Chukotsk Peninsula, Siberian platform, Tuva), USA (New York, Ohio, Kentucky, ?Michigan) | UORD
+      Cystistroma ETHERIDGE, 1895 [*Labechia(?) (Cystistroma) donnellii Etheridge 1895, p. 134, pl. 14, 1–6] | Upper Ordovician (upper Sandbian– Katian): Australia (New South Wales), Canada (Ontario, Quebec), Estonia, Russia (?Urals, Siberian platform), USA (New York, Kentucky, Michigan) | UORD
+      Radiostroma WEBBY, 1979c [*R. tenue Webby, 1979c, p. 210, fig. 5B–E] | Upper Ordovician (Katian): Norway | UORD
+    Family PLATIFEROSTROMATIDAE Khalfina & Yavorsky, 1973
+      Platiferostroma KHALFINA & YAVORSKY, 1973 [*Stromatocerium hybridum Dong, 1964, p. 284 [294] | Upper Devonian (Famennian): Australia (Bonaparte basin), China (Guangxi, Guizhou, Sichuan, Hunan), Vietnam, Russia (Northern Caucasus, Novaya Zemlya), Ukraine (Donets basin), Uzbekistan | UDEV
+      Cystocerium NESTOR, 1976 [*C. sincerum Nestor, 1976, p. 42] | Silurian (Wenlock): Russia (Siberian platform) | LSIL
+      Parastylostroma BOGOYAVLENSKAYA, 1982a [*Stromatocerium irregularis Vassilyuk, 1966, p. 44] | Upper Devonian (Famennian): Russia (Northern Caucasus, Novaya Zemlya), Ukraine (Donets basin), Uzbekistan | UDEV
+      Pleostylostroma WANG, 1982 [*Labechia shiniulanense Wang, 1978a, p. 14, pl. 2, 1a–b] | lower Silurian (Llandovery): China (Sichuan) | LSIL
+      ?Stromatodictyon KHALFINA, 1972 [*S. repentinium Khalfina, 1972, p. 152, pl. C-12, fig. 4-5, M] | Silurian (upper Llandovery–lower Wenlock): Russia (Siberian Platform) | LSIL
+      Vietnamostroma NGUYEN HUU HUNG & MISTIAEN, 1998 [*V. vietnamense Nguyen Huu Hung & Mistiaen, 1998, p. 64, pl. 5, 1a–e] | Upper Devonian (Famennian): China (Guizhou, Sichuan), Vietnam | UDEV
+    Family STYLOSTROMATIDAE Webby, 1993
+      Stylostroma GORSKY, 1938 [*S. crassum] | Upper Ordovician (Sandbian)–Upper Devonian: Australia (Tasmania), China (Xinjiang), Norway, Sandbian–Katian; China (Guizhou), lower Silurian; Russia (Siberian platform), middle Silurian; Australia (northern Queensland), Lower Devonian; Canada (Alberta), China (Sichuan, Guizhou, Guangxi, ?Hunan), Kazakhstan, Russia (northern Caucasus, Novaya Zemlya, Urals, northeastern Siberia), Ukraine (Donets basin), Upper Devonian | UORD-UDEV
+        = Mamelolabechia Khromykh, 1977
+      Eopennastroma WANG, 1978c [*E. sinense] | Upper Devonian (Famennian): China (Guangxi, Guizhou) | UDEV
+      Pachystylostroma NESTOR, 1964a [*Stromatopora ungerni Rosen, 1867, p. 75, pl. 9] | Middle Ordovician (Darriwilian)–Upper Devonian: USA (Vermont, New York), Darriwilian; Australia (Tasmania), Canada (Ontario), Norway, Estonia, Russia (Altai-Sayan, Tuva), USA (Alabama), Sandbian–Hirnantian; Estonia, Ireland, Llandovery; Russia (Siberian platform), Sweden (Gotland), Wenlock; Estonia, Ludlow–Pridoli; China (Sichuan), Russia (Novaya Zemlya, Vaigach Island, Urals), Upper Devonian | MORD-UDEV
+      Pennastroma DONG, 1964 [*P. yangi] | Upper Devonian (Famennian): Australia (Bonaparte basin), China (Guangxi, Guizhou, Hunan), ?Uzbekistan | UDEV
+      Spinostroma WANG, 1978b [*S. diversum] | Upper Devonian (Famennian): China (Sichuan), Russia (Novaya Zemlya) | UDEV
+        = Sichuanostroma Wang, 1978b
+    Family AULACERATIDAE Kuhn, 1927
+      Aulacera PLUMMER, 1843 [*A. plummeri Galloway & St. Jean in Galloway, 1957, p. 422] | Middle Ordovician (Darriwilian)–Upper Ordovician (Hirnantian): China (Anhui), Darriwilian; Australia (Tasmania, ?New South Wales), Canada (Anticosti Island, Akpatok Island, Hudson Bay, Ontario, Manitoba, British Columbia), Russia (Siberian Platform, Novaya Zemlya), USA (Indiana, Kentucky, Ohio), Sandbian–Hirnantian | MORD-UORD
+        = Beatricea Billings, 1857
+      Alleynodictyon WEBBY, 1971 [*A. nicholsoni Webby, 1971, p. 11] | Upper Ordovician (Katian): Australia (New South Wales, Tasmania) | UORD
+      Cryptophragmus RAYMOND, 1914 [*C. antiquatus] | Upper Ordovician (Sandbian–Katian): Canada (Ontario, Quebec), Russia (?Siberian platform), USA (New York, Pennsylvania, Virginia, Tennessee, Alabama, Indiana) | UORD
+      Ludictyon OZAKI, 1938 [*L. vesiculatum Ozaki, 1938, p. 219, pl. 33, 3a–c, pl. 34, 3] | Middle Ordovician (Darriwilian)–lower Silurian: China (Shandong, Anhui), Darriwilian; ?Mongolia, Upper Ordovician; China (Guizhou), lower Silurian.——Fi g. 409a–c. *L. vesiculatum, Majiagou Group, west of Beizhuang, Zhangqiu county, Shandong Province, holotype, NIGP, slides 121555a–b; a, longitudinal section abcdefgh Aulacera Fig. 406 | MORD-LSIL
+      Pararosenella VASSILYUK & BOGOYAVLENSKAYA IN BOGOYAVLENSKAYA, VASSILYUK, & GLEBOV, 1990 [*Rosenella lissitzini forma cylindrica Vassilyuk, 1966, p. 46, pl. 32, 1–7] | Upper Devonian (Famennian): Russia (northern Caucasus), Ukraine (Donets basin) | UDEV
+      Quasiaulacera COPPER, STOCK, & JIN, 2013 [*Q. occidua Copper, Stock, & Jin, 2013, p. 671] | Upper Ordovician (Hirnantian): Canada (Anticosti Island) | UORD
+      Sinodictyon YABE & SUGIYAMA, 1930 [*S. columnare] | Middle Ordovician (Darriwilian): China (Shandong, Liaoning) | MORD
+      Thamnobeatricea RAYMOND, 1931b [*T. parallela] | Middle Ordovician (Darriwilian)–Upper Ordovician (Katian): China (Anhui), Darriwilian; Australia (Tasmania), Canada (Ontario), Russia (Siberian platform, Gornaya Shoria), USA (Alabama, Pennsylvania, Tennessee, Kentucky), Sandbian–Katian | MORD-UORD
+        = Cladophragmus Raymond, 1931b
+    Family LOPHIOSTROMATIDAE Nestor, 1966
+      Lophiostroma NICHOLSON, 1891a [*Labechia? schmidtii Nicholson, 1886c, p. 16, pl. 2, 6–8] | Middle Ordovician (Darriwilian)–Upper Devonian (Frasnian), ?Triassic: China (Shandong), Darriwilian; Mongolia, Russia (Siberian platform), Upper Ordovician; Canada (Ontario, Quebec), England, Sweden (Gotland), Estonia, Turkey, USA (Michigan, Kentucky), Ukraine (Podolia), middle Silurian–upper Silurian; Russia (Kuznetsk basin), Frasnian; Tadjikistan (southeastern Pamirs), ?Triassic | MORD-TRIAS
+        = Chalazodes Parks, 1908
+      Dermatostroma PARKS, 1910 [*Stromatopora papillata James, 1878, p. 2] | Upper Ordovician (?Sandbian, Katian): Canada (Ontario), USA (Ohio, Kentucky, Indiana, Tennessee, Iowa) | UORD
+      ?Tarphystroma NESTOR, COPPER, & STOCK, 2010 [*T. tuberosum Nestor, Copper, & Stock, 2010, p. 62, pl. 5a–5b, 6a–f] | Silurian (middle Llandovery): Canada (Anticosti Island) | LSIL
+  Order CLATHRODICTYIDA Bogoyavlenskaya, 1969
+    Family CLATHRODICTYIDAE Kuhn, 1939
+      Clathrodictyon NICHOLSON & MURIE, 1878 [*C. vesiculosum] | Upper Ordovician (Katian)–Middle Devonian: Australia (New South Wales, Tasmania), Canada (Anticosti), China (Inner Mongolia, Guangxi, Shaanxi, Zhejiang), Estonia, Norway, Katian–Hirnantian; Canada (Anticosti, Arctic islands, Hudson Bay, eastern Quebec), central Asia (Tien Shan), China (Quizhou), Estonia, Greenland, Norway, Russia (Altai, Arctic islands, Siberian Platform, Tuva, western Urals), Ukraine (Podolia), United States (Missouri, Ohio), Llandovery; Canada (Arctic islands, Hudson Bay, Manitoba, Ontario, eastern Quebec), central Asia (Tien Shan), England, Estonia, Greenland, Norway, Russia (Altai, Pechora Basin, northeastern Siberia, Siberian Platform, Tuva), Sweden (Gotland), United States (Kentucky), Wenlock; Australia (New South Wales), Canada (Ontario), central Asia (Tien Shan), Estonia, Iran, Russia (Altai, Arctic islands, Pechora Basin, Siberian Platform, western Urals), Sweden (Gotland), Ukraine (Podolia), Ludlow; Canada (Arctic islands), Emsian; China (Yunnan), England, Russia (Urals, northeastern Siberia), United States (Ohio), Middle Devonian | UORD-MDEV
+      Bullulodictyon YAVORSKY, 1967 [*B. patokense] | Upper Devonian (Frasnian): Russia (Pechora Basin) | UDEV
+      Coenellostroma BOGOYAVLENSKAYA, 1977c [*C. kaljanum Bogoyavlenskaya, 1977c, p. 15] | Lower Devonian–Middle Devonian: Russia (Eastern Urals) | LDEV-MDEV
+      Kyklopora BOGOYAVLENSKAYA, 1982a [*K. kalmiusensis] | Carboniferous (Mississippian, Serpukhovian): Russia (Donetsk Basin) | MISS
+      Labechiina KHALFINA, 1961b [*L. cylindrica Khalfina, 1961b, p. 56, holotype, CSGM 401/50] | Silurian–Lower Devonian: Canada (Mackenzie District), Silurian; Russia (Salair), Lower Devonian | SIL-LDEV
+      Oslodictyon MORI, 1978 [*O. henningsmoeni Mori, 1978, p. 135, holotype, PMO 45420] | Middle Devonian: Canada (Anticosti), Estonia, Norway, Llandovery; Urals, Silurian; Canada (Arctic islands), Russia (northeastern Siberia), Lower Devonian; Russia (Salair), Middle Devonian | MDEV
+        = Distylostroma Kosareva in Bogoyavlenskaya & Khromykh, 1985
+      Stelodictyon BOGOYAVLENSKAYA, 1969b [*S. iniquum] | Upper Ordovician (Hirnantian)– Lower Devonian (Lochkovian): Estonia, Hirnantian; Canada (Manitoba, Ontario), England, Russia (western Urals, Siberian Platform), Sweden (Gotland), Ukraine (Podolia), Wenlock; Russia (Urals), Ludlow; United States (New York), Lochkovian | UORD-LDEV
+    Family ACTINODICTYIDAE Khalfina & Yavorsky, 1973
+      Actinodictyon PARKS, 1909 [*A. canadense Parks, 1909, p. 32] | Silurian: Russia (Pechora Basin); Canada (Hudson Bay), Llandovery; Australia (New South Wales), Ludlow | SIL
+      Camptodictyon NESTOR, COPPER, & STOCK, 2010 [*C. penefastigiatum Nestor, Copper, & Stock, 2010, p. 84–85] | Upper Ordovician (Katian)–lower Silurian (Telychian): Russia (Gornaia Shoriia, Altai), Australia (New South Wales), Katian; Canada (Anticosti and Baffin islands), Estonia, Llandovery | UORD-LSIL
+      Desmidodictyon NESTOR, COPPER, & STOCK, 2010 [*D. exoticum Nestor, Copper, & Stock, 2010, p. 86–87] | Silurian (Llandovery): Canada (Anticosti Island), Rhuddanian | LSIL
+      Ecclimadictyon NESTOR, 1964a [*Clathrodictyon fastigiatum Nicholson, 1887, p. 8] | Upper Ordovician (Katian)–Silurian: Australia (New South Wales, Tasmania), China (Quinghai, Xinjiang, Zhejiang), Estonia, Kazakhstan, Russia (Urals, Altai, Gornaia Shoria), Katian–Hirnantian; Canada (Anticosti, Arctic islands, eastern Quebec), central Asia (Tien Shan), China (Guizhou, Hubei, Sichuan), Estonia, Greenland, Iran, Norway, Russia (Arctic islands), United States (Iowa, Michigan, Missouri, Ohio, Oklahoma), Llandovery; Australia (New South Wales), Canada (eastern Quebec, Ontario), central Asia (Tien Shan), England, Estonia, Norway, Russia (Altai, Arctic islands, Siberian Platform, Urals), Sweden (Gotland), Ukraine (Podolia), Fig. 418 | UORD-SIL
+      Labyrinthodictyon NESTOR, COPPER, & STOCK, 2010 [*L. angulosum] | Upper Ordovician: Canada (Anticosti Island), Hirnantian; Australia (New South Wales), Katian | UORD
+      Neobeatricea RUKHIN, 1938 [*Beatricea tenuitextilis Yavorsky, 1929, p. 92] | Silurian: Russia (Siberian Platform, Urals), Wenlock; Canada (Quebec), Ludlow; Russia (northeastern Siberia, Novaya Zemlya, Pechora Basin), Silurian | SIL
+      Plexodictyon NESTOR, 1966a [*P. katriense Nestor, 1966a, p. 21] | ?Upper Ordovician, Silurian (?Llandovery, Ludlow–Pridoli): Australia (New South Wales, Queensland), ?Upper Ordovician; China (Guizhou, Hubei), ?Llandovery; Australia (New South Wales, Queensland), Canada (Arctic islands), central Asia (Tien Shan), China (Inner Mongolia), Estonia, Sweden (Gotland, Scania), Russia (Arctic islands, northeastern Siberia, Pechora Basin, Urals), Ukraine (Podolia), United States (Michigan, Virginia), Ludlow–Pridoli | UORD-LSIL
+      Yabeodictyon MORI, 1968 [*Y. balticum Mori, 1968, p. 68] | Silurian (Llandovery)–Lower Devonian (Emsian): Canada (Arctic islands, eastern Quebec), Russia (Siberian Platform), Sweden (Gotland), Wenlock; Canada (Arctic islands), central Asia (Tien Shan), Russia (Urals, ?Salair), Ludlow–Pridoli; Canada (Hudson Bay), Russia (Pechora Basin), Silurian; central Asia (Tien Shan), Emsian | LSIL-LDEV
+        = Neoclathrodictyon Lessovaja, 1971
+    Family GERRONOSTROMATIDAE Bogoyavlenskaya, 1969
+      Gerronostromaria NESTOR, 2011 [*Gerronostroma elegans Yavorsky, 1931, p. 1393] | Silurian (Llandovery)–Upper Devonian (upper Famennian): Canada (Arctic islands), Llandovery; Canada (Quebec), Russia (Pechora Basin, Urals), Ludlow–Pridoli; Canada (Arctic islands), central Asia (Tien Shan), Russia (Kuznetsk Basin, northeastern Siberia, Urals), Lower Devonian; Afghanistan, Australia (Queensland, Victoria), central Asia (Tien Shan), Russia (Kuznetsk Basin, northeastern Siberia, Pechora Basin, Urals), United States (Indiana, Ohio), Middle Devonian; Canada (Alberta), Germany, Russia (Kuznetsk Basin, Russian Platform), Upper Devonian; Germany, Russia (southern Urals), upper Famennian | LSIL-UDEV
+        = Clathrostroma Yavorsky, 1960
+      Gerronodictyon BOGOYAVLENSKAYA, 1969b [*G. incisum] | Silurian (Wenlock): Russia (Urals) | LSIL
+      Petridiostroma STEARN, 1992 [*Simplexodictyon simplex Nestor, 1966a, p. 25] | Silurian (Telychian)–Middle Devonian: Estonia, Norway, Sweden (Gotland), Canada (Anticosti), Telychian; central Asia (Tien Shan), Estonia, Russia (Urals), Sweden (Gotland), United States (Kentucky), Wenlock; Russia (Pechora Basin, northeastern Siberia), Silurian; Australia (Victoria), Canada (Arctic islands), central Asia (Tien Shan), Czech Republic (Bohemia), Russia (northeastern Siberia, Salair, Urals), United States (New York), Lower Devonian; Canada (Ontario), central Asia (Tien Shan), Germany, Russia (Kuznetsk Basin, northeastern Siberia, Pechora Basin, Urals), United States (Ohio), Middle Devonian | LSIL-MDEV
+        = Faciledictyon Lessovaja, 1991
+    Family TIENODICTYIDAE Bogoyavlenskaya, 1965
+      Tienodictyon YABE & SUGIYAMA, 1941b [*T. zonatum] | Lower Devonian–Upper Devonian (Frasnian): Australia (northern Queensland), Russia (northeastern Siberia), Lower Devonian; Australia (northern Queensland), Canada (Northwest Territories), China (Yunnan), Russia (eastern Urals, Kuznetsk Basin, Salair), Middle Devonian; Czech Republic (Moravia), Frasnian | LDEV-UDEV
+      Hammatostroma STEARN, 1961 [*H. albertense Stearn, 1961, p. 940] | Lower Devonian–Upper Devonian (Frasnian): Austria (Carnic Alps), Lower Devonian; China (Guangxi), Givetian; Canada (Alberta, Saskatchewan), China (Guangxi), Czech Republic (Moravia), Poland, Russia (Arctic islands, Timan, Urals), United States (Iowa), Frasnian | LDEV-UDEV
+      Intexodictyides NESTOR, 2011 [*Intexodictyon perplexum Yavorsky, 1963, p. 36] | Silurian (Llandovery)– Lower Devonian: Canada (Arctic islands, eastern Quebec), China (Quizhou), Estonia, United States (northern Michigan), Llandovery; Russia (northeastern Siberia, Pechora Basin, Tuva), Silurian; China (Inner Mongolia), Russia (Kuznetsk Basin), Lower Devonian | LSIL-LDEV
+      Pseudoactinodictyon FLUGEL, 1958 [*P. juxi] | Lower Devonian (Pragian)–Upper Devonian (Frasnian): Australia (Victoria), United States (?Michigan), Pragian; Australia (northern Queensland), Canada (Alberta, Ontario), China (Yunnan), Czech Republic (Moravia), England, France (Boulonnais), Germany (Sauerland), Poland, Russia (Kuznetsk Basin, southern Urals), United States (Ohio), Middle Devonian; Belgium, Canada (Alberta, Arctic islands), China (Guangxi), Germany (Sauerland), Russia (Russian Platform), Frasnian | LDEV-UDEV
+        = Dualestroma Khalfina, 1968b
+    Family ANOSTYLOSTROMATIDAE Nestor, 2011
+      Anostylostroma PARKS, 1936 [*A. hamiltonense Parks, 1936, p. 46] | Middle Devonian– Upper Devonian (upper Famennian): Canada (Arctic islands), China (Guangxi), Russia (eastern Urals, Kuznetsk Basin), United States (Indiana, Missouri), Middle Devonian; Kazakhstan, Russia (Pechora Basin), Frasnian; China (Guangxi), France, Germany (Aachen), Russia (Pechora Basin), upper Famennian | MDEV-UDEV
+      Belemnostroma STEARN, 1990 [*B. hastatum Stearn, 1990, p. 505] | Lower Devonian (Lochkovian): Canada (Arctic Islands) | LDEV
+      Nexililamina MALLETT, 1971 [*N. dipcreekensis] | Lower Devonian (Emsian)– Middle Devonian (Eifelian): Australia (northern Queensland) | LDEV-MDEV
+      Schistodictyon LESSOVAJA IN LESSOVAJA & ZAKHAROVA, 1970 [*S. posterium] | Silurian (Ludlow)–Upper Devonian (Frasnian): Australia (New South Wales, northern Queensland), central Asia (Tien Shan), Ludlow–Pridoli; Australia (New South Wales, northern Queensland), Russia (Kuznetsk Basin), Lower Devonian; Belgium, Canada (Ontario), United States (Michigan, Missouri, Ohio), Russia (southern Urals, Kuznetsk Basin), Middle Devonian; Canada (Arctic islands), Russia (Kuznetsk Basin), Turkey, Frasnian | USIL-UDEV
+    Family ATELODICTYIDAE Khalfina, 1968
+      Atelodictyon LECOMPTE, 1951 [*A. fallax Lecompte, 1951 in 1951–1952, p. 125] | Lower Devonian–Upper Devonian (upper Famennian): Australia (northern Queensland, Victoria), central Asia (Tien Shan), Russia (Kuznetsk Basin, northeastern Siberia), Lower Devonian; Afghanistan, Austria, Belgium, China (Quizhou), France (Boulonnais), Poland, Russia (Kuznetsk Basin, northeastern Siberia, Urals), United States (Indiana), Middle Devonian; Canada (Alberta), Czech Republic (Moravia), Poland, Russia (Kuznetsk Basin, northeastern Siberia, Russian Platform), United States (Iowa), Upper Devonian; Belgium, Germany, Kazakhstan, upper Famennian | LDEV-UDEV
+      Coenostelodictyon YAVORSKY IN KHALFINA & YAVORSKY, 1971 [*Clathrodictyon krekovi Yavorsky, 1955, p. 50] | Lower Devonian (Pragian)–Middle Devonian (Eifelian): Russia (Kuznetsk Basin), Pragian; China (Yunnan), Eifelian | LDEV-MDEV
+      ?Cubodictyon YANG & DONG, 1979 [*C. sinense] | Middle Devonian (Eifelian): China (Guangxi) | MDEV
+  Order ACTINOSTROMATIDA Bogoyavlenskaya, 1969
+    Family ACTINOSTROMATIDAE Nicholson, 1886
+      Actinostroma NICHOLSON, 1886a [*A. clathratum Nicholson, 1886b, p. 226] | Lower Devonian (Lochkovian)–Upper Devonian (Frasnian): Russia (Kuznetsk Basin), Uzbekistan, Lower Devonian; Canada (Arctic islands), Russia (eastern Urals), Lochkovian; Australia (New South Wales, Queensland), Czech Republic, Pragian; Australia (New South Wales, Queensland), Austria, Czech Republic, Mongolia, Russia (northeastern Siberia, UlakhanSis Range), Spain, Emsian; China (Hunan, northeastern China), Italy, Russia (Pechora Basin, Salair, Siberia, Urals), Vietnam, Middle Devonian: Australia (Queensland), Austria, Belgium, China (Guangxi, Xinjiang), Czech Republic, Germany, Mongolia, Russia (Altai, Kuznetsk Basin, Siberia), Slovenia, Spain, Uzbekistan, Eifelian; Afghanistan, Australia (Queensland), Austria, Belgium, Canada (Manitoba, Northwest Territories), China (Guangxi, Guizhou, Hunan, Sichuan, Xizang, Yunnan), Czech Republic, France, Germany, Poland, Russia (Kuznetsk Basin, Omolon Massif, Pechora Basin, Salair, Siberia, Ulakhan-Sis Range, Urals), Thailand, United States (Indiana), Uzbekistan, Vietnam, Givetian; Russia (Pechora Basin, Russian Platform), Turkey, Upper Devonian; Australia (Western Australia), Belgium, Canada (Alberta, Manitoba, Northwest Territories, Saskatchewan), China (Guangxi, Sichuan, Yunnan), Czech Republic, France, Germany, Iran, Mexico (Sonora), Poland, Russia (Kuznetsk Basin, northeastern Siberia, Russian Platform, St | LDEV-UDEV
+        = Rosenia Waagen & Wentzel, 1887
+      Bicolumnostratum STOCK IN STOCK & BURRYSTOCK, 1998 [*Actinodictyon mica Bogoyavlenskaya, 1969a, p. 20] | upper Silurian (Ludlow–Pridoli): Ukraine (Podolia), Ludlow; United States (New York), Pridoli | USIL
+      Bifariostroma KHALFINA, 1968a [*Actinostroma bifarium Nicholson, 1886b, p. 231] | Lower Devonian (Emsian)– Upper Devonian (Frasnian): Austria, Spain, Emsian; Italy, Middle Devonian; Belgium, Spain, Uzbekistan, Eifelian; Belgium, China (Guangxi, Sichuan), Czech Republic, France, Poland, Germany, Givetian; Afghanistan, Belgium, Czech Republic, Poland, Russia (Timan), Frasnian | LDEV-UDEV
+      Crumplestroma KHALFINA, 1972 [*C. lacerilaminatum] | upper Silurian (Ludlow): Russia (Altai) | USIL
+      Plectostroma NESTOR, 1964a [*Actinostroma intertextum Nicholson, 1886b, p. 233] | lower Silurian (Llandovery)–Upper Devonian (Frasnian): Russia (Altai, Salair), Silurian; Estonia, Russia (Siberian Platform, Tuva, Urals), Sweden (Gotland), Uzbekistan, Llandovery; China, middle Silurian; Canada (Northwest Territories), Estonia, Mongolia, Norway, Russia (Kuznetsk Basin, Urals), Sweden (Gotland), United Kingdom, Wenlock; China, Russia (Kuznetsk Basin, Pechora Basin, Urals), upper Silurian; Canada (Quebec), Estonia, Mongolia, Russia (Altai, Novaya Zemlya), Sweden (Gotland, Scania), Ukraine (Podolia), Ludlow; Canada (Quebec), Estonia, Mongolia, Ukraine (Podolia), Pridoli; Russia (northeastern Siberia), Uzbekistan, Lower Devonian; Canada (Arctic islands), Uzbekistan, Lochkovian; Australia (Victoria), Pragian; Canada (Arctic islands, Northwest Territories), Czech Republic, Spain, Emsian; Russia (Salair), Middle Devonian; Canada (Arctic islands, Northwest Territories), China (Guangxi), Czech Republic, Russia (Altai), Uzbekistan, Eifelian; China (Guangxi), Czech Republic, France, Givetian; Vietnam, Frasnian | LSIL-UDEV
+    Family PSEUDOLABECHIIDAE Bogoyavlenskaya, 1969
+      Pseudolabechia YABE & SUGIYAMA, 1930 [*P. granulata] | middle Silurian (Wenlock)–upper Silurian (Ludlow): Russia (Urals), Ukraine (Podolia), Wenlock; Estonia, Russia (Novaya Zemlya), Sweden (Gotland), Ludlow | SIL-USIL
+      Desmostroma BOL’SHAKOVA, 1969 [*D. columnatum Bol’shakova, 1969, p. 30] | lower Silurian (Llandovery)–upper Silurian (Pridoli): Sweden (Gotland), United States (Iowa), Llandovery; Kirghizstan (Tien Shan), Mongolia, Sweden (Gotland), Ukraine (Podolia), United States (Kentucky), Wenlock; China (Inner Mongolia), upper Silurian; Australia (New South Wales), China (Inner Mongolia), Sweden (Gotland), Ukraine (Podolia), Ludlow; Russia (Urals), Ukraine (Podolia), Pridoli | LSIL-USIL
+        = Hexastylostroma Dong, 1984
+      Pachystroma NICHOLSON & MURIE, 1878 [*P. antiqua] | lower Silurian (Llandovery)–middle Silurian (Wenlock): Canada (Ontario), Estonia, United States (Michigan), Llandovery; Canada (Ontario, Quebec), United States (Kentucky), Wenlock | LSIL-SIL
+      Vikingia BOGOYAVLENSKAYA, 1969a [*Actinodictyon? vikingi Nestor, 1966a, p. 62] | Silurian (Llandovery)–upper Silurian (Pridoli): Russia (Siberian Platform), Ukraine (Podolia), United States (Iowa), Llandovery; Estonia, Russia (Novaya Zemlya, Siberian Platform), Sweden (Gotland), Ukraine (Podolia), United States (Alaska), Wenlock; Ukraine (Podolia), Pridoli | LSIL-USIL
+    Family PLUMATALINIIDAE Bogoyavlenskaya, 1969
+      Plumatalinia NESTOR, 1960 [*P. ferax Nestor, 1960, p. 226] | Upper Ordovician (Katian): Estonia | UORD
+    Family ACTINOSTROMELLIDAE Nestor, 1966
+      Actinostromella BOEHNKE, 1915 [*A. tubulata Boehnke, 1915, p. 163] | middle Silurian (Wenlock)– Lower Devonian (Lochkovian): Sweden (Gotland), Wenlock; Australia (New South Wales), China (Inner Mongolia), Sweden (Gotland), Ukraine (Podolia), Ludlow; Canada (Quebec), Estonia, United States (Alabama, New York), Pridoli; China (Inner Mongolia), Lochkovian | SIL-LDEV
+      Pichiostroma BOGOYAVLENSKAYA, 1972a [*P. pichiense] | middle Silurian (Wenlock)–upper Silurian (Ludlow): United States (?Kentucky), Wenlock; Russia (Tuva), Ukraine (Podolia), Ludlow | SIL-USIL
+    Family DENSASTROMATIDAE Bogoyavlenskaya, 1974
+      Densastroma FLUGEL, 1959 [*Stromatopora astroites Rosen, 1867, p. 62] | lower Silurian (Llandovery)–upper Silurian (Pridoli): Sweden (Gotland), United States (Iowa), Llandovery; Canada (Quebec), Estonia, Sweden (Gotland), Ukraine (Podolia), United States (Kentucky), Wenlock; China (Inner Mongolia), upper Silurian; Australia (New South Wales), Canada (Quebec), Estonia, Russia (Siberian Platform, Urals), Sweden (Gotland), Ukraine (Podolia), Uzbekistan, Ludlow; Canada (Quebec), Estonia, Russia (Urals), Ukraine (Podolia), Pridoli | LSIL-USIL
+        = Pycnodictyon Mori, 1970
+      Acosmostroma STOCK IN STOCK & BURRY-STOCK, 1998 [*A. ataxium] | upper Silurian (Pridoli): United States (New York, Tennessee, Virginia) | USIL
+      Araneosustroma LESSOVAYA, 1970 [*A. fistulosum Lessovaya, 1970, p. 81] | middle Silurian (Wenlock)–Lower Devonian (Lochkovian): Estonia, Russia (Novaya Zemlya), Sweden (Gotland), Ukraine (Podolia), Wenlock; Estonia, Russia (Novaya Zemlya, Urals), Sweden (Gotland), Ukraine (Podolia), Ludlow; Ukraine (Podolia), Pridoli; Uzbekistan, Lochkovian | SIL-LDEV
+        = Petschorostroma Bogoyavlenskaya, 1983
+  Order STROMATOPORELLIDA Stearn, 1980
+    Family STROMATOPORELLIDAE Lecompte, 1951
+      Stromatoporella NICHOLSON, 1886a [*Stromatopora granulata Nicholson, 1873, p. 94] | Lower Devonian (Pragian)–Upper Devonian (Frasnian): Australia (Victoria), Czech Republic (Bohemia), Pragian; Afghanistan, Australia (Queensland), Canada (Arctic Island, Ontario), Russia (Salair), USA (Kentucky), Emsian–Eifelian; Belgium, Canada (Ontario, Manitoba), China (Sichuan), Germany (Eifel), Russia (Altai-Salair, Kuznetsk Basin), Spain (Calabria), USA (Indiana, Kentucky), Eifelian; Canada (Ontario), Russia (Kuznetsk Basin, Tyrgan), USA (Michigan), Ukraine, Givetian; Belgium (Ardennes), Kazakhstan, Poland, Frasnian; England (Devon), Germany (Buchel), Mongolia, Russia (Kuznetsk Basin, Urals), USA (Missouri, Indiana, Kentucky, Michigan), Middle Devonian | LDEV-UDEV
+        = Stictostromella Galloway & St. Jean in Fritz & Waines, 1956
+      Clathrocoilona YAVORSKY, 1931 [*C. abeona] | Lower Devonian (?Emsian), Middle Devonian (Eifelian)–Upper Devonian (Frasnian): Austria (Carnic Alps), Canada (Arctic Island), Russia (northeastern Siberia, Salair), ?Emsian; Belgium (Ardennes), Canada (Arctic Island, Manitoba), Central Asia (Altai), Germany (Eifel), Russia abcde Stromatoporella Fig. 434 | LDEV-UDEV
+      Dendrostroma LECOMPTE, 1952 [*Idiostroma oculatum Nicholson, 1886a, p. 101] | Lower Devonian (Pragian)–Upper Devonian (Frasnian, ?upper Famennian): Australia (?Victoria), Pragian; Canada (Manitoba), Czech Republic, France (Boulonnais), Germany (Eifel), Russiaab Dendrostroma Fig. 436 | LDEV-UDEV
+      Simplexodictyon BOGOYAVLENSKAYA, 1965b [*Clathrodictyon regulare var. nov. Yavorsky, 1929, p. 83] | Silurian (Wenlock)–Middle Devonian (Eifelian): Estonia (Saaremaa), Russia (Moiero River, Siberianab Dendrostroma Fig. 437 | LSIL-MDEV
+        = Diplostroma Nestor, 1966a
+      Stictostroma PARKS, 1936 [*Stromatopora mammillata Nicholson, 1873, p. 94] | Lower Devonian (Pragian)–Upper Devonian (Frasnian): Czech Republic (Bohemia), Pragian; Australia (Victoria), Canada (Arctic Island, Northwest Territories, Ontario), New Zealand (Reefton), Emsian; Australia (Queensland), Belgium (Ardennes), Canada (Manitoba, Ontario), Czech Republic, western Germany (western), Russia (Kuznetsk Basin, Salair), USA (Michigan, Ohio), Fig. 440 | LDEV-UDEV
+      Styloporella KHALFINA, 1956 [*Stromatoporella (Styloporella) grata Khalfina, 1956, p. 62] | Upper Devonian (Frasnian): Russia (Kuznetsk Basin, eastern Siberia) | UDEV
+      Syringodictyon ST. JEAN, 1986 [*Stromatopora tuberculata Nicholson, 1873, p. 92–93] | Middle Devonian (lower Eifelian): Canada (southern Ontario) | MDEV
+      Tubuliporella KHALFINA, 1968a [*T. lecompti] | Lower Devonian–Middle Devonian (Eifelian): Russia (Altai), Lower Devonian; Australia (Victoria), Pragian; Russia (Kuznetsk Basin, Altai, Salair), Eifelian | LDEV-MDEV
+    Family TRUPETOSTROMATIDAE Germovsek, 1954
+      Trupetostroma PARKS, 1936 [*T. warreni] | ?Lower Devonian, Middle Devonian (Eifelian)–Upper Devonian (Famennian): China (Guangxi), ?Lower Devonian; Australia (Broken River), China (Guangxi, Guizhou, Hunan, Yunnan), Czech Republic (Bohemia), Mongolia, Poland (Holy Cross), Russia (Kuznetsk Basin, Salair, South Urals), USA (Missouri), Middle Devonian; Canada (Arctic Island, Northwest Territories), China (Guangxi), Russia (Magadan), USA (Indiana), Eifelian; Belgium (Ardennes), Canada (Manitoba, Northwest Territories, northeastern British Columbia), China (Guangxi, Yunnan), Germany (Sauerland), Russia (Kuznetsk Basin, Salair, Urals), Vietnam, Givetian; Australia (Canning Basin), Belgium (Ardennes), Canada (Alberta, Manitoba, Saskatchewan), China (Guangxi, Guizhou), Russia (Kolymy, West preUrals), Vietnam, Frasnian; Kazakhstan, Famennian; China (Guangxi), Poland (Sudetes Mountains), upper Famennian | LDEV-UDEV
+        = Flexiostroma Khalfina, 1961d
+      Hermatostroma NICHOLSON, 1886a [*H. schlueteri Nicholson, 1886a, p. 105–106] | Middle Devonian (Eifelian)–Upper Devonian (Frasnian): Australia (Queensland), Russia (Kuznetsk Basin), Eifelian; Australia (Canning Basin, Queensland), Belgium (Ardennes), China (Guangxi, Guizhou, Yunnan), France (Boulonnais, Ancenis), Poland (Holy Cross Mountains), Thailand, Givetian; Czech Republic (Bohemia), England (Devon), Germany (Eifel), China (Guangxi, Sichuan, Yunnan), USA (Missouri), Middle Devonian; Australia (Canning Basin), Belgium (Ardennes), Canada (Alberta, Manitoba, Saskatchewan), Chinaba Hermatoporella Fig. 445 | MDEV-UDEV
+        = Argostroma Yang & Dong, 1979
+      Hermatoporella KHROMYKH, 1969 [*Trupetostroma maillieuxi Lecompte, 1952 in 1951–1952, p. 237–239] | Middle Devonian (?Eifelian, Givetian)–Upper Devonian (Frasnian): Morocco, ?Eifelian; Canada (Northwest Territories, northeastern British Columbia), Russia (Omolon, South Urals), Vietnam, Givetian; China (Guizhou), Russia (Salair), Middle Devonian; Australia abc Hermatostromella Fig. 447 | MDEV-UDEV
+      Hermatostromella KHALFINA, 1961a [*H. parasitica] | Silurian (Pridoli)–Lower Devonian (Emsian), Middle Devonian (?Givetian): Russia (eastern Siberia, Urals), Pridoli; Canada (Arctic Island), Central Asia (Tien Shan), Russia (Salair, Urals), Lochkovian; Australia (Victoria), Pragian; Australia (New South Wales), Emsian; Russia (eastern Siberia, Altai Sayan), Central Asia (Tien Shan), Lower Devonian; Queensland, ?Givetian | USIL-MDEV
+        = Amnestostroma Bogoyavlenskaya, 1969b
+      Synthetostroma LECOMPTE, 1951 [*S. actinostromoides Lecompte, 1951 in 1951–1952, p. 194] | Middle Devonian (Givetian)–Upper Devonian (Frasnian): Belgium (Ardennes), Givetian; Czech Republic, Frasnian | MDEV-UDEV
+    Family IDIOSTROMATIDAE Nicholson, 1886
+      Idiostroma WINCHELL, 1867 [*Stromatopora caespitosa Winchell, 1866, p. 91] | Middle Devonian (Eifelian)–Upper Devonian (Frasnian): Germany (Sauerland), Eifelian; Australia (Queensland), China (Guizhou, Guangxi, Hunan, southern Tien Shan, Xizang), Mongolia, Spain (Cantabria), USA (Iowa, Michigan), Vietnam, Givetian; Uzbekistan, China (Sichuan), Germany, Russia (Urals), Middle Devonian; Australia (Canning Basin), Canada (northern Alberta), Uzbekistan, China (Sichuan), Czech Republic (Moravia), western Germany, Frasnian | MDEV-UDEV
+  Order STROMATOPORIDA Stearn, 1980
+    Family STROMATOPORIDAE Winchell, 1867
+      Stromatopora GOLDFUSS, 1826 [*S. concentrica Goldfuss, 1826, p. 22] | Silurian (Wenlock)– Upper Devonian (Frasnian): Czech Republic (Bohemia), Russia (Kuznetsk Basin, Lena River, Vaigach Island), Ukraine (Podolia), Wenlock; Czech Republic (Bohemia), Estonia, Russia (Vaigach Island, Siberian platform), USA (New York), Ludlow–Pridoli; Australia (Victoria, New South Wales), Canada (Arctic Island), China (Guangxi), Spain (south), Lower Devonian; Australia (Queensland), Belgium (Ardennes), Canada (Arctic Island, Northwest Territories), China (Sichuan, Guangxi, Yunnan), Morocco, New Zealand (Reefton), Russia (Kuznetsk Basin, Petchora Basin, Salair), USA (Missouri), Middle Devonian; Belgium (Ardennes), Canada (Alberta, Saskatchewan, Northwest Territories), Poland (Holy Cross Mountains), Russia (Novaya Zemlya), Frasnian | LSIL-UDEV
+        = Angulatohtroma Khalfina, 1968a
+      Climacostroma YANG & DONG, 1979 [*C. guangxiense] | Middle Devonian: Belgium (Ardennes), Canada (Northwest Territories), China (Guangxi, Sichuan), Poland (Holy Cross Mountains), Russia (Pechora Basin, South Urals, Kuznetsk Basin), USA (Missouri) | MDEV
+        = Lineastroma Khalfina & Yavorsky, 1973
+      Eostromatopora NESTOR, 1999a [*Stromatopora impexa Nestor, 1966a, p. 44–45] | Silurian (upper Llandovery–Wenlock): Canada (Arctic Island), Ireland, Norway, Telychian; Estonia, Sweden (Gotland), Wenlock | LSIL
+      Glyptostromoides STEARN, 1983a [*Glyptostroma simplex Yang & Dong, 1979, p. 66] | Lower Devonian (Emsian)–Middle Devonian (Givetian): Canada (Arctic Island), Emsian; Spain (Cantabria), Emsian–Eifelian; China (Guangxi), Russia (Kuznetsk Basin, Salair), Middle Devonian; Canada (British Columbia), Russia (Kuznetsk Basin), Givetian | LDEV-MDEV
+        = Glyptostroma Yang & Dong, 1979
+      Lineastroma KHALFINA & YAVORSKY, 1973 [*Stromatopora vorkutensis Yavorsky, 1961, p. 39] | middle Silurian: Russia (Siberian platform, Pre-Urals, Tuva), Ukraine (Podolia) | SIL
+      Neosyringostroma KAZMIERCZAK, 1971 [*Hermatostroma logansportense Galloway & St. Jean, 1957, p. 219] | Lower Devonian (Emsian)–Middle Devonian (Givetian): Spain (Cantabria), Emsian–Eifelian; Afghanistan, ?upper Emsian; Belgium (Ardennes), Russia (Kuznetsk Basin), Eifelian; China (Guangxi, Guizhou, Hunan), Middle Devonian; Afghanistan, Canada (British Columbia, Manitoba), Poland, USA (Indiana), Givetian | LDEV-MDEV
+      Pseudotrupetostroma KHALFINA & YAVORSKY, 1971 [*Stromatopora pellucida artyschtensis Yavorsky, 1955, p. 100] | Lower Devonian (?Pragian, Emsian)–Middle Devonian (Givetian): Australia (Victoria), ?Pragian; Australia (New South Wales, Victoria), Spain (Moreno Mountains), Emsian; Canada (Arctic Island), Emsian– Eifelian; Russia (Kuznetsk Basin), Eifelian; Russia (Salair), Middle Devonian; Australia (Queensland), Canada (northeastern British Columbia, Northwest Territories), China (Guizhou), Russia (Kuznetsk Basin, Salair), Givetian | LDEV-MDEV
+      Taleastroma GALLOWAY, 1957 [*Stromatopora cumingsi Ga l loway & St. Jean, 1957, p. 182] | Middle Devonian: Belgium (Ardennes), Germany (Hebborn), USA (Indiana) | MDEV
+    Family FERESTROMATOPORIDAE Khromykh, 1969
+      Ferestromatopora YAVORSKY, 1955 [*F. krupennikovi] | Lower Devonian (?Emsian), Middle Devonian–Upper Devonian (Frasnian): Canada (Arctic Island), ?Emsian; China (Sichuan, Guangxi), Middle Devonian; Germany (Rhineland), Poland (Holy Cross Mountains), Russia (Kuznetsk Basin, Salair), USA (Missouri), Givetian; Canada (Alberta), Poland (Holy Cross Mountains), Russia (eastern Siberia), Frasnian | LDEV-UDEV
+      Arctostroma YAVORSKY, 1967 [*A. ignotum] | Middle Devonian (Givetian)–Upper Devonian (Frasnian): Australia (Queensland), Belgium (Ardennes), Givetian; Australia (Canning Basin), Canada (Alberta, Manitoba, Saskatchewan), China (Guangxi), Germany (Rhineland), Russia (western Pre-Urals), Frasnian | MDEV-UDEV
+    Family SYRINGOSTROMELLIDAE Stearn, 1980
+      Syringostromella NESTOR, 1966a [*Stromatopora borealis Nicholson, 1891b, p. 315] | Silurian (upper Llandovery)–Lower Devonian, Middle Devonian (?Eifelian): Canada (Hudson Bay), Telychian; Canada (eastern Quebec), England (Wenlock), Japan, Russia (Moiero River, Tuva), Sweden (Gotland), Ukraine (Podolia), Wenlock; Canada (Chaleurs Bay), Turkestan Mountains, Estonia, Kazakhstan, Russia (Siberia), Sweden (Gotland), Ukraine (Podolia), Ludlow; China (Inner Mongolia), Mongolia, Ukraine (Podolia), Russia (eastern slope of Urals), USA (New York), Pridoli; Canada (Arctic Island), Lochkovian; Czech Republic (Bohemia), Pragian; Australia (Victoria), Canada (Arctic Island), Russia (Salair), Lower Fig. 462 | LSIL-MDEV
+        = Yavorskiina Khalfina, 1968a
+      Salairella KHALFINA, 1961d [*S. multicea Khalfina, 1961d, p. 331] | Lower Devonian (Pragian)– Upper Devonian (Frasnian): Austria (Carnic Alps), ab Salairella Fig. 464 | LDEV-UDEV
+        = Lecomptella Khalfina, 1972
+      ?Zeravshanella LESSOVAJA, 1986 [*Z. cavernosa] | Lower Devonian: Tien Shan | LDEV
+  Order SYRINGOSTROMATIDA Bogoyavlenskaya, 1969
+    Family COENOSTROMATIDAE Waagen & Wentzel, 1887
+      Coenostroma WINCHELL, 1867 [*Stromatopora monticulifera Winchell, 1866, p.91] | Lower Devonian (Lochkovian)–Middle Devonian (Givetian), Upper Devonian (?Famennian): USA (New York), Lochkovian; Australia (Victoria), Emsian; Canada (southern Ontario), Germany (Eifel), Russia (Kuznetsk Basin, northeastern Siberia, ?Salair), Eifelian; Australia (Queensland), Canada (Manitoba, Northwest Territories), Czech Republic, Poland (Holy Cross Mountains), Russia (Kuznetsk Basin), USA (Michigan), Givetian; China (Guangxi), Middle Devonian; Russia (Novaya Zemlya), Australia (Canning Basin), ?Famennian | LDEV-UDEV
+        ? = Parallelostromella Kosareva, 1968
+      Atopostroma YANG & DONG, 1979 [*A. tuntouense] | Lower Devonian (Lochkovian)– Middle Devonian (Eifelian, ?Givetian): Canada (Arctic Island), USA (New York), Lochkovian; Czech Republic (Bohemia), Pragian; Australia (New South Wales, Victoria), Canada (Arctic Island, Northwest Territories, Yukon), China (Sichuan, Yunnan, Guangxi), Emsian; Canada (Arctic Island), Russia (Kuznetsk Basin), Eifelian; Afghanistan, ?Givetian | LDEV-MDEV
+      Columnostroma BOGOYAVLENSKAYA, 1972b [*Coenostroma ristigouchense Spencer, 1884, p. 599] | Lower Devonian (Lochkovian)–Middle Devonian (Givetian): Canada (New Brunswick), Lochkovian; Australia (Victoria), Pragian; Russia (eastern Urals), Lower Devonian; Canada (Hudson Bay), USA (Indiana, Ohio), Emsian–Eifelian; England (?Devon), Russia (northern Urals, eastern slope of Urals, Kuznetsk Basin), Givetian | LDEV-MDEV
+      Habrostroma FAGERSTROM, 1982 [*Stromatopora proxilaminata Fagerstrom, 1961, p. 8] | Silurian (Pridoli)–Upper Devonian (Frasnian): Estonia, USA (New York, Virginia), Pridoli; Canada (Arctic Island), USA (New York, Virginia), Lochkovian; ab Habrostroma Fig. 469 | USIL-UDEV
+      Syringostroma NICHOLSON, 1875 [*S. densum] | Lower Devonian (Lochkovian)–Middle Devonian (Givetian): Canada (Arctic Island), Lochkovian; Canada (southern Ontario, Hudson Bay), USA (Michigan, Ohio), Emsian–Eifelian; USA (Missouri), Middle Devonian; USA (Indiana, Ohio), Givetian | LDEV-MDEV
+        = Stylodictyon Nicholson & Murie, 1878
+    Family PARALLELOSTROMATIDAE Bogoyavlenskaya, 1984
+      Parallelostroma NESTOR, 1966a [*Stromatopora typica Rosen, 1867, p. 58] | Silurian (Wenlock)–Lower Devonian, ?Middle Devonian, Upper Devonian (?Frasnian): Mongolia, Russia (Pechora Basin, Pre-Urals), Ukraine (Podolia), Wenlock; Canada (Quebec), China (Inner Mongolia) Estonia, Russia (eastern Urals), Fig. 470 | LSIL-UDEV
+      Parallelopora BARGATZKY, 1881a [*P. ostiolata Bargatzky, 1881a, p. 292] | Silurian (upper Ludlow)–Middle Devonian (Givetian): Sweden (Scania, Gotland), upper Ludlow; Czech Republic (Bohemia), Pragian; Australia (Victoria), Canada (Arctic Island), Emsian; Canada (Arctic Island), Czech Republic (Bohemia), Morocco, USA (Indiana), Eifelian; Belgium (Ardennes), Canada (Manitoba), France (Boulonnais), Germany (Eifel, Rhineland, Sauerland), Russia (Kuznetsk Basin), Givetian; China (Guangxi, Hunan, Sichuan), Germany (Eifel), Russia (South Urals), Middle Devonian | USIL-MDEV
+    Family STACHYODITIDAE Khromykh, 1967
+      Stachyodes BARGATZKY, 1881b [*S. ramosa Bargatzky, 1881b, p. 691] | Lower Devonian (?Lochkovian), Middle Devonian (Eifelian)–Upper Devonian (Frasnian, ?Famennian): Australia (New South Wales), ?Lochkovian; Afghanistan, Kara-Kalpak, China (Guangxi, Sichuan, Hunan), England (Devon), Germany (Eifel), Russia (Kuznetsk Basin, Pechora Basin, Urals, Pre-Urals), Uzbekistan, Middle Devonian; Belgium (Ardennes), Tien Shan, China (Qinghai), Germany (Sauerland), Russia (Kuznetsk Basin), Vietnam, Eifelian; Afghanistan, Australia (Canning Basin, Queensland), Belgium (Ardennes), Canada (Alberta, British Columbia, Manitoba), China (Guangxi, Guizhou, southern Qinghai), Czech Republic (Moravia), Germany (Eifel), Russia (Kuznetsk Basin), Thailand, USA (Missouri), Givetian; Afghanistan, Australia (Canning Basin, Queensland), Belgium (Ardennes), Canada (Alberta, Saskatchewan), Tien Shan, Zeravshan Ridge, China (Guangxi, Guizhou, Yunnan), Czech Republic (Bohemia), France (Boulonnais), Germany (Rhineland), Iran (Kerman), Poland (Holy Cross Mountains), Russia (northeastern Siberia, Pechora Basin, Timan), USA (Iowa, Missouri), Vietnam, Frasnian; Russia (western Pre-Urals), ?Famennian | LDEV-UDEV
+        = Sphaerostroma Gurich, 1896
+  Order AMPHIPORIDA Rukhin, 1938
     Family AMPHIPORIDAE Rukhin, 1938
-      Amphipora Schulz, 1883 [*Caunopora ramosa Phillips, 1841, p. 19, SD Stearn, 1997c, p. 839]
-      Euryamphipora Klovan, 1966 [*E. platyformis]
-      Paramphipora Yavorsky, 1955 [*P. mirabilis]
-      Nguyen Hung & Mistiaen, 1997 | | SIL
-      Clavidictyon Sugiyama, 1939 [*C. columnare] | | SIL
-      Eostachyodes Dong & Wang, 1982 [*E. compacta] | | LDEV
-      Paschkoviella Kosareva, 1979 [*P. aequicrassa] | | MDEV
-      Perplexostroma Bogoyavlenskaya, 1981 [*Stromatopora dzvenigorodensis Riabinin, 1953, p. 51] | | SIL
-      Pseudoactinostroma Lessovaja, 1970 [*P. hamidulense Lessovaja, 1970, p. 82] | | MDEV
-      ?Pseudostromatopora Dong, 1991 [*P. yushuensis Dong, 1991, p. 71] | | MDEV
-      Taymyrostroma Khromykh, 2001 [*T. taymyrensis] | | UORD
-      Pulchrilaminidae Webby, 1993
-      Stratodictyon Webby, 1969
-      Pulchrilamina Toomey & Ham, 1967 [*P. spinosa Toomey & Ham, 1967, p. 983, pl. 128,1–4] | | LORD
-      Archaeolynthus Taylor, 1910 [*Monocyathus porosus R. Bedford & W. R. Bedford, 1934, p. 2] | | CAM
-      Kyarocyathus Kruse, 1982 [*K. duplus] | | CAM
-      Palaeoconularia Chudinova, 1959 [*P. prima] | | CAM
-      ?Butakovicyathus Zhuravleva, 1980 [*B. butakovi]
-      Cyathophyllum (Orthocyathus) Merriam, 1974 | | CAM
-      Sajanolynthus Vologdin & Kashina, 1972 [*S. desideratus] | | CAM
-      Globosocyathidae Okuneva, 1969 | | CAM
-      Propriolynthus Okuneva, 1967 [*Archaeolynthus vologdini Yakovlev, 1956, p. 855] | | CAM
-      Melkanicyathus Belyaeva, 1969 [*M. limitatus] | | CAM
-      Dokidocyathus Taylor, 1910 [*D. simplicissimus] | | CAM
-      Subtilocyathus Vologdin, 1960 [*Archaeocyathus subtilis Vologdin, 1932, p. 41] | | CAM
-      Kymbecyathus Debrenne & Kruse, 1986 [*K. avius] | | CAM
-      Dentatocyathus Okuneva, 1972 [*D. maritimus] | | CAM
-      Kisasacyathus Konyushkov, 1972 [*K. microtumulatus] | | CAM
-      Nochoroicyathus Zhuravleva, 1951 [*N. mirabilis] | | CAM
-      Robustocyathellus Konyushkov, 1972 [*R. spinosus] | | CAM
-      Rotundocyathus Vologdin, 1960 [*R. rotaceus] | | CAM
-      Stapicyathus Debrenne, 1964 [*Archaeocyathus stapipora Taylor, 1910, p. 118] | | CAM
-      Deceptioncyathus Gravestock, 1984 [*D. synapticulosus] | | CAM
-      Khirgisocyathus Voronin, 1988 [*K. primus] | | CAM
-      Thalamocyathus Gordon, 1920 [*Archaeocyathus trachealis Taylor, 1910, p. 125] | | CAM
-      Gordonicyathus Zhuravleva, 1959 [*Thalamocyathus gerassimovensis Krasnopeeva, 1955, p. 95] | | CAM
-      Sagacyathus Kruse, 1982 [*S. stonyx] | | CAM
-      Stillicidocyathus Ting, 1937 [*Coscinocyathus aulax Taylor, 1910, p. 139]
-      Svetlanocyathus Missarzhevskiy & Rozanov, 1962 [*S. primus] | | CAM
-      Taylorcyathus Vologdin, 1955 [*Cyclocyathus subtersiensis Vologdin, 1940b, p. 63] | | CAM
-      Afiacyathus Voronin, 1962 [*A. lativallum] | | CAM
-      Gnaltacyathus Kruse, 1982 [*G. nodus] | | CAM
-      Hyptocyathus Kruse, 1978 [*H. licinus] | | CAM
-      Inessocyathus Debrenne, 1964 [*Archaeocyathus spatiosus Bornemann, 1886, p. 59] | | CAM
-      Mackenziecyathus Handfield, 1971 [*M. bukryi] | | CAM
-      Rasetticyathus Debrenne, 1971 [*R. iglesiensis] | | CAM
-      Ussuricyathellus Voronin, 1988 [*U. bellus] | | CAM
-      Sajanocyathidae Vologdin, 1956 [*S. ussovi] | | CAM
-      Kiwicyathus Debrenne & Kruse, 1986 [*K. nix] | | CAM
-      Palmericyathus Handfield, 1971 [*Ethmophyllum lineatum Greggs, 1959, p. 66] | | CAM
-      Robertocyathus Rozanov, 1969 [*R. polaris]
-      Kordecyathidae Missarzhevskiy, 1961 | | CAM
-      Polycyathus Vologdin, 1928 [*Polycyathus heterovallum Vologdin, 1928, p. 36]
-      Milaecyathus Debrenne & Zhuravlev, 2000 [*Ladaecyathus melnikovae Zhuravlev in Voronin & others, 1982, p. 79] | | CAM
-      Vologdinocyathidae Yaroshevich, 1957 | | CAM
-      Vologdinocyathus Yaroshevich, 1957 [*V. erbiensis] | | CAM
-      Gumbycyathus Kruse, 1982 [*G. pythoni] | | CAM
-      Kordecyathus Missarzhevskiy, 1961 [*K. shiveligensis] | | CAM
-      Sanarkophyllum Debrenne & Kruse, 1986 [*Formosocyathus antarcticus Hill, 1964c, p. 616] | | CAM
-      Tegerocyathus Krasnopeeva, 1955 [*Ethmophyllum abakanensis Vologdin, 1940b, p. 69] | | CAM
-      Isiticyathus Korshunov, 1972 [*?Tumulifungia ultra Korshunov in Zhuravleva, Korshunov, & Rozanov, 1969, p. 38]
-      Plicocyathus Vologdin, 1960 [*P. krassnyi] | | CAM
-      Geocyathidae Debrenne, 1964 [*Thalamocyathus botomanensis Zhuravleva in Zhurav­ leva & Zelenov, 1955, p. 71] | | CAM
-      Konjuschkovicyathus Debrenne & Zhuravlev, 2000 [*Jakutocyathus spinosus Konyushkov, 1972, p. 140] | | CAM
-      Sclerocyathus Vologdin, 1960 [*S. scrofulosus] | | CAM
-      Tologoicyathus Voronin, 1988 [*T. ichituinicus] | | CAM
-      Annulofungia Krasnopeeva, 1955 [*Anulocyathus taylori Krasnopeeva, 1937, p. 34] | | CAM
-      Hemithalamocyathus Ting, 1937 [*Archaeocyathus sibiricus Toll, 1899, p. 40] | | CAM
-      Kosticyathus Debrenne & Zhuravlev, 2000 [*Porocyathus sheglovi Konyushkov, 1972, p. 138]
-      Sekwicyathus Handfield, 1971 [*S. nahanniensis] | | CAM
-      Yukonocyathus Handfield, 1971 [*Y. francesi] | | CAM
-      Gloriosocyathus Rozanov, 1969 [*G. permultus] | | CAM
-      Kijacyathus Zhuravleva, 1959 [*K. chomentovskii] | | CAM
-      Aporosocyathus Kruse, 1978 [*A. mucroporus] | | CAM
-      Flexanulus Debrenne, 1975 [*F. oosthuizeni]
-      Protocyathus Ford, 1878 [*P. rarus] | | CAM
-      Qinlingocyathus Yang & Yuan, 2012 [*Q. astomus] | | CAM
-      Carinacyathus Vologdin, 1932 [*C. loculatus] | | CAM
-      Vologdinocyathellus Konyushkov, 1972 [*V. schischlovi] | | CAM
-      Angaricyathus Zhuravleva, 1965 [*A. cyrenovi] | | CAM
-      Aulocricus Debrenne, 1987 [*A. arellani] | | CAM
-      Cordilleracyathus Handfield, 1971 [*C. blussoni] | | CAM
-      Parethmophyllum Debrenne, 1987 [*Ethmophyllum cooperi Okulitch in Cooper & others, 1952, p. 29] | | CAM
-      Clathrithalamus Debrenne & Kruse, 1986 [*C. mawsoni] | | CAM
-      Olgaecyathus Borodina, 1974 [*O. fistulosus] | | CAM
-      Clathricyathellus Borodina, 1974 [*Clathricyathus robustus Vologdin, 1932, p. 53] | | CAM
-      Tercyathellus Borodina, 1974 [*T. capisterium] | | CAM
-      Didymocyathus Debrenne & Rozanov, 1972 [*D. hillae] | | CAM
-      Wrighticyathus Kruse, 1978 [*W. nexus] | | CAM
-      Erismacoscinus Debrenne, 1958 [*E. marocanus] | | CAM
-      Pilodicoscinus Debrenne & Jiang, 1989 [*P. yuani] | | CAM
-      Yhecyathus Belyaeva & Yuan, 1995 [*Y. futchinensis] | | CAM
-      Kotuyicoscinus Sundukov, 1983 [*K. minaevae] | | CAM
-      Crucicyathus Gravestock, 1984 [*C. repandus] | | CAM
-      Agyrekocyathus Konyushkov, 1967 [*A. malovi]
-      Xestecyathus Kruse, 1982 [*X. zigzag] | | CAM
-      Polycoscinidae Debrenne, 1964 [*P. contortus] | | CAM
-      Lunulacyathus Debrenne, 1973 [*Coscinocyathus minimiporus R. Bedford & J. Bedford, 1937, p. 37] | | CAM
-      Veronicacyathus Debrenne, 1973 [*V. frondeus Debrenne, 1973, p. 20]
-      Zonacoscinus Debrenne, 1971 [*Z. tumulosus]
-      Orienticyathus B e ly a e va, 1969 [*O. mamontovi] | | CAM
-      Ethmocoscinus Simon, 1939 [*Coscinocyathus papillipora R. Bedford & W. R. Bedford, 1934, p. 4] | | CAM
-      Geyericoscinus Debrenne & Zhuravlev, 2000 [*Coscinocyathus equiporus Debrenne, 1959b, p. 8] | | CAM
-      Coscinoptycta Broili, 1915
-      Coscinoptycha Taylor, 1910 [*Coscinoptycha convoluta Taylor, 1910, p. 141] | | CAM
-      ?Statanulocyathus Debrenne, 1975 [*S. oosthuizeni] | | CAM
-      Tatijanaecyathidae Korshunov, 1976 [*M. sibiricus] | | CAM
-      Porocoscinus Debrenne, 1964 [*P. flexibilis] | | CAM
-      Geniculicyathus Debrenne, 1960 [*G. varius] | | CAM
-      Mootwingeecyathus Kruse, 1982 [*M. mootwingeensis] | | CAM
-      Hupecyathus Debrenne, 1964 [*H. sphinctoides] | | CAM
-      ?Complicatocyathus Yaroshevich, 1990 [*C. rozanovi] | | CAM
-      Gerbicanicyathus Belyaeva, 1969 [*G. emili] | | CAM
-      Mirandocyathus Belyaeva, 1974 [*M. artus]
-      Polythalamia Debrenne & Wood, 1990 [*P. americana] | | CAM
-      Tylocyathus Vologdin, 1977 [*T. inaequilateralis] | | CAM
-      Acanthopyrgus Handfield, 1967 [*Acanthopyrgus yukonensis Handfield, 1967, p. 209] | | CAM
-      Tubericyathus Vologdin, 1977 [*T. clathratus] | | CAM
-      Coscinocyathus Bornemann, 1884 [*C. dianthus] | | CAM
-      Mawsonicoscinus Debrenne & Kruse, 1986 [*M. sigmoides] | | CAM
-      Calyptocoscinus Debrenne, 1964 [*Coscinocyathus cornucopiae Bornemann, 1884, p. 704] | | CAM
-      Loculicyathida Vologdin, 1961 | | CAM
-      Loculocyathidae Zhuravleva, 1954 | | CAM
-      Loculicyathus Vologdin, 1931 [*L. tolli] | | CAM
-      Mikhnocyathus Maslov, 1957 [*M. zolaensis] | | CAM
-      Neoloculicyathus Voronin, 1974 [*N. primus] | | CAM
-      Sakhacyathus Debrenne & Zhuravlev, 1990 [*Paranacyathus subartus Zhuravleva, 1960b, p. 291] | | CAM
-      Chankacyathus Yakovlev, 1959 [*C. strachovi] | | CAM
-      Anthomorpha Bornemann, 1884 [*A. margarita] | | CAM
-      Tollicyathus Chernysheva, 1960 [*T. ishensis] | | CAM
-      Shiveligocyathus Missarzhevskiy, 1961 [*S. vesiculoides] | | CAM
-      Dictyocyathidae Taylor, 1910 | | CAM
-      Cellicyathus Debrenne & Zhuravlev, 1990 [*Maturocyathus ornatus Fonin, 1985, p. 118] | | CAM
-      Chouberticyathus Debrenne, 1964 [*C. clatratus] | | CAM
-      ?Retilamina Debrenne & James, 1981 [*R. amourensis]
-      Claruscoscinus Handfield, 1971 [*Eucyathus billingsi Vologdin, 1940b, p. 48] | | CAM
-      Fenestrocyathus Handfield, 1971 [*F. complexus] | | CAM
-      Protopharetra Bornemann, 1884 [*P. polymorpha Bornemann, 1886, p. 46] | | CAM
-      Spirocyathella Vologdin, 1939 [*S. kyzlartauensis] | | CAM
-      Archaeocyathus Billings, 1861 [*A. atlanticus Billings, 1861, p. 5] | | CAM
-      Arrythmocricus Debrenne & James, 1981 [*A. kobluki] | | CAM
-      Pycnoidocyathus Taylor, 1910 [*P. synapticulosus]
-      Archaeosycon Taylor, 1910 [*Archaeocyathus billingsi Walcott, 1886, p. 74] | | CAM
-      Agastrocyathus Debrenne, 1964 [*Protopharetra gregaria Debrenne, 1961, p. 21] | | CAM
-      Gabrielsocyathus D e b r e n n e, 1964 [*Metacoscinus gabrielsensis Okulitch, 1955b, p. 61]
-      Metacyathellus Debrenne & Zhuravlev, 1990 [*Metaldetes? caribouensis Handfield, 1971, p. 64] | | CAM
-      Jugalicyathus Gravestock, 1984 [*J. tardus] | | CAM
-      Metaldetes Taylor, 1910 [*M. cylindricus]
-      Changicyathus Debrenne & Zhuravlev, 1990 [*Cambrocyathellus tenuicaulus Zhang & Yuan, 1985, p. 523] | | CAM
-      Naimarkcyathus Wrona & Zhuravlev, 1996 [*N. elenae] | | CAM
-      Warriootacyathus Gravestock, 1984 [*W. wilkawillinensis]
-      Syringocnemidae Taylor, 1910 | | CAM
-      Tuvacnema Debrenne & Zhuravlev, 1990 [*Syringocnema tannuolensis Rodionova in Zhuravleva & others, 1967, p. 106] | | CAM
-      Syringocnemidae Taylor, 1910 | | CAM
-      Syringocnema Taylor, 1910 [*S. favus] | | CAM
-      Pseudosyringocnema Handfield, 1971 [*P. uniporus] | | CAM
-      Kruseicnemididae Debrenne & Zhuravlev, 1990 [*Syringocnema gracilis Gordon, 1920, p. 699] | | CAM
-      Fragilicyathus Belyaeva, 1969 [*F. zhuravlevae] | | CAM
-      Altaicyathus Vologdin, 1932 [*A. notabilis] | | CAM
-      Archaeophyllida Okulitch, 1943 [*A. edelsteini Vologdin, 1931, p. 62]
-      Beticocyathus Simon, 1939 [*B. beticus]
-      Bicyathus Vologdin, 1939 [*B. angustus]
-      Butovia Vologdin, 1931 [*B. serrata]
-      Dendrocyathus Okulitch & Roots, 1947 [*D. unexpectans]
-      Echinocyathus Vologdin, 1960 [*E. bilateralis]
-      Exocyatha Okulitch, 1943 [*E. australis]
-      Gorskinocyathus Vologdin, 1960 [*Archaeocyathus gorskinensis Vologdin, 1940b, p. 60]
-      Labyrinthocyathidae Yaroshevich, 1962
-      Labyrinthocyathus Yaroshevich, 1962 [*L. grandiporosus]
-      Labyrinthomorpha Vologdin, 1931 [*L. tolli]
-      Labyrinthomorphida Vologdin, 1961
-      Labyrinthomorphina Vologdin, 1961
-      Nevadacyathus Okulitch, 1943 [*Archaeocyathus septaporus Okulitch, 1935b, p. 101]
-      Protocyclocyathus Vologdin, 1955 [*Cyclocyathus irregularis Vologdin, 1940b, p. 62]
-      Somphocyathus Taylor, 1910 [*S. coralloides]
-      Squamella Vologdin, 1977 [*S. prima]
-      Tabulacyathus Vologdin, 1932 [*T. taylori]
-      Tannuolacyathidae Debrenne, 1964 [*T. multiplex]
-      Tersia Vologdin, 1931 [*T. filiforma]
-      Turgidocyathus Vologdin, 1960 [*T. ippolitovensis]
-      Vesiculoida Vologdin, 1956
-      Vesiculoidae Vologdin, 1931
-      Turgorocyathus Skorlotova, 2013
-      Angustocyathus Skorlotova, 2013
-      Gonamispongia Korshunov, 1968 [*G. ignorabilis] | | CAM
-      Pterocyathidae Jankauskas, 1965 | | CAM
-      Vologdinophyllum Radugin, 1962 [*V. chachlovi] | | CAM
-      Manaella Jankauskas, 1964 [*M. basaica]
-      Leibaella Jankauskas, 1964 [*L. elovica] | | CAM
-      Dubius Jankauskas, 1969 [*D. uncatus] | | CAM
-      Ramifer Jankauskas, 1969 [*R. giratus] | | CAM
-      Akademiophyllidae Radugin, 1964 | | CAM
-      Akademiophyllum Radugin, 1964 [*A. cornuforme] | | CAM
-      Erphyllum Radugin, 1966 [*E. bephylleforme] | | CAM
-      Striatocyathidae Vologdin & Jankauskas, 1968 | | CAM
-      Striatocyathus Vologdin & Jankauskas, 1968 [*S. murtukensis]
-      Achorocyathus Jankauskas, 1969 [*A. perbellus] | | CAM
-      Rarocyathus Vologdin & Jankauskas, 1968 [*R. tubulosus] | | CAM
-      Proarchaeocyathus Radugin, 1966 [*P. manae] | | CAM
-      Argunicyathus Fonin, 1985
-      Bijacoscinus Krasnopeeva, 1978
-      Coscinophyllina Radugin, 1966
-      Coscinophyllum Radugin, 1966
-      Gamocyathidae Vologdin, 1961
-      Gunnicyathus Han & others, 2008
-      Involucrocyathus Yang & others, 2007
-      Leptosocyathella Rozanov, 1973
-      Mongolocyathus Rozanov, 1973
-      Protophyllum Radugin, 1966
-      Saocyathus Kashina & Jankauskas, 1973
-      Serratocyathus Vologdin, 1960
-      Sheathcyathus Yang & others, 2005
-      Taschtagolia Radugin, 1966
-      Binatocyathus Vologdin, 1963 [*B. obliquoseptatus]
-      Buschmannia Kaever & Richter, 1976 [*B. roeringi]
-      Domophyllum Radugin, 1964
-      Lenaella Korde, 1959 [*L. reticulata] | | CAM
-      Manacyathidae Jankauskas, 1969
-      Manacyathus Jankauskas, 1969 [*M. mikroporosus]
-      Matthewcyathidae Okulitch, 1943
-      Matthewcyathus Okulitch, 1940 [*Archaeocyathus pavonoides Matthew, 1886, p. 29]
-      Pentaphyllum Radugin, 1964 [*S. plasticus]
-      Tanchocyathus Vologdin, 1963 [*T. amgaensis]
-      Trifoliophyllum Radugin, 1966 [*T. mirabile]
-      Trigonophyllum Radugin, 1966 [*T. inexpectum]
-      Tuvinia Krasnopeeva, 1972 [*T. prima]
-      Tuvinidae Krasnopeeva, 1972
-      Yakovlevites Korde, 1979 [*Yakovlevia granulosa Vologdin, 1931, p. 36]
-      Stictostroma Parks, 1936 | | DEV
-      Merliidae Kirkpatrick, 1908 | | LCAM
-      Demospongiae Sollas, 1885
-      Hadromerida Topsent, 1894
-      Poecilosclerida Topsent, 1928 | | MCAM
-      Syringoidea Krasnopeeva, 1953 | | MCAM
-      Ethmophyllidae Okulitch, 1943 | | CAM
-      Coelocyathus Vologdin, 1933
-      Polycyathus Vologdin, 1928 | | LCAM
-      Halichondrida Gray, 1867
-  Order Haplosclerida Topsent, 1928. In J. N. A.
+      Amphipora SCHULZ, 1883 [*Caunopora ramosa Phillips, 1841, p. 19, SD Stearn, 1997c, p. 839] | ?middle Silurian, upper Silurian (Ludlow)–Upper Devonian (upper Famennian): Russia (Belyj Island), ?middle Silurian; Estonia, Russia (Urals, Kuznetsk Basin, central Siberia, Timan), Sweden (Gotland), Tien Shan, Ludlow; Canada (Arctic Island), China (Xinjiang), Russia (central and eastern Siberia, Salair, Kuznetsk Basin), Tien Shan, USA (Alaska), Lower Devonian; cosmopolitan at lower paleolatitudes, Middle Devonian; cosmopolitan at lower paleolatitudes, Frasnian; China (Guangxi), Russia (Pechora Basin), Famennian; Belgium, northeastern France, Germany (Sittard), upper Famennian or Strunian | SIL-UDEV
+        = Haraamphipora Rukhin, 1938
+      Clathrodictyella BOGOYAVLENSKAYA, 1965a [*Amphipora turkestanica Lessovaja, 1962, p. 117] | Silurian (Ludlow): Russia (eastern Urals), Uzbekistan (Tien Shan) | USIL
+      Euryamphipora KLOVAN, 1966 [*E. platyformis] | Middle Devonian (Givetian)–Upper Devonian (Frasnian): Australia (Queensland), France (Boulonnais), Givetian; Afghanistan, Australia (West Australia), Canada (Alberta, Saskatchewan), Frasnian | MDEV-UDEV
+        ? = Solidostroma Khromykh, 1974a
+      Novitella BOGOYAVLENSKAYA IN BOGOYAVLENSKAYA & DAN’SHINA, 1984 [*Paramphipora tchussovensis Yavorsky, 1955, p. 159] | Upper Devonian (Frasnian): Russia (Tsaritsin, now Volgograd region, eastern and western Urals) | UDEV
+      Paramphipora YAVORSKY, 1955 [*P. mirabilis] | Silurian (?Wenlock, Ludlow)–Upper Devonian: Russia (Belyj Island), ?Wenlock; Russia (northwestern Kuznetsk Basin, Salair, western Pre-Urals, Ulachan Sis), Ludlow; Russia (northeastern Siberia, Salair), Uzbekistan, Vietnam, Lower Devonian; Kara Kalpaksk, China (Guizhou, Guangxi), Russia (Tyrgan), Turkey, Middle Devonian; France (Boulonnais), Russia (Lochitina Sea, northern Pre-Urals, western PreUrals, Kuznetsk Basin, Pechora Basin, Urals, River Chusovaya), Vietnam, Frasnian; Russia (Pechora Basin, western Pre-Urals), ?Famennian; Russia (Urals, River Ai), Vietnam, Givetian; China (Guangxi), Upper Devonian | LSIL-UDEV
+        = Vacuustroma Nguyen Hung & Mistiaen, 1997
+    Family UNCERTAIN
+      Clavidictyon SUGIYAMA, 1939 [*C. columnare] | middle Silurian–Upper Devonian (upper Famennian): Japan, middle Silurian; USAab Euryamphipora Fig. 479 | SIL-UDEV
+      Eostachyodes DONG & WANG, 1982 [*E. compacta] | Middle Devonian: China (Yunnan) | MDEV
+      Lamellistroma BOGOYAVLENSKAYA, 1977b [*L. lamelliferum Bogoyavlenskaya, 1977b, p. 18] | Lower Devonian (Lochkovian)–Middle Devonian (Eifelian): Russia (eastern Urals), Lochkovian; Russia (eastern trans-Urals), Pragian–Emsian; Russia (eastern Urals), Eifelian | LDEV-MDEV
+      Paschkoviella KOSAREVA, 1979 [*P. aequicrassa] | Middle Devonian (Eifelian): Fig. 481 | MDEV
+      Perplexostroma BOGOYAVLENSKAYA, 1981 [*Stromatopora dzvenigorodensis Riabinin, 1953, p. 51] | Silurian (Ludlow–Pridoli): Ukraine (Podolia) | USIL
+      Praeidiostroma BOGOYAVLENSKAYA, 1971a [*P. praecox] | Silurian (Ludlow): Russia (eastern slope of Urals) | USIL
+      Pseudoactinostroma LESSOVAJA, 1970 [*P. hamidulense Lessovaja, 1970, p. 82] | Middle Devonian (Eifelian): Central Asia (Zeravshan Mountains) | MDEV
+      ?Pseudostromatopora DONG, 1991 [*P. yushuensis Dong, 1991, p. 71] | Middle Devonian– Upper Devonian: China (Qinghai, Tibet) | MDEV-UDEV
+      Taymyrostroma KHROMYKH, 2001 [*T. taymyrensis] | Upper Ordovician (Katian): Russia (Taimyr Peninsula) | UORD
+Class UNCERTAIN
+Class UNCERTAIN Order PULCHRILAMINIDA Webby, 2012
+  Family PULCHRILAMINIDAE Webby, 1993
+    Pulchrilamina TOOMEY & HAM, 1967 [*P. spinosa Toomey & Ham, 1967, p. 983, pl. 128, 1–4] | Lower Ordovician (upper Tremadocian–Floian): Canada (Newfoundland), United States (Texas, Oklahoma), southern China (Guizhou, Hubei, Anhui) | LORD
+    ?Ianilamina PICKETT & ZHEN IN ZHEN & PICKETT, 2008 [*I. kirkupensis Pickett & Zhen in Zhen & Pickett, 2008, p. 64, fig. 5A–H, J] | Middle Ordovician (lower Darriwilian): Australia (New South Wales) | MORD
+    Zondarella KELLER & FLUGEL, 1996 [*Z. communis Keller & Flugel, 1996, p. 188, pl. 47, 1, 7, 9] | Middle Ordovician (Dapingian): Argentina (Precordillera), Canada (?Newfoundland) | MORD
+  Order MONOCYATHIDA Okulitch, 1935
+    Family MONOCYATHIDAE R. Bedford & W. R. Bedford, 1934
+      Archaeolynthus TAYLOR, 1910 [*Monocyathus porosus R. Bedford & W. R. Bedford, 1934, p. 2] | lower Cambrian (Tom.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Australia, Antarctica, Morocco, Iberia | LCAM
+        = Ventriculocyathus Vologdin, 1928
+      Kyarocyathus KRUSE, 1982 [*K. duplus] | lower Cambrian (Bot.1–Bot.2): Mongolia, Australia | LCAM
+    Family PALAEOCONULARIIDAE Chudinova, 1959
+      Palaeoconularia CHUDINOVA, 1959 [*P. prima] | lower Cambrian (Bot.1–Bot.3): Altay Sayan, Tuva, Mongolia, Transbaikalia | LCAM
+        = Laminaecyathus Yazmir in Vologdin & Yazmir, 1966
+      ?Butakovicyathus ZHURAVLEVA, 1980 [*B. butakovi] | lower Cambrian (Atd.4–Bot.1): Altay Sayan | LCAM
+    Family TUMULIOLYNTHIDAE Rozanov, 1966
+      Tumuliolynthus ZHURAVLEVA, 1963b [*Rhabdocyathus tubexternus Vologdin, 1932, p. 64] | lower Cambrian (Tom.2–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Australia, Antarctica, Falkland Islands (allochthonous), Morocco, Iberia.——Fi g. 526, 1. *T. tubexternus (Vologdin), Verkhneynyrga Formation, Botoman, Lebed’ River, Altay Mountains, Altay Sayan, Russia, holotype, TsNIGRm 209a/2957, transverse section, x3 (Vologdin, 1932) | LCAM
+        = Papulicyathus Vologdin, 1977
+    Family SAJANOLYNTHIDAE Rozanov, 1989
+      Sajanolynthus VOLOGDIN & KASHINA, 1972 [*S. desideratus] | lower Cambrian (Bot.1): Altay Sayan, Far East | LCAM
+        = Pustulicyathus Vologdin, 1977
+    Family GLOBOSOCYATHIDAE Okuneva, 1969
+      Propriolynthus OKUNEVA, 1967 [*Archaeolynthus vologdini Yakovlev, 1956, p. 855] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East | LCAM
+        = Globosocyathus Okuneva, 1969
+      Melkanicyathus BELYAEVA, 1969 [*M. limitatus] | lower Cambrian (Bot.1): Altay Sayan, Far East | LCAM
+        = Phymatocyathus Vologdin, 1977
+    Family FAVILYNTHIDAE Debrenne, 1989
+      Favilynthus DEBRENNE IN ZHURAVLEVA, 1974a [*Monocyathus mellifer R. Bedford & W. R. Fig. 526. Tumuliolynthidae, Sajanolynthidae, Globosocyathidae, and Favilynthidae (p. 926–928). Sajanolynthus 23a3b Melkanicyathus 4a 4b Favilynthus 5b5a1 Tumuliolynthus 6a 6b Robertiolynthus Propriolynthus Bedford, 1936, p. 12] | lower Cambrian (Atd.1–Bot.3): Altay Sayan, Tuva, Mongolia, Far East, Australia, Antarctica, Falkland Islands (allochthonous) | LCAM
+      Robertiolynthus ZHURAVLEV IN VORONOVA & OTHERS, 1987 [*R. handfieldi] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Canada | LCAM
+        = Veolynthus Boyarinov & Konyaeva in Zhuravleva & others, 1997a
+  Order AJACICYATHIDA R. Bedford & J. Bedford, 1939
+    Suborder DOKIDOCYATHINA Vologdin, 1957
+      Superfamily DOKIDOCYATHOIDEA R. Bedford & W. R. Bedford, 1936
+        Family DOKIDOCYATHIDAE R. Bedford & W. R. Bedford, 1936
+          Dokidocyathus TAYLOR, 1910 [*D. simplicissimus] | lower Cambrian (Tom.2–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Australia, Antarctica, Morocco, Iberia | LCAM
+        Family DOKIDOCYATHELLIDAE Debrenne, 1964
+          Dokidocyathella ZHURAVLEVA, 1960b [*D. incognita] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Altay Sayan, Tuva, Far East | LCAM
+          Incurvocyathus ROZANOV IN ROZANOV & MISSARZHEVSKIY, 1966 [*I. voronovae] | lower Cambrian (Atd.2–Bot.1): Altay Sayan, Tuva | LCAM
+        Family CORDOBICYATHIDAE Perejon, 1975
+          Cordobicyathus PEREJON, 1975a [*C. deserti] | lower Cambrian (Atd.2): Iberia, Germany, Poland | LCAM
+      Superfamily KIDRJASOCYATHOIDEA Rozanov, 1964
+        Family KIDRJASOCYATHIDAE Rozanov, 1964
+          Kidrjasocyathus ROZANOV, 1960b [*K. uralensis] | lower Cambrian (Atd.2–Bot.1): Altay Sayan, Urals | LCAM
+      Superfamily KALTATOCYATHOIDEA Rozanov, 1964
+        Family KALTATOCYATHIDAE Rozanov, 1964
+          Kaltatocyathus ROZANOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*K. kaschinae] | lower Cambrian (Atd.1–Bot.1): Altay Sayan, Transbaikalia, Far East, Australia | LCAM
+            = Aroonacyathus Gravestock, 1984
+      Superfamily PAPILLOCYATHOIDEA Rozanov, 1989
+        Family PAPILLOCYATHIDAE Rozanov, 1989
+          Papillocyathus ROZANOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*P. vacuus] | lower Cambrian (Atd.4– Bot.1): Altay Sayan | LCAM
+      Superfamily SOANICYATHOIDEA Rozanov, 1964
+        Family SOANICYATHIDAE Rozanov, 1964
+          Subtilocyathus VOLOGDIN, 1960 [*Archaeocyathus subtilis Vologdin, 1932, p. 41] | lower Cambrian (Atd.2–Bot.1): Altay Sayan, Tuva, Mongolia | LCAM
+            = Soanicyathus Rozan ov in Zhuravleva, Konyushkov, & Rozanov, 1964
+          Batschykicyathus ZHURAVLEV IN ZHURAVLEV, ZHURAVLEVA, & FONIN, 1983 [*B. angulosus] | lower Cambrian (Atd.4): Siberian Platform | LCAM
+        Family ZHURAVLEVAECYATHIDAE Rozanov, 1989
+          Zhuravlevaecyathus ROZANOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*Z. pulchellus] | lower Cambrian (Bot.1): Altay Sayan | LCAM
+      Superfamily KYMBECYATHOIDEA Debrenne, Rozanov, & Zhuravlev, 1989
+        Family KYMBECYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Kymbecyathus DEBRENNE & KRUSE, 1986 [*K. avius] | lower Cambrian (Atd.4–Bot.3): Australia, Antarctica | LCAM
+    Suborder AJACICYATHINA R. Bedford & J. Bedford, 1939
+      Superfamily BRONCHOCYATHOIDEA R. Bedford & J. Bedford, 1936
+        Family AJACICYATHIDAE R. Bedford & J. Bedford, 1939
+          Ajacicyathus R. BEDFORD & J. BEDFORD, 1939 [*Archaeocyathus ajax Taylor, 1910, p. 118] | lower Cambrian (Atd.1–Toy.2): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East, Australia, Antarctica, Sardinia, France, Canada | LCAM
+            = Loculicyathellus Debrenne, 1969a
+          Davidicyathus DEBRENNE, ROZANOV, & ZHURAVLEV, 1990 [*?Loculicyathus racemiferus Gravestock, 1984, p. 48] | lower Cambrian (Atd.4): Australia | LCAM
+          Dentatocyathus OKUNEVA, 1972 [*D. maritimus] | lower Cambrian (Bot.1): Altay Sayan, Tuva, Mongolia, Fig. 531 | LCAM
+          Iljinicyathus ZHURAVLEVA, 1972b [*I. ulanbatoriensis] | lower Cambrian (Atd.2– Atd.4): Mongolia | LCAM
+          Kisasacyathus KONYUSHKOV, 1972 [*K. microtumulatus] | lower Cambrian (Atd.4–Bot.3): Altay Sayan, Tuva, Mongolia, Far East, Australia, Antarctica | LCAM
+            = Prethmophyllum Debrenne, 1974c
+          Nochoroicyathus ZHURAVLEVA, 1951 [*N. mirabilis] | lower Cambrian (Tom.1– Bot.3): Siberian Platform, Kolyma, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Kazakhstan, Australia, South China, Morocco, Iberia, France, Sardinia, Germany, Serbia | LCAM
+            = Ajacicyathellus Debrenne, 1958
+          Orbiasterocyathus ZHURAVLEVA IN REPINA & OTHERS, 1964 [*O. geri] | lower Cambrian (Atd.3–Atd.4): Altay Sayan | LCAM
+          Orbicyathellus OSADCHAYA IN ZADOROZHNAYA, OSADCHAYA, & REPINA, 1973 [*O. bogradi] | lower Cambrian (Atd.1–Atd.4): Siberian Platform, Altay Sayan, Mongolia | LCAM
+          Orbicyathus VOLOGDIN, 1937b [*O. mongolicus] | lower Cambrian (Tom.4–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Morocco | LCAM
+          Robustocyathellus KONYUSHKOV, 1972 [*R. spinosus] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Tajikistan, South China, Canada | LCAM
+          Rotundocyathus VOLOGDIN, 1960 [*R. rotaceus] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, South China, Morocco, Iberia, France, Sardinia | LCAM
+          Sibirecyathus VOLOGDIN, 1937b [*S. naletovi] | lower Cambrian (Tom.3–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, South China, Morocco, Iberia, France, Sardinia, Germany | LCAM
+          Stapicyathus DEBRENNE, 1964 [*Archaeocyathus stapipora Taylor, 1910, p. 118] | lower Cambrian (Atd.2–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Australia, Antarctica, South Africa (allochthonous) | LCAM
+            = Sivovicyathus Konyushkov, 1972
+          Urcyathus VOLOGDIN, 1940b [*U. asteroides] | lower Cambrian (Atd.1– Atd.2): Altay Sayan, Tuva, Mongolia, Iberia, Germany | LCAM
+            = Pectenocyathus Kashina in Repina & others, 1964
+        Family DENSOCYATHIDAE Vologdin, 1937
+          Densocyathus VOLOGDIN, 1937b [*D. sanaschticolensis] | lower Cambrian (Bot.1–Bot.3): Altay Sayan | LCAM
+          Cadniacyathus R. BEDFORD & J. BEDFORD, 1937 [*C. asperatus] | lower Cambrian (Bot.3): Australia, ?Antarctica | LCAM
+          Dailycyathus DEBRENNE, 1970a [*Paranacyathus margarita R. Bedford & J. Bedford, 1937, p. 34] | lower Cambrian (Atd.4– Bot.3): Altay Sayan, Mongolia, Tarim, South China, Australia | LCAM
+            = Joanaecyathus Gravestock, 1984
+          Deceptioncyathus GRAVESTOCK, 1984 [*D. synapticulosus] | lower Cambrian (Atd.4): Australia | LCAM
+          Khirgisocyathus VORONIN, 1988 [*K. primus] | lower Cambrian (Atd.2): Mongolia | LCAM
+          Leptosocyathellus OSADCHAYA IN OSADCHAYA & OTHERS, 1979 [*L. mirandus] | lower Cambrian (Atd.2– Atd.4): Altay Sayan, Iberia | LCAM
+          Leptosocyathus VOLOGDIN, 1937b [*L. curviseptum] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Tajikistan, Australia, Antarctica, Morocco, Iberia | LCAM
+            = Leptocyathus Vologdin, 1937b
+          Natalijaecyathus KOTEL’NIKOV, 1995 [*N. vadibalaensis] | lower Cambrian (Atd.2): Tuva | LCAM
+          Rectannulus DEBRENNE, 1977a [*R. willefertae] | lower Cambrian (Atd.4–Bot.1): Morocco | LCAM
+          Tennericyathus ROZANOV IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*T. malycanicus] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East | LCAM
+            = Memoriacyathus Yazmir in Zhuravleva, 1974a
+        Family BRONCHOCYATHIDAE R. Bedford & J. Bedford, 1936
+          Thalamocyathus GORDON, 1920 [*Archaeocyathus trachealis Taylor, 1910, p. 125] | lower Cambrian (Atd.2–Bot.3): Altay Sayan, Tuva, Mongolia, Transbaikalia, South China, Australia, Antarctica, South Africa (allochthonous), Falkland Fig. 537 | LCAM
+            = Bronchocyathus R. Bedford & J. Bedford, 1936
+          Compositocyathus ZHURAVLEVA, 1960b [*Thalamocyathus muchattensis Zhuravleva in Zhuravleva & Zelenov, 1955, p. 71] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Tuva, Transbaikalia | LCAM
+          Conannulofungia YUAN IN YUAN & ZHANG, 1980 [*C. jinshaensis] | lower Cambrian (Bot.1–Bot.2): South China | LCAM
+          Cyathocricus DEBRENNE, 1969a [*Archaeocyathus tracheodentatus R. Bedford & W. R. Bedford, 1934, p. 2] | lower Cambrian (?Atd.4– Bot.3): Altay Sayan, Tuva, Far East, Australia, Antarctica, ?Morocco | LCAM
+            = Cricopectinus Debrenne, 1970a
+          Cyclocyathella VOLOGDIN IN ZHURAVLEVA, KRASNOPEEVA, & CHERNYSHEVA, 1960 [*Cyclocyathus yakovlevi Vologdin, 1931, p. 49] | lower Cambrian (Atd.2): Altay Sayan, Tuva, Far East | LCAM
+            = Cyclocyathus Vologdin, 1928
+          Denaecyathus ZHURAVLEVA IN ZHURAVLEVA & OTHERS, 1967 [*D. biporosus] | lower Cambrian (Bot.1): Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East | LCAM
+          Gordonicyathus ZHURAVLEVA, 1959 [*Thalamocyathus gerassimovensis Krasnopeeva, 1955, p. 95] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Australia | LCAM
+            = Sichotecyathus Okuneva in Okuneva & Repina, 1973
+          Gordonifungia ROZANOV IN REPINA & OTHERS, 1964 [*G. batinensis] | lower Cambrian (Atd.3– Bot.1): Altay Sayan, ?Morocco | LCAM
+          Morenicyathus PEREJON, 1975b [*M. arruzafai] | lower Cambrian (Atd.2–Atd.3): Kolyma, Altay Sayan, Iberia | LCAM
+            = Kellericyathus Rozanov, 1973
+          Pseudotennericyathellus OSADCHAYA IN OSADCHAYA & OTHERS, 1979 [*Tennericyathus latus Osadchaya in Zadorozhnaya, Osadchaya, & Repina, 1973, p. 134] | lower Cambrian (Atd.2– Atd.4): Altay Sayan, Mongolia | LCAM
+          Sagacyathus KRUSE, 1982 [*S. stonyx] | lower Cambrian (Atd.4–Bot.3): Altay Sayan, Mongolia, Far East, Australia | LCAM
+          Stillicidocyathus TING, 1937 [*Coscinocyathus aulax Taylor, 1910, p. 139] | lower Cambrian (Bot.1–Bot.3): Altay Sayan, Tuva, Mongolia, Australia, Antarctica, South China, Iberia, Sardinia | LCAM
+            = Glaessnericyathus Debrenne, 1970a
+          Svetlanocyathus MISSARZHEVSKIY & ROZANOV, 1962 [*S. primus] | lower Cambrian (Bot.1): Altay Sayan, Tuva | LCAM
+          Taylorcyathus VOLOGDIN, 1955 [*Cyclocyathus subtersiensis Vologdin, 1940b, p. 63] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Australia, Iberia, France, Sardinia | LCAM
+            = Tersicyathus Vologdin, 1955
+          Taylorfungia PEREJON, 1989 [*Thalamocyathus synapticulosus Zhuravleva, 1955a, p. 41] | lower Cambrian (Atd.2–Atd.3): Altay Sayan | LCAM
+          Trininaecyathus ZHURAVLEVA, 1960b [*T. macroporus] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+        Family ETHMOCYATHIDAE Debrenne, 1969
+          Ethmocyathus R. BEDFORD & W. R. BEDFORD, 1934 [*E. lineatus] | lower Cambrian (Bot.3): Australia, Antarctica, Falkland Islands (allochthonous) | LCAM
+            = Ethmopectinus Debrenne, 1970a
+          Afiacyathus VORONIN, 1962 [*A. lativallum] | lower Cambrian (Atd.2–Bot.1): Tuva, Morocco, South China, Iberia, Sardinia, ?Poland | LCAM
+            = Axiculifungia F. Debrenne & M. Debrenne in F. Debrenne, M. Debrenne, & Rozanov, 1976
+          Baikalocyathus YAZMIR IN ZHURAVLEVA, 1974a [*Ethmophyllum rossicum Zhuravleva, 1960b, p. 164] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Kolyma, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Australia, ?Morocco | LCAM
+            = Nochoroicyathella Korshunov, 1983b
+          Carpicyathus OSADCHAYA IN ZHURAVLEVA & OTHERS, 1967 [*C. mysticus] | lower Cambrian (Atd.2–Bot.2): Altay Sayan, Tuva, Transbaikalia, Morocco | LCAM
+          Degeletticyathus ZHURAVLEVA IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*Ethmophyllum? galuschkoi Zhuravleva, 1960b, p. 169] | lower Cambrian (Atd.2–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Tajikistan, Australia, Morocco | LCAM
+            = Degeletticyathellus Zhuravleva in Zhuravleva & Elkina, 1974
+          Frinalicyathus DEBRENNE, ROZANOV, & ZHURAVLEVA IN ZHURAVLEVA & ELKINA, 1974 [*Leptosocyathus altaicus Rozanov in Repina & others, 1964, p. 190] | lower Cambrian (Atd.1–Atd.4): Altay Sayan, Mongolia | LCAM
+            = Pseudodegeletticyathellus Osadchaya in Osadchaya & others, 1979
+          Gnaltacyathus KRUSE, 1982 [*G. nodus] | lower Cambrian (Bot.1–Bot.3): Tuva, ?Mongolia, Australia | LCAM
+          Hyptocyathus KRUSE, 1978 [*H. licinus] | lower Cambrian (Bot.3): Australia | LCAM
+          Inessocyathellus BELYAEVA IN ZHURAVLEVA & ELKINA, 1974 [*I. synapticulosus] | lower Cambrian (Bot.3): Far East | LCAM
+          Inessocyathus DEBRENNE, 1964 [*Archaeocyathus spatiosus Bornemann, 1886, p. 59] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East, Australia, South China, Morocco, Iberia, France, Sardinia, Germany | LCAM
+            = Voroninicyathus Zhuravleva in Zhuravleva & Elkina, 1974
+          Mackenziecyathus HANDFIELD, 1971 [*M. bukryi] | lower Cambrian (Bot.1): Altay Sayan, Tuva, Mongolia, Far East, Canada, United States | LCAM
+            = Ussuricyathus Okuneva in Okuneva & Repina, 1973
+          Rasetticyathus DEBRENNE, 1971 [*R. iglesiensis] | lower Cambrian (Bot.1–Bot.2): South China, Morocco, Iberia, Sardinia | LCAM
+          Terraecyathus ZHURAVLEVA IN ZHURAVLEVA & ELKINA, 1974 [*T. lathentis] | lower Cambrian (Atd.1–Bot.1): Altay Sayan, Tuva, Mongolia, Morocco | LCAM
+            = Sericyathus Voronin, 1988
+          Ussuricyathellus VORONIN, 1988 [*U. bellus] | lower Cambrian (Bot.1–Bot.3): Mongolia, Australia | LCAM
+          Zonacyathellus ZHURAVLEVA IN ZHURAVLEVA & ELKINA, 1974 [*?Zonacyathus monoporosus Zhuravleva in Zhuravleva & others, 1967, p. 66] | lower Cambrian (Bot.1): Tuva | LCAM
+        Family SAJANOCYATHIDAE Vologdin, 1956
+          Sajanocyathus VOLOGDIN, 1940b [*S. ussovi] | lower Cambrian (Bot.1–Toy.2): Siberian Platform, Altay Sayan, ?Antarctica, ?northeastern China (Hinggan), ?Sardinia, Canada, United States | LCAM
+            = Sayanocyathus Vologdin, 1937b
+          Chakassicyathus ZHURAVLEVA & OSADCHAYA IN ZHURAVLEVA & ELKINA, 1974 [*Ethmophyllum pseudoratum Zhuravleva in Zhuravleva & others, 1967, p. 62] | lower Cambrian (Bot.1): Altay Sayan, Tuva | LCAM
+          Emucyathus KRUSE & MORENO-EIRIS, 2013 [*E. elinorae] | lower Cambrian (Bot.3): Australia | LCAM
+          Formosocyathus VOLOGDIN, 1940b [*F. bulynnikovi] | lower Cambrian (Atd.1–Bot.2): Altay Sayan, Tuva, Mongolia, Transbaikalia | LCAM
+          Irinaecyathus ZHURAVLEVA IN ZHURAVLEVA & ELKINA, 1974 [*Ethmophyllum grandiperforatum Vologdin, 1940a, p. 160] | lower Cambrian (Bot.1–Toy.2): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East | LCAM
+            = Kandatocyathus Kashina in Osadchaya & others, 1979
+          Kiwicyathus DEBRENNE & KRUSE, 1986 [*K. nix] | lower Cambrian (Bot.3): Antarctica | LCAM
+          Palmericyathus HANDFIELD, 1971 [*Ethmophyllum lineatum Greggs, 1959, p. 66] | lower Cambrian (Bot.1): Canada, United States, Mexico | LCAM
+          Siderocyathus DEBRENNE & GANGLOFF IN DEBRENNE, GANDIN, & GANGLOFF, 1990 [*S. duncanae] | lower Cambrian (Bot.1): United States | LCAM
+          Zonacyathus R. BEDFORD & J. BEDFORD, 1937 [*Archaeocyathus retevallum R. Bedford & W. R. Bedford, 1934, p. 2] | lower Cambrian (?Bot.1, Bot.2– Bot.3): ?Siberian Platform, Australia | LCAM
+            = Diplocyathellus Debrenne, 1977b
+        Family BIPALLICYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Bipallicyathus ZHURAVLEV IN VORONIN & OTHERS, 1982 [*B. manifestus] | lower Cambrian (Atd.2): Altay Sayan, Mongolia | LCAM
+            = Kashinaecyathus Yaroshevich, 1990
+          ?Heckericyathus ZHURAVLEVA, 1960b [*Ethmophyllum heckeri Zhuravleva in Zhuravleva & Zelenov, 1955, p. 69] | lower Cambrian (Atd.1–Atd.4): Siberian Platform, Transbaikalia, Far East | LCAM
+            = Heckerocyathus Zhuravleva in Vologdin, 1957a
+      Superfamily PRETIOSOCYATHOIDEA Rozanov, 1969
+        Family ROBERTOCYATHIDAE Rozanov, 1969
+          Robertocyathus ROZANOV, 1969 [*R. polaris] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Australia, Morocco, Iberia | LCAM
+          Mattajacyathus ROZANOV IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1989 [*Robertocyathus arduus Rozanov, 1969, p. 113] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+          Urcyathella ZHURAVLEVA IN MUSATOV & OTHERS, 1961 [*U. tercyathoides] | lower Cambrian (Atd.4–Bot.1): Altay Sayan | LCAM
+        Family PRETIOSOCYATHIDAE Rozanov, 1969
+          Pretiosocyathus ROZANOV IN ROZANOV & MISSARZHEVSKIY, 1966 [*P. subtilis] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Tajikistan | LCAM
+            = Cosmocyathus Yazmir in Zhuravleva, 1974a
+          Jangudacyathus YAZMIR IN YAZMIR, DALMATOV, & YAZMIR, 1975 [*J. simplex] | lower Cambrian (Bot.1): Transbaikalia | LCAM
+          Loculicyathopsis BOYARINOV IN ZHURAVLEVA & OTHERS, 1997a [*L. septospinosus] | lower Cambrian (Atd.2): Altay Sayan | LCAM
+      Superfamily ERBOCYATHOIDEA Vologdin & Zhuravleva, 1956
+        Family ERBOCYATHIDAE Vologdin & Zhuravleva, 1956
+          Pluralicyathus OKULITCH, 1950c [*Polycyathus heterovallum Vologdin, 1928, p. 36] | lower Cambrian (Bot.1–Toy.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East, Uzbekistan | LCAM
+            = Erbocyathus Zhuravleva, 1950
+          Ladaecyathus ZHURAVLEVA, 1960a [*Tegerocyathus limbatus Zhuravleva, 1955a, p. 46] | lower Cambrian (Atd.4–Bot.3): Siberian Platform, Kolyma, Altay Sayan, Transbaikalia, Far East, Australia, Antarctica, Morocco | LCAM
+          Milaecyathus DEBRENNE & ZHURAVLEV, 2000 [*Ladaecyathus melnikovae Zhuravlev in Voronin & others, 1982, p. 79] | lower Cambrian (Atd.1–Atd.2): Altay Sayan, Mongolia | LCAM
+        Family PEREGRINICYATHIDAE Zhuravleva, 1967
+          Peregrinicyathus ZHURAVLEVA IN ZHURAVLEVA & OTHERS, 1967 [*P. dorotheae] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Tuva | LCAM
+        Family VOLOGDINOCYATHIDAE Yaroshevich, 1957
+          Vologdinocyathus YAROSHEVICH, 1957 [*V. erbiensis] | lower Cambrian (Bot.3–Toy.2): Altay Sayan, Tuva, Mongolia, Kazakhstan, Uzbekistan, Antarctica, Greenland | LCAM
+            = Tegerocyathella Konyushkov, 1967
+          Gumbycyathus KRUSE, 1982 [*G. pythoni] | lower Cambrian (Bot.1–Bot.3): Mongolia, Australia | LCAM
+          Inacyathella DEBRENNE, 1977a [*I. pulchra] | lower Cambrian (Bot.1): Morocco | LCAM
+          Kordecyathus MISSARZHEVSKIY, 1961 [*K. shiveligensis] | lower Cambrian (Bot.1– Bot.2): Tuva, Mongolia | LCAM
+          Sanarkophyllum DEBRENNE & KRUSE, 1986 [*Formosocyathus antarcticus Hill, 1964c, p. 616] | lower Cambrian (Bot.3): Antarctica | LCAM
+          Syringocyathus VOLOGDIN, 1940 [*S. aspectabilis] | lower Cambrian (Bot.3–Toy.2): Altay Sayan, Tuva, Kazakhstan, Uzbekistan | LCAM
+            = Schidertycyathus Kras nopeeva, 1959
+        Family TEGEROCYATHIDAE Krasnopeeva, 1972
+          Tegerocyathus KRASNOPEEVA, 1955 [*Ethmophyllum abakanensis Vologdin, 1940b, p. 69] | lower Cambrian (Bot.1–Toy.3): Siberian Platform, Altay Sayan, Mongolia, Uzbekistan, Antarctica, Greenland, United States.——Fi g. 556, 1a–b. *T. abakanensis (Vologdin), VerkhnemonokFormation, Botoman, Abakan River, West Sayan, Altay Sayan, Russia, unlocated syntype; a, transverse section, x5; b, longitudinal section, x5 (Vologdin, 1940b) | LCAM
+            = Tegerocoscinus Krasnopeeva, 1972
+          Krasnopeevaecyathus ROZANOV IN REPINA & OTHERS, 1964 [*K. tyrgaensis] | lower Cambrian (Bot.2): Altay Sayan, United States | LCAM
+            = Krishnanicyathus Vologdin, 1964b
+      Superfamily TUMULOCYATHOIDEA Krasnopeeva, 1953
+        Family TUMULOCYATHIDAE Krasnopeeva, 1953
+          Tumulocyathus VOLOGDIN, 1937b [*T. pustulatus] | lower Cambrian (Tom.2–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Australia | LCAM
+            = Kotuyicyathus Zhuravleva, 1960b
+          Isiticyathus KORSHUNOV, 1972 [*?Tumulifungia ultra Korshunov in Zhuravleva, Korshunov, & Rozanov, 1969, p. 38] | lower Cambrian (Atd.4–Bot.1): Siberian Platform, Transbaikalia | LCAM
+          Kotuyicyathellus OSADCHAYA IN OSADCHAYA & OTHERS, 1979 [*K. minus] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Altay Sayan, Mongolia, Far East | LCAM
+            = Borocyathus Voronin, 1988
+          Plicocyathus VOLOGDIN, 1960 [*P. krassnyi] | lower Cambrian (Atd.1– Bot.3): Siberian Platform, Kolyma, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Morocco, Iberia, Canada, United States, Mexico | LCAM
+            = Tumulocyathellus Zhuravleva, 1960b
+        Family SANARKOCYATHIDAE Hill, 1972
+          Sanarkocyathus ZHURAVLEVA, 1963a [*S. mamaevi] | lower Cambrian (Bot.1): Urals, Altay Sayan | LCAM
+            = Sanaricyathus Rozanov, 1969
+          Neokolbicyathus KONYAEVA IN ZHURAVLEVA & OTHERS, 1997b [*N. azhuravlevi] | lower Cambrian (Atd.4–Bot.1): Altay Sayan, Far East, Canada | LCAM
+          Ringifungia KORSHUNOV IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*R. vavilovi] | lower Cambrian (Atd.3): Siberian Platform | LCAM
+        Family GEOCYATHIDAE Debrenne, 1964
+          Geocyathus ZHURAVLEVA, 1960b [*Thalamocyathus botomanensis Zhuravleva in Zhuravleva & Zelenov, 1955, p. 71] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Transbaikalia, Far East, Iberia | LCAM
+            = Jakutocyathus Zhuravleva, 1960b
+          Konjuschkovicyathus DEBRENNE & ZHURAVLEV, 2000 [*Jakutocyathus spinosus Konyushkov, 1972, p. 140] | lower Cambrian (Bot.1–Bot.3): Altay Sayan, Transbaikalia | LCAM
+      Superfamily LENOCYATHOIDEA Zhuravleva, 1956
+        Family TOROSOCYATHIDAE Debrenne, Zhuravlev, & Kruse, 2002
+          Torosocyathus KASHINA IN VOLOGDIN & KASHINA, 1972 [*T. provisus] | lower Cambrian (Atd.1–Bot.1): Altay Sayan, Mongolia | LCAM
+            = Rewardocyathus Rozanov, 1973
+          Torosocyathella KOTEL’NIKOV, 1995 [*T. osadchajae] | lower Cambrian (Atd.2): Tuva | LCAM
+        Family JAPHANICYATHIDAE Rozanov, 1989
+          Japhanicyathus KORSHUNOV IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*J. genurosus] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Far East | LCAM
+        Family LENOCYATHIDAE Zhuravleva, 1956
+          Lenocyathus ZHURAVLEVA IN ZHURAVLEVA & ZELENOV, 1955 [*L. lenaicus] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Far East, Morocco | LCAM
+      Superfamily ANNULOCYATHOIDEA Krasnopeeva, 1953
+        Family TUMULIFUNGIIDAE Rozanov, 1989
+          Tumulifungia ZHURAVLEVA IN DATSENKO & OTHERS, 1968 [*T. datzenkoi] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East, Morocco, Iberia | LCAM
+          Sclerocyathus VOLOGDIN, 1960 [*S. scrofulosus] | lower Cambrian (Tom.2–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East, Iberia | LCAM
+          Subtumulocyathellus OSADCHAYA IN OSADCHAYA & OTHERS, 1979 [*S. vulgaris] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East | LCAM
+            = Arturocyathus Rozanov, 1973
+          Tologoicyathus VORONIN, 1988 [*T. ichituinicus] | lower Cambrian (Tom.4–Bot.1): Mongolia, Far East | LCAM
+        Family ANNULOCYATHIDAE Krasnopeeva, 1953
+          Annulocyathus VOLOGDIN, 1937b [*A. pulcher] | lower Cambrian (Bot.1): Altay Sayan, Far East | LCAM
+          Annulocyathella VOLOGDIN, 1962a [*Annulocyathus lavrenovae Krasnopeeva, 1955, p. 99] | lower Cambrian (Atd.4–Bot.3): Altay Sayan | LCAM
+          Annulofungia KRASNOPEEVA, 1955 [*Anulocyathus taylori Krasnopeeva, 1937, p. 34] | lower Cambrian (Atd.4–Bot.1): Altay Sayan | LCAM
+            = Kiyafungia Boyarinov in Zhuravleva & others, 1997b
+          Hemithalamocyathus TING, 1937 [*Archaeocyathus sibiricus Toll, 1899, p. 40] | lower Cambrian (Atd.4–Bot.1): Altay Sayan | LCAM
+        Family JAKUTOCARINIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Jakutocarinus ZHURAVLEVA, 1960b [*Jakutocyathus (Jakutocarinus) jakutensis] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia | LCAM
+          Kosticyathus DEBRENNE & ZHURAVLEV, 2000 [*Porocyathus sheglovi Konyushkov, 1972, p. 138] | lower Cambrian (Bot.1–Bot.3): Altay Sayan | LCAM
+          Kruseicyathus BOYARINOV & KONYAEVA IN ZHURAVLEVA & OTHERS, 1997b [*K. notabilis] | lower Cambrian (Bot.1): Altay Sayan | LCAM
+          Rossocyathella ZHURAVLEVA, 1960b [*R. ninaekosti] | lower Cambrian (Bot.1): Siberian Platform, Altay Sayan, Tuva | LCAM
+          ?Russocyathus ZHURAVLEVA, 1955b [*R. basaichensis] | lower Cambrian (Atd.3–Bot.1): Altay Sayan, Tuva | LCAM
+        Family GAGARINICYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Gagarinicyathus ZHURAVLEVA IN DATSENKO & OTHERS, 1968 [*G. ethmophylloides] | lower Cambrian (Atd.3–Bot.1): Siberian Platform | LCAM
+      Superfamily ETHMOPHYLLOIDEA Okulitch, 1937
+        Family FALLOCYATHIDAE Rozanov, 1969
+          Fallocyathus ROZANOV IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*F. dubius] | lower Cambrian (Bot.1): Siberian Platform, Iberia | LCAM
+          Sekwicyathus HANDFIELD, 1971 [*S. nahanniensis] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Iberia, Canada, United States | LCAM
+          Yukonocyathus HANDFIELD, 1971 [*Y. francesi] | lower Cambrian (Bot.1): Canada, United States | LCAM
+        Family GLORIOSOCYATHIDAE Rozanov, 1969
+          Gloriosocyathus ROZANOV, 1969 [*G. permultus] | lower Cambrian (Bot.1): Siberian Platform, Iberia | LCAM
+          Gandinocyathus F. DEBRENNE & M. DEBRENNE IN GANDIN, F. DEBRENNE, & M. DEBRENNE, 2007 [*G. gravestocki, OD] | lower Cambrian (Atd.3–Bot.1): South China, Sardinia | LCAM
+          Nalivkinicyathus BOYARINOV & OSADCHAYA IN OSADCHAYA & GANACHKOVA, 1986 [*Porocyathellus cyroflexus Boyarinov & Osadchaya in Osadchaya & others, 1979, p. 132] | lower Cambrian (Atd.1–Bot.1): Altay Sayan, Iberia | LCAM
+            = Nalivkinicyathus Osadchaya in Debrenne & Rozanov, 1983
+        Family KIJACYATHIDAE Zhuravleva, 1964
+          Kijacyathus ZHURAVLEVA, 1959 [*K. chomentovskii] | lower Cambrian (Atd.3– Bot.1): Altay Sayan, Mongolia, Far East | LCAM
+          Aporosocyathus KRUSE, 1978 [*A. mucroporus] | lower Cambrian (Bot.2–Bot.3): ?Mongolia, Australia, Antarctica, ?Canada | LCAM
+          Fansycyathus KORSHUNOV & ROZANOV IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*F. lermontovae] | lower Cambrian (Atd.2– Bot.1): Siberian Platform | LCAM
+          Flexanulus DEBRENNE, 1975 [*F. oosthuizeni] | lower Cambrian (Bot.3): Antarctica, Falkland Islands (allochthonous), South Africa (allochthonous) | LCAM
+          Protocyathus FORD, 1878 [*P. rarus] | lower Cambrian (Bot.1–Bot.2): Canada, United States | LCAM
+          Qinlingocyathus YANG & YUAN, 2012 [*Q. astomus] | lower Cambrian (Atd.3): South China | LCAM
+          Yudjaicyathus ZHURAVLEV IN ZHURAVLEV, ZHURAVLEVA, & FONIN, 1983 [*Y. astashkini] | lower Cambrian (Atd.3–Atd.4): Siberian Platform | LCAM
+        Family CARINACYATHIDAE Krasnopeeva, 1953
+          Carinacyathus VOLOGDIN, 1932 [*C. loculatus] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Kolyma, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East | LCAM
+            = Carinocyathus Vologdin, 1937b
+          Hupecyathellus ROZANOV IN DATSENKO & OTHERS, 1968 [*H. schuberti] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+          Porocyathellus DEBRENNE, 1977a [*P. bouddi] | lower Cambrian (Bot.1): Morocco | LCAM
+          Vologdinocyathellus KONYUSHKOV, 1972 [*V. schischlovi] | lower Cambrian (Bot.1): Altay Sayan | LCAM
+        Family ETHMOPHYLLIDAE Okulitch, 1937
+          Ethmophyllum MEEK, 1868a [*E. whitneyi] | lower Cambrian (Atd.4– Bot.2): Canada, United States | LCAM
+          Angaricyathus ZHURAVLEVA, 1965 [*A. cyrenovi] | lower Cambrian (Toy.1): Transbaikalia, ?Sardinia | LCAM
+          Aulocricus DEBRENNE, 1987 [*A. arellani] | lower Cambrian (Bot.1): Canada, United States, Mexico.—— Fi g. 569, 1a–b. *A. arellani, Puerto Blanco Formation, Botoman, Caborca, Sonora, Mexico; a, holotype, USNM 111823, transverse section, x10; b, paratype, USNM 414812, longitudinal section, x10 (Debrenne, 1987) | LCAM
+          Cordilleracyathus HANDFIELD, 1971 [*C. blussoni] | lower Cambrian (Atd.4– Bot.2): Koryakia, Canada, United States, Mexico, ?Greenland | LCAM
+          ?Dupliporocyathus YAZMIR IN YAZMIR, DALMATOV, & YAZMIR, 1975 [*D. tumulosus] | lower Cambrian (Atd.4): Transbaikalia | LCAM
+          Kolbicyathus ZHURAVLEV IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1988 [*Vologdinocyathus kolbiensis Zhuravleva, 1959, p. 425] | Cambrian (Bot.1): Altay Sayan, Mongolia | LCAM
+          Parethmophyllum DEBRENNE, 1987 [*Ethmophyllum cooperi Okulitch in Cooper & others, 1952, p. 29] | lower Cambrian (Bot.1): United States, Mexico | LCAM
+          Squamosocyathus ZHURAVLEVA, 1960b [*S. taumatus] | lower Cambrian (Atd.3–Bot.1): Siberian Platform, ?Altay Sayan | LCAM
+          Stephenicyathus ZHURAVLEV IN VORONOVA & OTHERS, 1987 [*S. rowlandi] | lower Cambrian (Bot.1): Canada, United States | LCAM
+      Superfamily TERCYATHOIDEA Vologdin, 1939
+        Family PIAMAECYATHELLIDAE Rozanov, 1974
+          Piamaecyathellus ROZANOV IN REPINA & OTHERS, 1964 [*P. simplex] | lower Cambrian (Bot.2): Altay Sayan | LCAM
+        Family BOTOMOCYATHIDAE Zhuravleva, 1955
+          Botomocyathus ZHURAVLEVA, 1955b [*B. zelenovi] | lower Cambrian (Atd.4–Bot.1): Siberian Platform, Altay Sayan, Far East | LCAM
+            = Botomacyathus Zhuravleva in Vologdin, 1956
+          Clathrithalamus DEBRENNE & KRUSE, 1986 [*C. mawsoni] | lower Cambrian (Bot.3): Antarctica | LCAM
+        Family OLGAECYATHIDAE Borodina, 1974
+          Olgaecyathus BORODINA, 1974 [*O. fistulosus] | lower Cambrian (Bot.2): Altay Sayan | LCAM
+        Family TERCYATHIDAE Vologdin, 1939
+          Tercyathus VOLOGDIN IN SIMON, 1939 [*T. duplex Vologdin, 1932, p. 56] | lower Cambrian (Bot.1–Toy.1): Altay Sayan | LCAM
+            = Piamaecyathus Zhuravleva, 1960a
+          Clathricyathellus BORODINA, 1974 [*Clathricyathus robustus Vologdin, 1932, p. 53] | lower Cambrian (Bot.3): Altay Sayan | LCAM
+            = Lebedicyathus Borodina, 1974
+          Clathricyathus VOLOGDIN IN SIMON, 1939 [*C. firmus Vologdin, 1932, p. 50] | lower Cambrian (Bot.3): Altay Sayan | LCAM
+            = Clathrocyathus Vologdin, 1937b
+          Tercyathellus BORODINA, 1974 [*T. capisterium] | lower Cambrian (Bot.2): Altay Sayan | LCAM
+            = Kazlycyathus Borodina, 1974
+      Superfamily SIGMOCYATHOIDEA Krasnopeeva, 1953
+        Family SIGMOCYATHIDAE Krasnopeeva, 1953
+          Sigmocyathus R. BEDFORD & J. BEDFORD, 1936 [*Coscinocyathus didymoteichus Taylor, 1910, p. 140] | lower Cambrian (Bot.3): Australia, ?Antarctica | LCAM
+            = Hemistillicidocyathus Ting, 1937
+          Didymocyathus DEBRENNE & ROZANOV, 1972 [*D. hillae] | lower Cambrian (Bot.3): Australia, ?Antarctica | LCAM
+        Family WRIGHTICYATHIDAE Kruse, 1978
+          Wrighticyathus KRUSE, 1978 [*W. nexus] | lower Cambrian (Bot.3): Australia | LCAM
+    Suborder ERISMACOSCININA Debrenne, Rozanov, & Zhuravlev, 1989
+      Superfamily SALAIROCYATHOIDEA Zhuravleva, 1956
+        Family ASTEROCYATHIDAE Vologdin, 1956
+          Asterocyathus VOLOGDIN, 1940b [*A. salairicus] | lower Cambrian (Atd.1–Atd.2): Altay Sayan, Tuva, Mongolia | LCAM
+          Antoniocoscinus ZHURAVLEV IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1988 [*Coscinocyathus vsevolodi Korshunov in Zhuravleva, Korshunov, & Rozanov, 1969, p. 51] | lower Cambrian (Atd.4– Bot.3): Siberian Platform, Tuva, Transbaikalia, South China, Morocco, Iberia, Sardinia | LCAM
+          Erismacoscinus DEBRENNE, 1958 [*E. marocanus] | lower Cambrian (Tom.2–Bot.3): Siberian Platform, Kolyma, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Tajikistan, Australia, Antarctica, ?Falkland Fig. 577 | LCAM
+            = Pluralicoscinus Debrenne, 1963b
+          Ichnusocyathus DEBRENNE, 1977a [*Archaeocyathus ichnusae Meneghini, 1881, p. 201] | lower Cambrian (Bot.1): Morocco, Sardinia | LCAM
+          Retecoscinus ZHURAVLEVA, 1960b [*Coscinocyathus retetabulae Vologdin, 1931, p. 75] | lower Cambrian (Tom.3–Bot.1): Siberian Platform, Altay Sayan, Far East, Morocco, Iberia, France, Germany | LCAM
+          Rozanovicoscinus DEBRENNE, 1970a [*R. fonini] | lower Cambrian (Atd.4–Bot.3): Australia | LCAM
+        Family RUDANULIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Rudanulus DEBRENNE IN ZHURAVLEVA, 1974b [*Coscinocyathus petersi R. Bedford & W. R. Bedford, 1934, p. 3] | lower Cambrian (Bot.1–Bot.3): Australia, South China | LCAM
+          Pilodicoscinus DEBRENNE & JIANG, 1989 [*P. yuani] | lower Cambrian (Bot.3): South China | LCAM
+          Yhecyathus BELYAEVA & YUAN, 1995 [*Y. futchinensis] | lower Cambrian (Bot.1): South China | LCAM
+        Family SALAIROCYATHIDAE Zhuravleva, 1956
+          Salairocyathus VOLOGDIN, 1940b [*S. zenkovae] | lower Cambrian (Atd.2): Altay Sayan | LCAM
+            = Rimotabulocyathus Yaroshevich, 1990
+          Kotuyicoscinus SUNDUKOV, 1983 [*K. minaevae] | lower Cambrian (Atd.2–Atd.3): Siberian Platform | LCAM
+          Polystillicidocyathus DEBRENNE, 1959a [*P. erbosimilis] | lower Cambrian (Bot.1): Altay Sayan, Morocco | LCAM
+        Family CRASSICOSCINIDAE Debrenne, Rozanov, & Zhuravlev, 1988
+          Crassicoscinus ROZANOV & ZHURAVLEV IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1988 [*Coscinocyathellus vulgaris Rozanov in Repina & others, 1964, p. 227] | lower Cambrian (Atd.4– Bot.1): Altay Sayan | LCAM
+          Crucicyathus GRAVESTOCK, 1984 [*C. repandus] | lower Cambrian (Atd.4): Australia | LCAM
+          Dentatocoscinus ZHURAVLEV IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1988 [*Asterotumulus sektensis Korshunov & Zhuravleva, 1967, p. 10] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+      Superfamily KASYRICYATHOIDEA Zhuravleva, 1961
+        Family AGYREKOCYATHIDAE Konyushkov, 1967
+          Agyrekocyathus KONYUSHKOV, 1967 [*A. malovi] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Mongolia, Far East, Kazakhstan, Tajikistan, Australia, Antarctica, Morocco, Iberia, Sardinia | LCAM
+            = Mennericyathus Debrenne & Rozanov in Zhuravleva, 1974a
+        Family XESTECYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Xestecyathus KRUSE, 1982 [*X. zigzag] | lower Cambrian (Bot.3): Australia | LCAM
+        Family KASYRICYATHIDAE Zhuravleva, 1961
+          Kasyricyathus ZHURAVLEVA IN MUSATOV & OTHERS, 1961 [*K. schirokovae] | lower Cambrian (Bot.1): Altay Sayan | LCAM
+        Family MEMBRANACYATHIDAE Debrenne, Zhuravlev, & Kruse, 2002
+          Membranacyathus ROZANOV, 1960a [*M. repinae] | lower Cambrian (Atd.1–Atd.2): Altay Sayan | LCAM
+      Superfamily POLYCOSCINOIDEA Debrenne, 1964
+        Family ANAPTYCTOCYATHIDAE Debrenne, 1970
+          Anaptyctocyathus DEBRENNE, 1969a [*Coscinocyathus cribripora R. Bedford & W. R. Bedford, 1934, p. 3] | lower Cambrian (Atd.4–Bot.3): Australia, Antarctica | LCAM
+        Family POLYCOSCINIDAE Debrenne, 1964
+          Polycoscinus R. BEDFORD & J. BEDFORD, 1937 [*P. contortus] | lower Cambrian (Atd.3–Bot.3): Australia, Antarctica, Falkland Islands (allochthonous) | LCAM
+            = Erugatocyathus Debrenne, 1969a
+          Lunulacyathus DEBRENNE, 1973 [*Coscinocyathus minimiporus R. Bedford & J. Bedford, 1937, p. 37] | lower Cambrian (Bot.3): Australia | LCAM
+        Family VERONICACYATHIDAE Debrenne, Zhuravlev, & Kruse, 2002
+          Veronicacyathus DEBRENNE, 1973 [*V. frondeus Debrenne, 1973, p. 20] | lower Cambrian (Atd.4– Bot.3): Australia, Antarctica | LCAM
+            = Bractocyathus Kruse, 1978
+        Family ZONACOSCINIDAE Debrenne, 1971
+          Zonacoscinus DEBRENNE, 1971 [*Z. tumulosus] | lower Cambrian (Bot.1): Sardinia | LCAM
+          Orienticyathus BELYAEVA, 1969 [*O. mamontovi] | lower Cambrian (Bot.1): Far East | LCAM
+      Superfamily ETHMOCOSCINOIDEA Zhuravleva, 1957
+        Family TUMULOCOSCINIDAE Zhuravleva, 1960
+          Tumulocoscinus ZHURAVLEVA, 1960b [*T. atdabanensis] | lower Cambrian (Atd.2–Bot.1): Siberian Platform, Altay Sayan | LCAM
+          ?Asterotumulus KASHINA IN REPINA & OTHERS, 1964 [*A. receptori] | lower Cambrian (Atd.3–Bot.1): Altay Sayan | LCAM
+          Orbicoscinus DEBRENNE, 1977a [*O. schaerti] | lower Cambrian (Bot.1): Morocco | LCAM
+          Retetumulus DEBRENNE, 1977a [*R. dutuiti] | lower Cambrian (Bot.1): Morocco | LCAM
+        Family ETHMOCOSCINIDAE Zhuravleva, 1957
+          Ethmocoscinus SIMON, 1939 [*Coscinocyathus papillipora R. Bedford & W. R. Bedford, 1934, p. 4] | lower Cambrian (Bot.3): Australia | LCAM
+      Superfamily COSCINOPTYCTOIDEA Debrenne, Rozanov, & Zhuravlev, 1989
+        Family GEYERICOSCINIDAE Debrenne & Zhuravlev, 2000
+          Geyericoscinus DEBRENNE & ZHURAVLEV, 2000 [*Coscinocyathus equiporus Debrenne, 1959b, p. 8] | lower Cambrian (Atd.1–Bot.1): Morocco.——Fi g. 592, 2a–b. *G. equiporus (Debrenne), Amouslek Formation, Atdabanian, Jbel Taissa, lectotype, MNHN M80081, specimen TAI 1-5-4T; a, transverse section, x5 (Debrenne, 1959b); b, detail of transverse section (outer wall at bottom), x15 (Debrenne, 1964) | LCAM
+        Family COSCINOPTYCTIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Coscinoptycta BROILI, 1915 [*Coscinoptycha convoluta Taylor, 1910, p. 141] | lower Cambrian (Bot.3): Australia, Antarctica.——Fi g. 593a–c. *C. convoluta (Taylor), Ajax Limestone, Botoman, Ajax Mine, South Australia, Australia, lectotype, SAM T1594-6; a, detail of outer wall in tangential section, x7; b, transverse section (outer wall at bottom), x4; c, detail of transverse section (outer wall at top), x9 (Debrenne, Zhuravlev, & Kruse, 2002) | LCAM
+        Family JEBILETICOSCINIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Jebileticoscinus DEBRENNE, 1977a [*J. huvelini] | lower Cambrian (Bot.1): Morocco | LCAM
+            = Pachycoscinus Debrenne, 1977a
+          Irhoudicoscinus DEBRENNE, 1977a [*I. destombesi] | lower Cambrian (Bot.1): Morocco | LCAM
+      Superfamily SIGMOCOSCINOIDEA R. Bedford & J. Bedford, 1939
+        Family SYLVIACOSCINIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Sylviacoscinus DEBRENNE IN ZHURAVLEVA, 1974b [*Coscinocyathus sylvia R. Bedford & J. Bedford, 1937, p. 37] | lower Cambrian (Bot.3): Australia.——Fi g. 595a–c. *S. sylvia (R | LCAM
+        Family SIGMOCOSCINIDAE R. Bedford & J. Bedford, 1939
+          Sigmocoscinus R. BEDFORD & J. BEDFORD, 1936 [*S. sigma] | lower Cambrian (Bot.3): Australia, Antarctica | LCAM
+          ?Statanulocyathus DEBRENNE, 1975 [*S. oosthuizeni] | lower Cambrian (Bot.3): South Africa (allochthonous) | LCAM
+      Superfamily POROCOSCINOIDEA Debrenne, 1964
+        Family ROZANOVICYATHIDAE Korshunov, 1969
+          Rozanovicyathus KORSHUNOV IN ZHURAVLEVA, KORSHUNOV, & ROZANOV, 1969 [*R. alexi] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+        Family TATIJANAECYATHIDAE Korshunov, 1976
+          Muchattocyathus ROZANOV IN F. DEBRENNE, M. DEBRENNE, & ROZANOV, 1976 [*M. sibiricus] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+            = Tatijanaecyathus Korshunov, 1976
+          Schumnyicyathus ZHURAVLEVA IN DATSENKO & OTHERS, 1968 [*S. validus] | lower Cambrian (Bot.1): Siberian Platform | LCAM
+        Family POROCOSCINIDAE Debrenne, 1964
+          Porocoscinus DEBRENNE, 1964 [*P. flexibilis] | lower Cambrian (Bot.1–Bot.3): Australia, Antarctica, South China, Iberia, Sardinia | LCAM
+            = Coscinoteichus Debrenne, 1964
+          Geniculicyathus DEBRENNE, 1960 [*G. varius] | lower Cambrian (Atd.3): Morocco | LCAM
+          Tubicoscinus DEBRENNE IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1989 [*Coscinocyathus tuba Bornemann, 1884, p. 704] | lower Cambrian (Bot.1): Iberia, Sardinia | LCAM
+        Family MOOTWINGEECYATHIDAE Kruse, 1982
+          Mootwingeecyathus KRUSE, 1982 [*M. mootwingeensis] | lower Cambrian (Bot.3): Australia | LCAM
+  Order PUTAPACYATHIDA Vologdin, 1961
+    Superfamily ALPHACYATHOIDEA R. Bedford & J. Bedford, 1939
+      Family ALPHACYATHIDAE R. Bedford & J. Bedford, 1939
+        Alphacyathus R. BEDFORD & J. BEDFORD, 1939 [*Dictyocyathus annularis R. Bedford & W. R. Bedford, 1936, p. 13] | lower Cambrian (Bot.3): Australia | LCAM
+        Aptocyathus VOLOGDIN, 1937b [*A. gordoni] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Urals, Australia, Iberia, Sardinia | LCAM
+          = Aptocyathella Konyushkov in Zhuravleva, Konyushkov, & Rozanov, 1964
+    Superfamily PUTAPACYATHOIDEA R. Bedford & J. Bedford, 1936
+      Family PUTAPACYATHIDAE R. Bedford & J. Bedford, 1936
+        Putapacyathus R. BEDFORD & J. BEDFORD, 1936 [*P. regularis] | lower Cambrian (Bot.3): Australia | LCAM
+    Superfamily HUPECYATHOIDEA Debrenne, Rozanov, & Zhuravlev, 1990
+      Family HUPECYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1990
+        Hupecyathus DEBRENNE, 1964 [*H. sphinctoides] | lower Cambrian (Atd.4): Morocco | LCAM
+    Superfamily CHABAKOVICYATHOIDEA Rozanov, 2002
+      Family CHABAKOVICYATHIDAE Rozanov, 2002
+        Chabakovicyathus KONYUSHKOV IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*C. tumulatus] | lower Cambrian (Bot.1): Urals | LCAM
+  Order CAPSULOCYATHIDA Zhuravleva, 1964
+    Suborder CAPSULOCYATHINA Zhuravleva, 1964
+      Family CRYPTOPOROCYATHIDAE Zhuravleva, 1960
+        Cryptoporocyathus ZHURAVLEVA, 1960b [*C. junicanensis] | lower Cambrian (Tom.1–Tom.4): Siberian Platform | LCAM
+          = Cryptaporocyathus Zhuravleva, 1963b
+        Capsulocyathus VOLOGDIN IN ZHURAVLEVA, KONYUSHKOV, & ROZANOV, 1964 [*C. subcallosus Zhuravleva in Zhuravleva, Konyushkov, & Rozanov, 1964, p. 62] | lower Cambrian (Tom.3–Bot.3): Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Morocco, Iberia, Sardinia | LCAM
+          = Capsulicyathus Vologdin, 1977
+        ?Complicatocyathus YAROSHEVICH, 1990 [*C. rozanovi] | lower Cambrian (Atd.2): Altay Sayan | LCAM
+        Gerbicanicyathus BELYAEVA, 1969 [*G. emili] | lower Cambrian (Bot.1–Bot.2): Far East | LCAM
+        Mirandocyathus BELYAEVA, 1974 [*M. artus] | lower Cambrian (Bot.1): Far East | LCAM
+        Polythalamia DEBRENNE & WOOD, 1990 [*P. americana] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Tuva, Mongolia, United States | LCAM
+      Family URALOCYATHELLIDAE Zhuravleva, 1964
+        Rhabdolynthus ZHURAVLEVA, 1960b [*R. conicus] | |
+          = Uralocyathella Zhuravleva in Zhuravleva, Krasnopeeva, & Chernysheva, 1960
+      Family TYLOCYATHIDAE Zhuravlev, 1988
+        Tylocyathus VOLOGDIN, 1977 [*T. inaequilateralis] | lower Cambrian (Bot.1–Bot.3): Altay Sayan, Far East | LCAM
+        Korshunovicyathus ZHURAVLEV IN DEBRENNE, ZHURAVLEV, & ROZANOV, 1988 [*Cryptaporocyathus melnikovi Korshunov & Zhuravleva, 1967, p. 5] | lower Cambrian (Tom.4–Atd.1): Siberian Platform | LCAM
+      Family FRANSUASAECYATHIDAE Debrenne, 1964
+        Fransuasaecyathus ZHURAVLEVA, 1960b [*F. subtumulatus] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Mongolia, Transbaikalia, Far East | LCAM
+          = Bullicyathus Vologdin, 1977
+      Family TUBERICYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+        Tubericyathus VOLOGDIN, 1977 [*T. clathratus] | lower Cambrian (Bot.1): Altay Sayan, Mongolia | LCAM
+          = Arminocyathus Vologdin, 1977
+    Suborder COSCINOCYATHINA Zhuravleva, 1955
+      Superfamily COSCINOCYATHOIDEA Taylor, 1910
+        Family COSCINOCYATHIDAE Taylor, 1910
+          Coscinocyathus BORNEMANN, 1884 [*C. dianthus] | lower Cambrian (Atd.2–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Tajikistan, Morocco, Iberia, Sardinia | LCAM
+            = Poletaevacyathus Vologdin, 1959b
+        Family MAWSONICOSCINIDAE Debrenne & Kruse, 1986
+          Mawsonicoscinus DEBRENNE & KRUSE, 1986 [*M. sigmoides] | lower Cambrian (Bot.3): Antarctica, ?Falkland Islands (allochthonous) | LCAM
+        Family COSCINOCYATHELLIDAE Zhuravleva, 1956
+          Coscinocyathellus VOLOGDIN, 1940b [*C. parvus] | lower Cambrian (Bot.1–Bot.3): Altay Sayan | LCAM
+      Superfamily CALYPTOCOSCINOIDEA Debrenne, 1964
+        Family TOMOCYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Coscinocyathella VOLOGDIN, 1959b [*C. nikitini] | lower Cambrian (Atd.1–Atd.3): Altay Sayan, Tuva, Mongolia | LCAM
+            = Tomocyathus Rozanov, 1960a
+        Family CALYPTOCOSCINIDAE Debrenne, 1964
+          Calyptocoscinus DEBRENNE, 1964 [*Coscinocyathus cornucopiae Bornemann, 1884, p. 704] | lower Cambrian (Bot.1): Sardinia | LCAM
+      Superfamily ALATAUCYATHOIDEA Zhuravleva, 1955
+        Family ALATAUCYATHIDAE Zhuravleva, 1955
+          Alataucyathus ZHURAVLEVA, 1955b [*A. jaroschevitschi] | lower Cambrian (Atd.1–Atd.2): Altay Sayan, Tuva, Mongolia | LCAM
+            = Mrassocyathus Krasnopeeva in Vologdin, 1956
+      Superfamily CLATHRICOSCINOIDEA Rozanov, 1964
+        Family CLATHRICOSCINIDAE Rozanov, 1964
+          Clathricoscinus ZHURAVLEVA, 1955b [*Coscinocyathus infirmus Vologdin in Zhuravleva, 1955b, p. 627] | lower Cambrian (Bot.1–Toy.1): Kolyma, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, South China | LCAM
+            = Asterocyathellus Vologdin, 1962a
+        Family LANICYATHIDAE Debrenne, Rozanov, & Zhuravlev, 1989
+          Lanicyathus BELYAEVA IN BELYAEVA & OTHERS, 1975 [*L. albus] | lower Cambrian (Bot.1): Far East.——Fi g. 612, 2a–b. *L. albus, Ust’toka unit, Botoman, Lan River, Dzhagdy Range, Far East, Russia, holotype, PIN DVIMS5157/6; a, longitudinal section, x7; b, transverse section, x7 (Debrenne, Zhuravlev, & Kruse, 2002) | LCAM
+  Order ARCHAEOCYATHIDA Okulitch, 1935
+    Suborder LOCULICYATHINA Zhuravleva, 1955
+      Superfamily LOCULICYATHOIDEA Zhuravleva, 1954
+        Family LOCULICYATHIDAE Zhuravleva, 1954
+          Loculicyathus VOLOGDIN, 1931 [*L. tolli] | lower Cambrian (Atd.2–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Australia, Iberia, Sardinia, United States, Mexico | LCAM
+            = Loculocyathus Vologdin, 1937b
+          ?Antarcticocyathus DEBRENNE, ROZANOV, & WEBERS, 1984 [*A. webersi] | upper Cambrian (Furongian: Paibian): Antarctica | UCAM
+          Ardrossacyathus R. BEDFORD & J. BEDFORD, 1937 [*A. endotheca] | lower Cambrian (Bot.1– Bot.3): Mongolia, Far East, Australia | LCAM
+            = Metaldetimorpha R. Bedford & J. Bedford, 1937
+          Cambrocyathellus ZHURAVLEVA, 1960b [*C. tschuranicus] | lower Cambrian (Tom.1–Atd.4): Siberian Platform, Altay Sayan, Tuva, Mongolia, Far East, Kazakhstan, Australia | LCAM
+            = Robustocyathus Zhuravleva, 1960b
+          Mikhnocyathus MASLOV, 1957 [*M. zolaensis] | lower Cambrian (Atd.2–Atd.3): Altay Sayan, Tuva, Mongolia, Transbaikalia, ?Sardinia | LCAM
+            = Zolacyathus Vologdin, 1962d
+          Neoloculicyathus VORONIN, 1974 [*N. primus] | lower Cambrian (Atd.1–Bot.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Urals, Australia, Morocco, Iberia, Germany | LCAM
+          Okulitchicyathus ZHURAVLEVA, 1960b [*Ajacicyathus discoformis Zhuravleva in Zhuravleva & Zelenov, 1955, p. 68] | lower Cambrian (Tom.1–Atd.4): Siberian Platform, Mongolia, Kazakhstan, ?Australia, Iberia | LCAM
+            = Lermontovaecyathus Korshunov, 1972
+          Paranacyathus R. BEDFORD & J. BEDFORD, 1937 [*Paracyathus parvus R. Bedford & W. R. Bedford, 1936, p. 17] | lower Cambrian (Bot.1–Bot.3): ?Altay Sayan, ?Canada, Australia, Antarctica, Morocco | LCAM
+        Family EREMITACYATHIDAE Debrenne, 1992
+          Eremitacyathus ZAMARRENO & DEBRENNE, 1977 [*E. fissus] | lower Cambrian (Atd.2): Iberia | LCAM
+      Superfamily SAKHACYATHOIDEA Debrenne & Zhuravlev, 1990
+        Family SAKHACYATHIDAE Debrenne & Zhuravlev, 1990
+          Sakhacyathus DEBRENNE & ZHURAVLEV, 1990 [*Paranacyathus subartus Zhuravleva, 1960b, p. 291] | lower Cambrian (Tom.2–Atd.2): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia | LCAM
+            = Orbiparanocyathus Belyaeva, 1996
+      Superfamily CHANKACYATHOIDEA Yakovlev, 1959
+        Family CHANKACYATHIDAE Yakovlev, 1959
+          Chankacyathus YAKOVLEV, 1959 [*C. strachovi] | lower Cambrian (Bot.1–Bot.3): Far East, ?Australia | LCAM
+        Family TCHOJACYATHIDAE Debrenne & Zhuravlev, 1992
+          Tchojacyathus ROZANOV, 1960b [*T. validus] | lower Cambrian (Atd.4): Altay Sayan | LCAM
+    Suborder ANTHOMORPHINA Okulitch, 1935
+      Superfamily ANTHOMORPHOIDEA Okulitch, 1935
+        Family ANTHOMORPHIDAE Okulitch, 1935
+          Anthomorpha BORNEMANN, 1884 [*A. margarita] | lower Cambrian (Bot.1): Tuva, ?Far East, Morocco, Iberia, France, Sardinia | LCAM
+          Tollicyathus CHERNYSHEVA, 1960 [*T. ishensis] | lower Cambrian (Bot.1): Altay Sayan, Tuva, Mongolia | LCAM
+            = Nellicyathus Fonin in Repina & others, 1964
+        Family SHIVELIGOCYATHIDAE Fonin, 1983
+          Shiveligocyathus MISSARZHEVSKIY, 1961 [*S. vesiculoides] | lower Cambrian (Bot.1): Altay Sayan, Tuva, Mongolia | LCAM
+            = Voznesenskicyathus Rodionova in Zhuravleva & others, 1967
+    Suborder ARCHAEOCYATHINA Okulitch, 1935
+      Superfamily DICTYOCYATHOIDEA Taylor, 1910
+        Family DICTYOCYATHIDAE Taylor, 1910
+          Dictyocyathus BORNEMANN, 1891a [*D. tenerrimus] | lower Cambrian (Tom.2–Bot.1), middle Cambrian (Guzhangian): Siberian Platform, Kolyma, Altay Sayan, Tuva, Mongolia, Far East, Kazakhstan, South China, Morocco, Iberia, Sardinia, Germany, Tom.2– Tollicyathus Anthomorpha 2a 2b 1a 1b Fig. 619 | LCAM-MCAM
+            = Prismocyathus Fonin, 1960
+          Cellicyathus DEBRENNE & ZHURAVLEV, 1990 [*Maturocyathus ornatus Fonin, 1985, p. 118] | lower Cambrian (Bot.2–Toy.1): Siberian Platform, Altay Sayan, Tuva | LCAM
+          Chouberticyathus DEBRENNE, 1964 [*C. clatratus] | lower Cambrian (Bot.1): Morocco, Iberia, Sardinia | LCAM
+          Graphoscyphia DEBRENNE IN ZHURAVLEVA, 1974a [*Protopharetra graphica R. Bedford & W. R. Bedford, 1934, p. 4] | lower Cambrian (Atd.4–Bot.3): Altay Sayan, Australia, Antarctica, Mexico | LCAM
+          Molybdocyathus DEBRENNE & GANGLOFF IN DEBRENNE, GANDIN, & GANGLOFF, 1990 [*M. juvenilis] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Tuva, Mongolia, United States | LCAM
+          Paracoscinus R. BEDFORD & W. R. BEDFORD, 1936 [*P. mirabile] | lower Cambrian (Bot.3– Toy.1): Altay Sayan, Australia | LCAM
+          ?Retilamina DEBRENNE & JAMES, 1981 [*R. amourensis] | lower Cambrian (Bot.2–Bot.3): Canada, United States, Mexico | LCAM
+        Family CLARUSCOSCINIDAE Debrenne & Zhuravlev, 1992
+          Claruscoscinus HANDFIELD, 1971 [*Eucyathus billingsi Vologdin, 1940b, p. 48] | lower Cambrian (Bot.1–Toy.1): Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Canada, United States | LCAM
+            = Monstricyathus Vologdin, 1977
+          Fenestrocyathus HANDFIELD, 1971 [*F. complexus] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Mongolia, Canada, United States | LCAM
+          Landercyathus DEBRENNE & GANGLOFF IN DEBRENNE, GANDIN, & GANGLOFF, 1990 [*L. lewandowskii] | lower Cambrian (Bot.2): United States | LCAM
+          Stevocyathus DEBRENNE IN DEBRENNE, GANDIN, & ROWLAND, 1989 [*S. elictus] | lower Cambrian (Bot.2): United States, Mexico | LCAM
+        Family PYCNOIDOCOSCINIDAE Debrenne, 1974
+          Pycnoidocoscinus R. BEDFORD & W. R. BEDFORD, 1936 [*P. pycnoideum] | lower Cambrian (Bot.3): Australia, ?Canada | LCAM
+      Superfamily ARCHAEOCYATHOIDEA Hinde, 1889
+        Family ARCHAEOPHARETRIDAE R. Bedford & W. R. Bedford, 1936
+          Archaeopharetra R. BEDFORD & W. R. BEDFORD, 1936 [*A. typica] | lower Cambrian (Atd.1–Bot.3): Altay Sayan, Tuva, Mongolia, Far East, Australia, Antarctica, South Africa (allochthonous), ?South China, ?Iberia | LCAM
+            = Dictyocoscinus R. Bedford & W. R. Bedford, 1936
+          Dictyosycon ZHURAVLEVA, 1960b [*Sphinctocyathus (Dictyosycon) gravis] | lower Cambrian (Atd.1–Atd.4): Siberian Platform, Altay Sayan, Tuva, Iberia | LCAM
+          Markocyathus DEBRENNE IN DEBRENNE, GANDIN, & ROWLAND, 1989 [*M. clementensis] | lower Cambrian (Bot.2): Canada, Mexico | LCAM
+          Protopharetra BORNEMANN, 1884 [*P. polymorpha Bornemann, 1886, p. 46] | lower Cambrian (Atd.1–Bot.3): Altay Sayan, Tuva, Far East, Tajikistan, Canada, United States, Morocco, Iberia, France, Sardinia, Germany.——Fi g. 628a–c. *P. polymorpha, Matoppa Formation, Botoman, Canal Grande, Sardinia, Italy; a, topotype, MNHN M84120, transverse section of modular skeleton, x3 (Debrenne, Zhuravlev, & Kruse, 2002); b, lectotype, transverse section, x3 (Bornemann, 1886); c, topotype, MNHN M84120, detail of outer wall in tangential section, x7 (Debrenne, Zhuravlev, & Kruse, 2002) | LCAM
+            = Volvacyathus Debrenne, 1960
+          Spirocyathella VOLOGDIN, 1939 [*S. kyzlartauensis] | lower Cambrian (Atd.4–Bot.2): Altay Sayan, Urals, Canada, United States, Mexico, Australia, Antarctica, Falkland Islands (allochthonous), South Africa (allochthonous), France | LCAM
+            = Aruntacyathus Kruse in Walter, 1980
+        Family ARCHAEOCYATHIDAE Hinde, 1889
+          Archaeocyathus BILLINGS, 1861 [*A. atlanticus Billings, 1861, p. 5] | lower Cambrian (?Atd.4, Bot.2–Toy.3): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Uzbekistan, Canada, United States, Mexico, Australia, Antarctica, South China, North China, Iberia, Sardinia | LCAM
+            = Spirocyathus Hinde, 1889
+          Arrythmocricus DEBRENNE & JAMES, 1981 [*A. kobluki] | |
+          Pycnoidocyathus TAYLOR, 1910 [*P. synapticulosus] | lower Cambrian (Bot.2– Toy.3): Altay Sayan, Tuva, Mongolia, Far East, Australia, Antarctica, Falkland Islands (allochthonous), South China, North China, Iberia, Sardinia, Greenland, Canada, United States, Mexico | LCAM
+            = Archaeofungia Taylor, 1910
+          Sigmofungia R. BEDFORD & W. R. BEDFORD, 1936 [*S. flindersi] | lower Cambrian (Bot.2–Bot.3): Australia, Antarctica, Mexico | LCAM
+            = Palmericyathellus Debrenne, 1970a
+        Family ARCHAEOSYCONIDAE Zhuravleva, 1954
+          Archaeosycon TAYLOR, 1910 [*Archaeocyathus billingsi Walcott, 1886, p. 74] | lower Cambrian (Bot.1–Bot.3): Canada, United States | LCAM
+            = Pustulacyathellus Debrenne & Gangloff in Voronova & others, 1987
+      Superfamily METACYATHOIDEA R. Bedford & W. R. Bedford, 1934
+        Family COPLEICYATHIDAE R. Bedford & J. Bedford, 1937
+          Copleicyathus R. BEDFORD & J. BEDFORD, 1937 [*C. confertus] | lower Cambrian (Atd.3– Atd.4): Australia | LCAM
+          Agastrocyathus DEBRENNE, 1964 [*Protopharetra gregaria Debrenne, 1961, p. 21] | lower Cambrian (Atd.2–Atd.4): South China, Morocco, Iberia | LCAM
+          Gabrielsocyathus DEBRENNE, 1964 [*Metacoscinus gabrielsensis Okulitch, 1955b, p. 61] | lower Cambrian (Bot.2): Canada, United States | LCAM
+          Metacyathellus DEBRENNE & ZHURAVLEV, 1990 [*Metaldetes? caribouensis Handfield, 1971, p. 64] | lower Cambrian (Atd.4– Bot.3): Australia, Antarctica, Falkland Islands (allochthonous), South China, Canada, United States.——Fi g. 635, 2a–c. *M. caribouensis (Handfield), Sekwi Formation, Botoman; a, Caribou Pass, Northwest Territories, Canada, holotype, GSC 25367, transverse section, x4 (Handfield, 1971); b, Mackenzie Mountains, Northwest Territories, Canada, specimen GSC 90187, detail of outer wall in tangential section, x10 (Voronova & others, 1987); c, Caribou Pass, Northwest Territories, Canada, holotype, GSC 25367, longitudinal section, x6 (Handfield, 1971) | LCAM
+          Spinosocyathus ZHURAVLEVA, 1960b [*S. maslennikovae] | lower Cambrian (Tom.2–Atd.2): Siberian Platform, Mongolia, Iberia | LCAM
+          Spirillicyathus R. BEDFORD & J. BEDFORD, 1937 [*S. tenuis] | lower Cambrian (Atd.4–Bot.1): Australia, South China | LCAM
+            = Spiralicyathus R. Bedford & J. Bedford, 1937
+          Tabulacyathellus MISSARZHEVSKIY IN REPINA & OTHERS, 1964 [*T. bidzhaensis] | lower Cambrian (Atd.2): Altay Sayan, Tuva, Mongolia | LCAM
+        Family JUGALICYATHIDAE Gravestock, 1984
+          Jugalicyathus GRAVESTOCK, 1984 [*J. tardus] | lower Cambrian (Atd.4): Australia | LCAM
+          Alaskacoscinus DEBRENNE, GANGLOFF, & ZHURAVLEV IN DEBRENNE & ZHURAVLEV, 1990 [*A. tatondukensis] | lower Cambrian (Bot.2): United States | LCAM
+        Family METACYATHIDAE R. Bedford & W. R. Bedford, 1934
+          Metaldetes TAYLOR, 1910 [*M. cylindricus] | lower Cambrian (Atd.4–Bot.3): Far East, Australia, Antarctica, Canada, United States, Mexico | LCAM
+            = Metafungia R. Bedford & W. R. Bedford, 1934
+          Changicyathus DEBRENNE & ZHURAVLEV, 1990 [*Cambrocyathellus tenuicaulus Zhang & Yuan, 1985, p. 523] | lower Cambrian (Bot.1): ?Tajikistan, South China.——Fi g. 640. *C. tenuicaulus (Zhan g & Yuan), Xiannudong Formation, Botoman, Nanzhen, Sichuan, China, holotype, NIGP 82277, specimen 17f(10-14), oblique longitudinal section of modular skeleton, x6 (Debrenne & Zhuravlev, 1990) | LCAM
+      Superfamily NAIMARKCYATHOIDEA Wrona & Zhuravlev, 1996
+        Family NAIMARKCYATHIDAE Wrona & Zhuravlev, 1996
+          Naimarkcyathus WRONA & ZHURAVLEV, 1996 [*N. elenae] | lower Cambrian (Bot.3): Antarctica | LCAM
+      Superfamily WARRIOOTACYATHOIDEA Debrenne & Zhuravlev, 1992
+        Family WARRIOOTACYATHIDAE Debrenne & Zhuravlev, 1992
+          Warriootacyathus GRAVESTOCK, 1984 [*W. wilkawillinensis] | lower Cambrian (Atd.3–Atd.4): Australia | LCAM
+      Superfamily BELTANACYATHOIDEA Debrenne, 1974
+        Family MAIANDROCYATHIDAE Debrenne, 1974
+          Maiandrocyathus DEBRENNE IN ZHURAVLEVA, 1974a [*Metacoscinus insigne R. Bedford & W. R. Bedford, 1936, p. 18] | lower Cambrian (Bot.3): Australia | LCAM
+          Ataxiocyathus DEBRENNE IN ZHURAVLEVA, 1974a [*Paranacyathus grandis R. Bedfo rd & J. Bedford, 1937, p. 34] | lower Cambrian (Bot.3): Australia | LCAM
+        Family BELTANACYATHIDAE Debrenne, 1974
+          Beltanacyathus R. BEDFORD & J. BEDFORD, 1936 [*B. ionicus] | lower Cambrian (Atd.3–Atd.4): Australia | LCAM
+            = Fridaycyathus Gravestock, 1984
+      Superfamily TABELLAECYATHOIDEA Fonin, 1963
+        Family TABELLAECYATHIDAE Fonin, 1963
+          Taeniaecyathellus ZHURAVLEVA, 1960a [*T. semenovi] | lower Cambrian (Bot.2–Bot.3): Altay Sayan | LCAM
+            = Tabellaecyathus Fonin, 1963
+    Suborder DICTYOFAVINA Debrenne, 1991
+      Superfamily USLONCYATHOIDEA Fonin, 1966
+        Family USLONCYATHIDAE Fonin, 1966
+          Usloncyathus FONIN IN VOLOGDIN & FONIN, 1966 [*U. miculus] | lower Cambrian (Atd.1–Atd.4): Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East, Australia, South China | LCAM
+            = Falsocyathus Fonin in Vologdin & Fonin, 1966
+          Kechikacyathus DEBRENNE & ZHURAVLEV, 1992a [*K. natlaensis] | lower Cambrian (Bot.1–Bot.2): Canada | LCAM
+          Zunyicyathus DEBRENNE, KRUSE, & ZHANG, 1991 [*Agastrocyathus grandis Yuan & Zhang, 1980, p. 387] | lower Cambrian (Bot.1–Bot.2): Tajikistan, South China, United States | LCAM
+      Superfamily KERIOCYATHOIDEA Debrenne & Gangloff, 1992
+        Family KERIOCYATHIDAE Debrenne & Gangloff, 1992
+          Keriocyathus DEBRENNE & GANGLOFF IN DEBRENNE, GANDIN, & GANGLOFF, 1990 [*K. arachnaius] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Far East, United States | LCAM
+      Superfamily GATAGACYATHOIDEA Debrenne & Zhuravlev, 1992
+        Family GATAGACYATHIDAE Debrenne & Zhuravlev, 1992
+          Gatagacyathus DEBRENNE & ZHURAVLEV, 1992a [*G. mansyi] | lower Cambrian (Bot.2): Canada, United States | LCAM
+    Suborder SYRINGOCNEMINA Okulitch, 1935
+      Superfamily AULISCOCYATHOIDEA Debrenne & Zhuravlev, 1992
+        Family AULISCOCYATHIDAE Debrenne & Zhuravlev, 1992
+          Auliscocyathus DEBRENNE IN ZHURAVLEVA, 1974a [*Spirocyathus multifidus R. Bedford & W. R. Bedford, 1936, p. 14] | lower Cambrian (Atd.4–Bot.3): Tuva, Australia, Antarctica | LCAM
+      Superfamily SYRINGOCNEMOIDEA Taylor, 1910
+        Family TUVACNEMIDAE Debrenne & Zhuravlev, 1990
+          Tuvacnema DEBRENNE & ZHURAVLEV, 1990 [*Syringocnema tannuolensis Rodionova in Zhuravleva & others, 1967, p. 106] | lower Cambrian (Bot.1–Bot.3): Tuva | LCAM
+        Family SYRINGOCNEMIDAE Taylor, 1910
+          Syringocnema TAYLOR, 1910 [*S. favus] | lower Cambrian (Bot.3): Australia, Antarctica, ?Falkland Islands (allochthonous) | LCAM
+          Pseudosyringocnema HANDFIELD, 1971 [*P. uniporus] | lower Cambrian (Bot.2–Bot.3): Altay Sayan, Antarctica, Canada, United States | LCAM
+          Syringothalamus DEBRENNE, GANGLOFF, & ZHURAVLEV IN DEBRENNE & ZHURAVLEV, 1990 [*S. crispus] | lower Cambrian (Bot.1): United States | LCAM
+          Williamicyathus ZHURAVLEV IN VORONOVA & OTHERS, 1987 [*Syringocnema colvillensis Greggs, 1959, p. 72] | lower Cambrian (Bot.1–Bot.2): Canada, United States | LCAM
+        Family KRUSEICNEMIDAE Debrenne & Zhuravlev, 1990
+          Kruseicnema DEBRENNE, GRAVESTOCK, & ZHURAVLEV IN DEBRENNE & ZHURAVLEV, 1990 [*Syringocnema gracilis Gordon, 1920, p. 699] | lower Cambrian (Bot.3): Australia, Antarctica, South Africa (allochthonous), Falkland Islands (allochthonous) | LCAM
+      Superfamily FRAGILICYATHOIDEA Belyaeva, 1975
+        Family FRAGILICYATHIDAE Belyaeva, 1975
+      Superfamily KRUSEICNEMOIDEA Debrenne & Zhuravlev, 1990
+        Fragilicyathus BELYAEVA, 1969 [*F. zhuravlevae] | lower Cambrian (Bot.1): Far East | LCAM
+  Order KAZACHSTANICYATHIDA Konyushkov, 1967
+    Suborder KAZACHSTANICYATHINA Konyushkov, 1967
+      Family KOROVINELLIDAE Khalfina, 1960
+        Korovinella RADUGIN IN KHALFINA, 1960a [*Clathrodictyon sajanicum Yavorsky, 1932, p. 614] | lower Cambrian (Bot.3): Altay Sayan, Kazakhstan | LCAM
+          = Kazachstanicyathus Konyushkov, 1967
+        Bicoscinus DEBRENNE, 1977a [*B. sdzuyi] | lower Cambrian (Bot.1): Morocco | LCAM
+    Suborder ALTAICYATHINA Debrenne, 1991
+      Family ALTAICYATHIDAE Debrenne & Zhuravlev, 1992
+        Altaicyathus VOLOGDIN, 1932 [*A. notabilis] | lower Cambrian (Bot.1–Bot.2): Altay Sayan, Mongolia, Far East, United States | LCAM
+          = Praeactinostroma Khalfina, 1960a
+# the book marks this rank as questionably placed: ?Class RADIOCYATHA
+Class RADIOCYATHA Debrenne, H. Termier, & G. Termier, 1970
+  Family HETAIRACYATHIDAE R. Bedford & J. Bedford, 1937
+    Radiocyathus OKULITCH, 1937a [*Heterocyathus minor R. Bedford & W. R. Bedford, 1934, p. 7] | lower Cambrian (Atd.4–Bot.3): Australia, Antarctica, Falkland Islands (allochthonous) | LCAM
+      = Hetairacyathus R. Bedford & J. BEDFORD, 1937
+    Blastasteria DEBRENNE, H. TERMIER, & G. TERMIER, 1971 [*B. bedfordorum] | lower Cambrian (Bot.3): Australia | LCAM
+    Girphanovella ZHURAVLEVA IN ZHURAVLEVA, ZADOROZHNAYA, & OTHERS, 1967 [*G. girphanovae] | lower Cambrian (Atd.1– Toy.2): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Australia, ?Morocco, Canada | LCAM
+      = Kazakovicyathus Konyushkov, 1972
+    Gonamispongia KORSHUNOV, 1968 [*G. ignorabilis] | lower Cambrian (Tom.3–Atd.1): Siberian Platform | LCAM
+  Family URANOSPHAERIDAE R. Bedford & J. Bedford, 1936
+    Uranosphaera R. BEDFORD & W. R. BEDFORD, 1934 [*U. polyaster] | lower Cambrian (?Bot.1, Bot.3): ?Altay Sayan, Australia | LCAM
+Class UNCERTAIN
+  Order ACANTHINOCYATHIDA R. Bedford & W. R. Bedford, 1936
+    Family ACANTHINOCYATHIDAE R. Bedford & W. R. Bedford, 1936
+      Acanthinocyathus R. BEDFORD & W. R. BEDFORD, 1936 [*Acanthocyathus apertus R. Bedford & W. R. Bedford, 1934, p. 4] | lower Cambrian (Bot.3): Australia, Antarctica | LCAM
+        = Acantinocyathus Zhuravleva, Konyushkov, & Rozanov, 1964
+      Osadchiites ZHURAVLEVA IN ZHURAVLEVA & OTHERS, 1997b [*O. denaevadae] | lower Cambrian (Atd.1–Atd.2): Altay Sayan, Mongolia | LCAM
+Class CRIBRICYATHA Vologdin, 1961
+  Order VOLOGDINOPHYLLIDA Radugin, 1964
+    Superfamily VOLOGDINOPHYLLOIDEA Radugin, 1964
+      Family VOLOGDINOPHYLLIDAE Radugin, 1964
+        Vologdinophyllum RADUGIN, 1962 [*V. chachlovi] | lower Cambrian (Atd.1): Altay Sayan | LCAM
+          = Ophyllum Radugin, 1964
+        Manaella JANKAUSKAS, 1964 [*M. basaica] | lower Cambrian (Atd.1): Altay Sayan | LCAM
+          = Cardiophyllum Radugin, 1964
+          = Bephyllum Radugin, 1966
+      Family LEIBAELLIDAE Jankauskas, 1965
+        Leibaella JANKAUSKAS, 1964 [*L. elovica] | lower Cambrian (Tom.4– Atd.3): Altay Sayan, Mongolia | LCAM
+        Dubius JANKAUSKAS, 1969 [*D. uncatus] | lower Cambrian (Tom.3–Bot.1): Altay Sayan, Mongolia | LCAM
+        Ramifer JANKAUSKAS, 1969 [*R. giratus] | lower Cambrian (Tom.2–Atd.4): Altay Sayan, Mongolia | LCAM
+          = Ramifer Jankauskas, 1965
+    Superfamily AKADEMIOPHYLLOIDEA Radugin, 1964
+      Family AKADEMIOPHYLLIDAE Radugin, 1964
+        Akademiophyllum RADUGIN, 1964 [*A. cornuforme] | lower Cambrian (Atd.1–Bot.1): Altay Sayan, Mongolia, Far East | LCAM
+          = Akademiophyllum Jankauskas, 1965
+        Erphyllum RADUGIN, 1966 [*E. bephylleforme] | lower Cambrian (Atd.1): Altay Sayan | LCAM
+          = Erphyllum Radugin, 1964
+      Family STRIATOCYATHIDAE Vologdin & Jankauskas, 1968
+        Striatocyathus VOLOGDIN & JANKAUSKAS, 1968 [*S. murtukensis] | lower Cambrian (Atd.1–Bot.1): Siberian Platform, Altay Sayan, Tuva, Mongolia, Transbaikalia, Far East | LCAM
+          = Gracilocyathus Vologdin & Jankauskas, 1968
+        Achorocyathus JANKAUSKAS, 1969 [*A. perbellus] | lower Cambrian (Atd.1–Atd.3): Altay Sayan, Mongolia | LCAM
+          = Achorocyathus Jankauskas, 1965
+        Rarocyathus VOLOGDIN & JANKAUSKAS, 1968 [*R. tubulosus] | lower Cambrian (Atd.3–Bot.1): Altay Sayan, Transbaikalia, Far East | LCAM
+  Order CRIBRICYATHIDA Vologdin, 1961
+    Superfamily CONOIDOCYATHOIDEA Vologdin, 1964
+      Family CONOIDOCYATHIDAE Vologdin, 1964
+        Conoidocyathus VOLOGDIN, 1964a [*C. artus] | lower Cambrian (Atd.1–Bot.3): Altay Sayan, Mongolia, Transbaikalia, Urals | LCAM
+          = Pubericyathus Vologdin, 1964a
+    Superfamily PYXIDOCYATHOIDEA Vologdin, 1964
+      Family PYXIDOCYATHIDAE Vologdin, 1964
+        Szecyathus VOLOGDIN, 1957c [*S. cylindricus] | lower Cambrian (Atd.2–Bot.3): Altay Sayan, Mongolia | LCAM
+          = Cribricyathus Vologdin, 1964a
+        Dolichocyathus VOLOGDIN, 1964a [*D. effiguratus] | lower Cambrian (Bot.1–Bot.3): Altay Sayan, Tuva, Transbaikalia | LCAM
+        Lucyathus VOLOGDIN, 1957c [*L. elegans] | lower Cambrian (Atd.3–Bot.3): Altay Sayan, Transbaikalia | LCAM
+          = Longicyathus Vologdin, 1964a
+        Boyarinovicyathus ZHURAVLEVA IN ZHURAVLEVA & OTHERS, 1997b [*B. alexandri] | lower Cambrian (Bot.3): Altay Sayan | LCAM
+      Family UNCERTAIN
+        Proarchaeocyathus RADUGIN, 1966 [*P. manae] | lower Cambrian (Atd.1): Altay Sayan | LCAM
+          = Proarchaeocyathus Radugin, 1964
+

@@ -1,385 +1,609 @@
 ---
-reference: Selden, P.A. (ed.), 2015. Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volume 4 (Hypercalcified Porifera). University of Kansas Paleontological Institute, liii + 1223 p.
+reference: Selden, P.A. (ed.), 2015. Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volume 4 (Hypercalcified Porifera). University of Kansas Paleontological Institute, Lawrence, liii + 1223 p. (vols. 4-5 paginated together)
 scope:
-  - taxon: Hypercalcified Porifera
+  - taxon: Hypercalcified Demospongiae
     coverage: comprehensive
+  - taxon: Hypercalcified Calcarea
+    coverage: comprehensive
+  - taxon: Sphinctozoa and Inozoa
+    coverage: list
 notes: |
-  Covers hypercalcified sponges: chaetetid demosponges (Hadromerida, Agelasida, etc.),
-  calcareous sponges (Calcarea: Murrayonida, Lithonida, Baerida), Sphinctozoa, Inozoa.
-  Also includes Stromatoporoidea (continued in vol. 5).
-  Authors: Debrenne, Hartman, Kershaw, Kruse, Nestor, Rigby, Senowbari-Daryan, Stearn,
-  Stock, Vacelet, Webby, West, Willenz, Wood, Zhuravlev. Pages 262-470 extracted.
+  Regenerated 2026-12-11 from the PDF's own text layer (PaperMeister doc 2185), which is accurate for this
+  volume; names were cross-checked against the combined index of vols 4-5 (vol. 5 PDF pp. 786-809).
+  Part 1 — systematic descriptions, PDF pp. 263-374 = printed pp. 209-320 (West, Vacelet, Wood, Willenz,
+  Hartman, Reitner; Stearn & Stock). Entries carry type species, distribution and age.
+  Disjectoporidae is "Class and Order Uncertain (?Demospongiae or ?Calcarea)" in the book.
+  The list of upper Paleozoic–Mesozoic stromatoporoid-like genera (printed pp. 307-310) is given under
+  Class UNCERTAIN / Family UNCERTAIN; the "Excluded Taxa" (printed p. 310: mostly bryozoans, hydrozoans,
+  corals or unrecognizable) are left out.
+  Part 2 — "Summary of Classification and Stratigraphic Occurrences" of the sphinctozoan and inozoan
+  sponges (Senowbari-Daryan & Rigby), printed pp. 387-395. The book gives only genus, author, year and
+  a period abbreviation, so these lines have no type species or region. Its classes and orders repeat
+  those of part 1 (e.g. Demospongiae, Agelasida, Hadromerida, Calcarea, Lithonida). Genera that the list
+  also places differently from the systematic part (Vaceletia, Keriocoelia, Sclerocoelia, Leiospongia,
+  Hartmanina, Radiotrabeculopora) are kept in part 1 and appear in part 2 only as comments.
+  Period abbreviation "Ce" (Cenozoic) is coded TERT; "R" (Recent) is HOL.
+  Uses ALL CAPS author name format for genera.
 ---
 
 Class DEMOSPONGIAE Sollas, 1885
-  Order Hadromerida Topsent, 1894
-    Family ACANTHOCHAETETIDAE Fischer,
+  Order HADROMERIDA Topsent, 1894
+    Family ACANTHOCHAETETIDAE Fischer, 1970
+      Acanthochaetetes FISCHER, 1970 [*A. seunesi] | Upper Jurassic–Holocene: France, Italy, Spain, Greece, Upper Jurassic– Upper Cretaceous; France, Paleocene; Spain, Eocene; western Pacific (New Caledonia, Great Barrier Reef, Okinawa, Guam, Mariana Islands, Philippines, Palau, Japan), Holocene | UJUR-HOL
+        = Acantochaetetes Ivanovskiy, 1973
+      Willardia WILLENZ & POMPONI, 1996 [*W. caicosensis Willenz & Pomponi, 1996, p. 208] | Holocene: Caribbean (Grand Turk Island, Turks and Caicos Island) | HOL
     Family SUBERITIDAE Schmidt, 1870
-    Family SPIRASTRELLIDAE Ridley & Dendy,
-  Order CHONDROSIDA Boury-Esnault &
+      Calcisuberites REITNER & SCHLAGINTWEIT, 1990 [*C. stromatoporoides] | Upper Cretaceous (Turonian–Coniacian): Germany | UCRET
+      Chaetetes FISCHER VON WALDHEIM MS IN EICHWALD, 1829 [*C. cylindricus] | ?Silurian, Middle Devonian–Upper Jurassic (Tithonian): Great Britain, Central Asia, Arctic, China, Japan, Indochina, Middle Devonian–Carboniferous; North America, Middle Devonian–Carboniferous (Pennsylvanian); North America, Japan, Mongolia (Karakorum), Permian | SIL-UJUR
+        = Chaetites Michelin, 1844
+      C. (Boswellia) SOKOLOV, 1939 [*Chaetetes boswelli Heritsch, 1932, p. 221] | Middle Devonian–Carboniferous: Serbia, Germany, Russia (Moscow and Donets Basins, Urals), Great Britain (Wales), Central Asia | MDEV-CARB
+      C. (Pseudoseptifer) FISCHER, 1970 [*Chaetetes beneckei Haug, 1883, p. 174] | Upper Jurassic (Tithonian): Italy (Trento–Venetian Prealps) | UJUR
+      Chaetetopsis NEUMAYR, 1890 [*C. crinata] | Upper Jurassic (Tithonian)–Lower Cretaceous (Aptian): Japan, Italy (Capri), Tithonian; Crimea, Greece, Barremian–Aptian | UJUR-LCRET
+      Pachytheca SCHLUTER, 1885 [*P. stellimicans] | Middle Devonian: Germany (Eifel), Great Britain, Russia (northern Urals) | MDEV
+        = Raphidiopora Yabe, 1910
+    Family SPIRASTRELLIDAE Ridley & Dendy, 1886
+      Calcispirastrella REITNER, 1992 [*C. sphinctozoides] | Lower Cretaceous (Albian): northern Spain | LCRET
+  Order CHONDROSIDA Boury-Esnault & Lopes, 1985
     Family CHONDRILLIDAE Gray, 1872
+      Calcichondrilla REITNER, 1991a [*C. crustans] | Lower Cretaceous (Albian): northern Spain, United States (Arizona) | LCRET
+      Calcistella REITNER, 1991a [*C. tabulata Reitner, 1991a, p. 189] | Upper Jurassic (Tithonian), Lower Cretaceous (?Aptian, Albian): Germany (Bavaria), Tithonian; Greece (Arachova), ?Aptian, Albian | UJUR-LCRET
   Order POECILOSCLERIDA Topsent, 1928
     Family MERLIIDAE Kirkpatrick, 1908
+      Merlia KIRKPATRICK, 1908 [*M. normani] | Lower Jurassic–Holocene: Austria, Lower Jurassic; northern Germany, Upper Cretaceous; New Zealand, Oligocene; western Central Atlantic (clavidiscs only), Eocene–Miocene; Spain, Miocene; Madeira, Mediterranean, Caribbean, Red Sea and Indian Ocean, Holocene | LJUR-HOL
+        = Noronha Kirkpatrick, 1909
   Order HALICHONDRIDA Gray, 1867
-  Order AGELASIDA Hartman, 1980b
+    Family UNCERTAIN
+      Chaetosclera REITNER & ENGESER, 1989a [*C. klipsteini] | Upper Triassic (Carnian): northern Italy (Dolomite Alps) | UTRIAS
+      Neuropora BRONN, 1825 [*Chrysaora spinosa Lamouroux, 1821, p. 83] | Middle Jurassic (Bathonian)–Lower Cretaceous (Hauterivian): France, Bathonian; Germany, Hauterivian | MJUR-LCRET
+      Stromatoaxinella WOOD & REITNER, 1988 [*Chaetetes irregularis Michelin, 1847 in 1840– 1847, p. 306] | Upper Cretaceous (Santonian): France, Spain | UCRET
+  Order AGELASIDA Hartman, 1980
     Family ASTROSCLERIDAE Lister, 1900
-    Family MILLEPORELLIDAE Yabe & Sugiyama,
-    Family ACTINOSTROMARIIDAE Hudson,
+      Astrosclera LISTER, 1900 [*A. willeyana] | Upper Triassic–Holocene: Turkey, Upper Triassic; Red Sea, Madagascar, Seychelles, Comoro Islands, Christmas Island, Mascarene islands, Philippines, Indonesia, Great Barrier Reef, New Caledonia, Guam, Enewetak, French Polynesia, Japan, Holocene | UTRIAS-HOL
+      ?Cassianochaetetes ENGESER & TAYLOR, 1989 [*Catenipora orbignyanus Klipstein, 1845 in 1843– 1845, p. 288] | Upper Triassic (Carnian): Italy | UTRIAS
+        = Leiofungia de Fromentel, 1860b
+      Ceratoporella HICKSON, 1912 [*Ceratopora nicholsoni Hickson, 1911, p. 200] | ?upper Permian, Triassic (Carnian)–Holocene: Tunisia, ?upper Permian; northern Italy, Carnian; Bahamas, Belize, Cuba, Jamaica, Holocene | UPERM-HOL
+      Goreauiella HARTMAN, 1969 [*G. auriculata Hartman, 1969, p. 17] | Holocene: Bahamas, Belize, Jamaica | HOL
+      Hispidopetra HARTMAN, 1969 [*H. miniana] | Upper Triassic–Holocene: Italy, Upper Triassic; Bahamas, Belize, Jamaica, Holocene | UTRIAS-HOL
+      ?Spherolichaetetes GAUTRET & RAZGALLAH, 1987 [*S. spheroides] | upper Permian (lower part)–upper Permian (upper part): Tunisia (Jebel Tebaga), upper Permian (lower part); China, Greece, upper Permian (upper part) | UPERM
+      Stromatospongia HARTMAN, 1969 [*S. vermicola Hartman, 1969, p. 3] | Holocene: Bahamas, Jamaica, Pacific Ocean.——Fi g. 164a–j | HOL
+    Family MILLEPORELLIDAE Yabe & Sugiyama, 1935
+      ?Milleporella DENINGER, 1906 [*M. sardoa] | Jurassic–Eocene: Europe | JUR-PALEOG
+      Dehornella LECOMPTE, 1952a [*Stromatoporella hydractinoides Dehorne, 1920, p. 77] | Upper Jurassic–Lower Cretaceous: Portugal, Austria, France, Israel, Sinai, Lebanon, Egypt, Ethiopia, Somalia, Oman | UJUR-LCRET
+        = Astroporina Hudson, 1960
+      Murania KAZMIERCZAK, 1974 [*M. lafeldi] | Upper Triassic–Lower Cretaceous: Austria, Kimmeridgian; Italy, Upper Triassic; Slovakia, Germany, Spain, Gulf of Mexico, Lower Cretaceous | UTRIAS-LCRET
+      Parastromatopora YABE & SUGIYAMA, 1935 [*Stromatopora japonica Yabe, 1903, p. 2] | Upper Jurassic (upper Oxfordian–lower Kimmeridgian): Japan, Lebanon, Israel, Yemen | UJUR
+        = Epistromatopora Yabe & Sugiyama, 1935
+      Promillepora DEHORNE, 1920 [*P. pervinquieri] | Upper Jurassic (upper Oxfordian–lower Kimmeridgian): Israel, Tunisia | UJUR
+        = Amorphospongia d’Orbigny, 1847
+      Steinerina HUDSON, 1956b [*Stromatopora romanica Dehorne, 1918, p. 221] | Upper Jurassic (upper Oxfordian–lower Kimmeridgian): Romania, Israel, Oman, Somalia | UJUR
+        = Romanactis Munier-Chalmas, nom. nud., MS in coll. of Dehorne, 1920
+      Shuqraia HUDSON, 1954a [*Milleporidium zuffardi Wells, 1943, p. 51] | Upper Jurassic (upper Oxfordian–lower Kimmeridgian): Yemen, Israel, Ethiopia, Somalia, Yemen, ?Japan | UJUR
+    Family ACTINOSTROMARIIDAE Hudson, 1955
+      Actinostromaria MUNIER-CHALMAS IN TORNQUIST, 1901 [*A. stellata Dehorne, 1915, p. 733] | Upper Jurassic–Upper Cretaceous: France, Slovakia, Japan | UJUR-UCRET
+      Actostroma HUDSON, 1958 [*A. damesini Hudson, 1958, p. 92] | Upper Jurassic (lower Kimmeridgian): Israel, ?China | UJUR
+    Family ACTINOSTROMARIANINIDAE Wood, 1987
+      Actinostromarianina LECOMPTE, 1952a [*Stromatopora milleporoides var. romanica Dehorne, 1920, p. 87] | Upper Jurassic (upper Oxfordian–upper Kimmeridgian): France, Romania, Ethiopia, Yemen, Iraq | UJUR
+    Family UNCERTAIN
+      Blastoporella CUIF & EZZOUBAIR, 1991 [*Blastochaetetes karachensis Cuif & Fischer, 1974, p. 11] | Triassic (Carnian–Norian): northern Italy (Dolomites), Carnian; Turkey (Alakir Cay), Norian | UTRIAS
+      Kemeria CUIF & EZZOUBAIR, 1991 [*K. pachytheca] | Triassic (Carnian–Norian): northern Italy (Dolomite Alps), Carnian; Turkey (Alakir Cay), Norian | UTRIAS
+      Keriocoelia CUIF, 1974 [*K. conica] | Triassic (Carnian): Italy | UTRIAS
+      Leiospongia D’ORBIGNY, 1849 [*Achilleum verrucosum Munster, 1841, p. 26] | Triassic (Carnian): northern Italy | UTRIAS
+        = Leiofungia de Fromentel, 1860b
+        = Hartmanina Dieci, Russo, & Russo, 1974b
+      Sclerocoelia CUIF, 1974 [*S. hispida] | Triassic (Carnian): Italy | UTRIAS
+      Sobralispongia SCHMID & WERNER, 2005 [*S. densespiculata] | Upper Jurassic (lower Kimmeridgian): Portugal | UJUR
   Order HAPLOSCLERIDA Topsent, 1928
-    Family CALCIFIBROSPONGIIDAE Hartman,
-    Family EUZKADIELLIDAE Reitner, 1987a
-    Family NEWELLIDAE Wood, Reitner, &
-  Order Dictyoceratida Minchin, 1900
-    Family VaceletIidae Reitner & Engeser,
-Class CALCAREA Bowerbank, 1864
+    Family CALCIFIBROSPONGIIDAE Hartman, 1979
+      Calcifibrospongia HARTMAN, 1979 [*C. actinostromarioides] | Holocene: Carribean (Bahamas) | HOL
+    Family EUZKADIELLIDAE Reitner, 1987
+      Euzkadiella REITNER, 1987a [*E. erenoensis] | Lower Cretaceous: Spain | LCRET
+    Family NEWELLIDAE Wood, Reitner, & West, 1989
+      Spongonewellia OZDIKMEN, 2009 [*Parallelopora mira Newell, 1935, p. 341] | Carboniferous (Middle Pennsylvanian): USA (Kansas) | PENN
+        = Newellia Wood, Reitner, & West, 1989
+  Order DICTYOCERATIDA Minchin, 1900
+    Family VACELETIIDAE Reitner & Engeser, 1985
+      Vaceletia PICKETT, 1982 [*Neocoelia crypta Vacelet, 1977b, p. 509] | ?Cretaceous, Eocene–Holocene: Spain, ?Cretaceous; Western Australia, Eocene; tropical Indo-West Pacific, Holocene | CRET-HOL
+  Order UNCERTAIN
     Family BURGUNDIIDAE Dehorne, 1920
+      Burgundia DEHORNE, 1916 [*B. trinorchii Dehorne, 1916, p. 431] | Upper Jurassic–Lower Cretaceous: France, Spain, Syria, Iraq, Yemen, China, Russia, Japan | UJUR-LCRET
+    Family UNCERTAIN
+      Atrochaetetes CUIF & FISCHER, 1974 [*A. tamnifer Cuif & Fischer, 1974, p. 8, fig. 2] | Upper Triassic (Carnian)–Upper Jurassic, ?Lower Cretaceous: Turkey (Anatalya Region), Carnian– Norian; northwestern Turkey, Upper Jurassic, ?Lower Cretaceous | UTRIAS-LCRET
+      Bauneia PETERHANS, 1927 [*Monotrypa multitabulata Deninger, 1906, p. 63] | Triassic (Norian)–Upper Jurassic (Tithonian): Turkey (Anatolya), Oman, Tajikistan, Norian; Italy, Portugal, Czech Republic, Oxfordian, Tithonian | UTRIAS-UJUR
+      Blastochaetetes DIETRICH, 1919 [*Chaetetes capilliformis Michelin, 1844 in 1840–1847, p. 112] | Triassic (Carnian)–Upper Cretaceous: Italy, Turkey, Carnian–Norian; France, Italy, Spain, Jurassic (Tithonian)–Upper Cretaceous | UTRIAS-UCRET
+      Meandripetra DIECI & OTHERS, 1977 [*M. zardinii] | Triassic (Carnian): Italy | UTRIAS
+      Ptychochaetetes KOECHLIN, 1947 [*P. ramosus Koechlin, 1947, p. 4–6, pl. 1, 1–2, pl. 2, 1–4] | Triassic (Norian)–Miocene (Burdigalian): Turkey (Tilkideligi Tepe), Tajikistan, Norian; Austria, Portugal, Switzerland, Spain, Jurassic (Kimmeridgian); France (l’Ain), Miocene (Burdigalian) | UTRIAS-NEOG
+      P. (Varioparietes) BODERGAT, 1975 [*P. (V.) resurgens] | Miocene (Burdigalian): France (l’Ain) | NEOG
+Class CALCAREA Bowerbank, 1864
   Subclass CALCINEA Bidder, 1898
-  Order MURRAYONIDA Vacelet, 1981
-    Family MURRAYONIDAE Dendy & Row,
-    Family PARAMURRAYONIDAE Vacelet, 1967a
+    Order MURRAYONIDA Vacelet, 1981
+      Family MURRAYONIDAE Dendy & Row, 1913
+        Murrayona KIRKPATRICK, 1910b [*M. phanolepis] | Holocene: Eastern Indian Ocean, Western and Central Pacific | HOL
+      Family PARAMURRAYONIDAE Vacelet, 1967
+        Paramurrayona VACELET, 1967a [*P. corticata] | Holocene: Indian Ocean, Western Pacific, and Caribbean | HOL
   Subclass CALCARONEA Bidder, 1898
-  Order LITHONIDA Vacelet, 1981
-    Family MINCHINELLIDAE Dendy & Row,
-  Order BAERIIDA Borojevic, Boury-Esnault, &
-    Family PETROBIONIDAE Borojevic, 1979
-    Family Lepidoleuconidae Vacelet, 1967a
-      Acanthochaetetes Fischer, 1970 [*A. seunesi] | | UJUR
-      Willardia Willenz & Pomponi, 1996 [*W. caicosensis Willenz & Pomponi, 1996, p. 208] | | HOL
-    Family SUBERITIDAE Schmidt, 1870
-      Calcisuberites Reitner & Schlagintweit, 1990 [*C. stromatoporoides] | | UCRET
-      Chaetetes (Boswellia) Sokolov, 1939 [*Chaetetes boswelli Heritsch, 1932, p. 221]
-      Chaetetes (Pseudoseptifer) Fischer, 1970 [*Chaetetes beneckei Haug, 1883, p. 174] | | UJUR
-      Chaetetopsis Neumayr, 1890 [*C. crinata] | | UJUR
-      Spheciospongia Marshall, 1892
-      Calcispirastrella Reitner, 1992 [*C. sphinctozoides] | | LCRET
-    Family CHONDRILLIDAE Gray, 1872
-      Chondrillidae Gray, 1872 [*C. crustans] | | UJUR
-    Family MERLIIDAE Kirkpatrick, 1908
-      Merlia Kirkpatrick, 1908 [*M. normani] | | REC
-      Neuropora Bronn, 1825 [*Chrysaora spinosa Lamouroux, 1821, p. 83]
-      Stromatoaxinella Wood & Reitner, 1988 [*Chaetetes irregularis Michelin, 1847 in 1840– 1847, p. 306] | | UCRET
-    Family ASTROSCLERIDAE Lister, 1900
-      Astroscleridae Lister, 1900 | | REC
-      Astrosclera Lister, 1900 [*A. willeyana]
-      ?Cassianochaetetes Engeser & Taylor, 1989 [*Catenipora orbignyanus Klipstein, 1845 in 1843– 1845, p. 288] | | UTRIAS
-      Ceratoporella Hickson, 1912
-      Ceratopora Hickson, 1911 [*Ceratopora nicholsoni Hickson, 1911, p. 200]
-      Goreauiella Hartman, 1969 [*G. auriculata Hartman, 1969, p. 17] | | HOL
-      Hispidopetra Hartman, 1969 [*H. miniana]
-      ?Spherolichaetetes Gautret & Razgallah, 1987 [*S. spheroides] | | PERM
-      Stromatospongia Hartman, 1969 [*S. vermicola Hartman, 1969, p. 3] | | REC
-      ?Milleporella Deninger, 1906 [*M. sardoa]
-      Parastromatopora Yabe & Sugiyama, 1935 [*Stromatopora japonica Yabe, 1903, p. 2] | | UJUR
-      Promillepora Dehorne, 1920 [*P. pervinquieri]
-      Actostroma Hudson, 1958 [*A. damesini Hudson, 1958, p. 92] | | UJUR
-      Blastoporella Cuif & Ezzoubair, 1991 [*Blastochaetetes karachensis Cuif & Fischer, 1974, p. 11] | | TRIAS
-      Kemeria Cuif & Ezzoubair, 1991 [*K. pachytheca] | | TRIAS
-      Keriocoelia Cuif, 1974 [*K. conica] | | TRIAS
-      Sclerocoelia Cuif, 1974 [*S. hispida]
-      Sobralispongia Schmid & Werner, 2005 [*S. densespiculata] | | PENN
-      Calcifibrospongia Hartman, 1979 [*C. actinostromarioides]
-    Family Vaceletiidae was first recognized,
-      Vaceletia Pickett, 1982 [*Neocoelia crypta Vacelet, 1977b, p. 509] | | CRET
-      Burgundia Dehorne, 1916 [*B. trinorchii Dehorne, 1916, p. 431]
-      Atrochaetetes Cuif & Fischer, 1974 [*A. tamnifer Cuif & Fischer, 1974, p. 8, fig. 2]
-      Bauneia Peterhans, 1927 [*Monotrypa multitabulata Deninger, 1906, p. 63] | | JUR
-      Blastochaetetes Dietrich, 1919 [*Chaetetes capilliformis Michelin, 1844 in 1840–1847, p. 112]
-      Meandripetra Dieci & others, 1977 [*M. zardinii] | | TRIAS
-      Ptychochaetetes Koechlin, 1947 [*P. ramosus Koechlin, 1947, p. 4–6, pl. 1,1–2, pl. 2,1–4] | | TRIAS
-      Ptychochaetetes (Varioparietes) Bodergat, 1975 [*P. (V.) resurgens] | | NEOG
-  Subclass CALCINEA Bidder, 1898
-    Lithonida Vacelet, 1981 | | JUR
-    Minchinellidae Dendy & Row, 1913
-    Minchinella Kirkpatrick, 1908 [*M. lamellosa]
-    Monoplectroninia Pouliquen & Vacelet, 1970 [*M. hispida] | | HOL
-    Petrostroma Stearn, 1991 | | JUR
-    Plectroninia Hinde, 1900 [*P. halli]
-  Order BAERIDA Borojevic,
-    Adriatella Milan, 1969 [*A. poljaki Milan, 1969, p. 181] | | UTRIAS
-    Aphralysia Garwood, 1914 [*A. carbonaria Garwood, 1914, p. 269] | | CARB
-    Atelostroma Dong & Wang, 1983 [*A. jurassicum Dong & Wang, 1983, p. 418] | | UJUR
-    Axiotubullina Dong & Wang, 1983 [*A. columna] | | UJUR
-    Baastadiostroma Brood, 1972 [*B. typicum] | | TRIAS
-    Circopora Waagen & Wentzel, 1887 [*C. foveolata Waagen & Wentzel, 1887, p. 958–960] | | PERM
-    Crimestroma Yavorsky, 1947 [*C. borissiaki] | | LJUR
-    Dongqiastroma Dong & Wang, 1983 [*D. lamellatum] | | UJUR
-    Dongqiastromaria Dong & Wang, 1983 [*D. grossa] | | UJUR
-    Desmopora Yavorsky, 1947 [*D. listrigonorum] | | UJUR
-    Ellipsactinia Steinmann, 1878 [*E. ellipsoidea Steinmann, 1878, p. 117] | | LJUR
-    Incrustospongia Molineux, 1994 [*I. meandrica Molineux, 1994, p. 980–981] | | PENN
-    Jillua Krumbeck, 1913 [*J. tubifera] | | UTRIAS
-    Komia Korde, 1951 [*K. abundans] | | PENN
-    Lithopora Tornquist, 1900 [*L. koeneni] | | TRIAS
-    Milleporidium Steinmann, 1903 [*H. remesi] | | UJUR
-    Millestroma Gregory, 1898 [*M. nicholsoni Gregory, 1898, p. 341] | | UCRET
-    Palaeoaplysina K rotow, 1888 [*P. laminaeformis] | | PENN
-    Palaeomillepora Gabilly & Lafuste, 1957 [*P. liasica] | | LJUR
-    Paratubuliella Dong & Wang, 1983 [*P. pertabulata] | | UJUR
-    Paronaria Termier & Termier, 1984 [*Parkeria provali Parona in Parona, Crema, & Prever, 1909, p. 161] | | UJUR
-    Sarawakia Hashimoto, 1973 [*S. ellipsactinoides Hashimoto, 1973, p. 211] | | MJUR
-    Scaniostroma Brood, 1972 [*S. gracilis] | | CARB
-    Siphostroma Steiner, 1932 [*S. arzieri Steiner, 1932, p. 99] | | CRET
-    Sphaeractinia Steinmann, 1878 [*S. diceratina] | | UJUR
-    Stromatoporellata Bakalow, 1910 [*S. mammillaris] | | UTRIAS
-    Stromatorhiza Bakalow, 1906 [*Thamnaraea? granulosa Koby, 1888, p. unknown] | | JUR
-    Stromatostroma Bakalow, 1910 [*S. triassicum] | | TRIAS
-    Tauripora Yavorsky, 1947 [*T. astroites Yavorsky, 1947, p. 16–17] | | PERM
-    Tosastroma Yabe & Sugiyama, 1935 [*T. tokunagai Yabe & Sugiyama, 1935, p. 185] | | UJUR
-    Xizangstromatopora Dong, 1981 [*X. densata Dong, 1981, p. 119] | | UJUR
-    Yezoactinia Hashimoto, 1960 [*Y. shotombestuensis Hashimoto, 1960, p. 96] | | UJUR
-    Cerkesia Moiseev, 1944 [*C. robinsoni Moiseev, 1944, p. 25] | | UTRIAS
-    Elephantaria Oppenheim, 1930 [*E. lindstroemi Oppenheim, 1930, p. 2] | | CARB
-    Neostroma Tornquist, 1901 [*N. sumatraense] | | CRET
-    Porosphaera Steinmann, 1878 [*Millepora globularis Phillips, 1829, p. 155] | | CARB
-    Thalaminia Steinmann, 1878 [*Ceriopora crispa Goldfuss, 1826, p. 38] | | UJUR
-# OCR (truncated "Class and Order uncertain"): Class And Orde
+    Order LITHONIDA Vacelet, 1981
+      Family MINCHINELLIDAE Dendy & Row, 1913
+        Minchinella KIRKPATRICK, 1908 [*M. lamellosa] | Holocene: southwestern Pacific Ocean | HOL
+        Monoplectroninia POULIQUEN & VACELET, 1970 [*M. hispida] | Holocene: Mediterranean | HOL
+        Petrostroma DODERLEIN, 1892 [*P. schulzei] | Cretaceous–Holocene: France (Haute-Savoie), Cretaceous; Japan (Sagami Bay, 195–392 m depth), Holocene | CRET-HOL
+        Plectroninia HINDE, 1900 [*P. halli] | ?Jurassic, Cretaceous–Holocene: Germany, USA (North Carolina), Cretaceous; Australia (Victoria), Spain, Miocene; Indopacific, Mediterranean, bathyal ocean, Holocene | JUR-HOL
+        Tulearinia VACELET, 1977a [*T. stylifera] | Holocene: Indian Ocean and southwestern Pacific | HOL
+    Order BAERIDA Borojevic, Boury-Esnault, & Vacelet, 2000
+      Family PETROBIONIDAE Borojevic, 1979
+        # code PLEIS-HOL -> PLEI-HOL (paleocore has no PLEIS)
+        Petrobiona VACELET & LEVI, 1958 [*P. massiliana] | Pleistocene–Holocene: Mediterranean caves | PLEI-HOL
+      Family LEPIDOLEUCONIDAE Vacelet, 1967
+        Lepidoleucon VACELET, 1967a [*L. inflatum] | Holocene: Indian Ocean (Madagascar), Western and Central Pacific (New Caledonia, Tuamotu Islands), in underwater caves and tunnels of the fore-reef zone, 3–30 m depth | HOL
 Class UNCERTAIN
-  Poriticae Gray, 1842
-  Disjectoporidae Tornquist, 1901 | | PERM
-  Disjectopora Waagen & Wentzel, 1887 [*D. milleporaeformis Waagen & Wentzel, 1887, p. 948]
-  Arduorhiza Wentzel, 1889 [*Carterina pyramidata Waagen & Wentzel, 1887, p. 945–947] | | PERM
-  Cancellistroma Wu, 1991 [*C. ramosa] | | PERM
-  Irregulatopora Waagen & Wentzel, 1887 [*I. undulata Waagen & Wentzel, 1887, p. 952] | | PERM
-  Spinostella Termier & Termier, 1980 [*S. praecursor] | | PERM
-  Cliefdenella Webby, 1969
-  Amblysiphonelloides Rigby & Potter, 1986 | | ORD
-  Celyphia Pomel, 1872 | | SIL
-  Solenolmia Pomel, 1872 | | TRIAS
-  # OCR: genus name lost: Le Maitre, 1935 | | LJUR
-  Endostoma Roemer, 1864
-  Subclass Ceractinomorpha Lévi, 1953
-  Order Agelasida Verrill, 1907
-  Order Vaceletida Finks & Rigby, 2004d
-  Subclass Tetractinomorpha Lévi, 1953
-  Order Hadromerida Topsent, 1898
-  Subclass Calcinea Bidder, 1898
-  Order Clathrinida Hartman, 1958
-  Order Murrayonida Vacelet, 1981
-  Subclass Calcaronea Bidder, 1898
-  Order Leucosolenida Hartman, 1958
-  Order Sycettida Bidder, 1898
-  Order Stellispongiida Finks & Rigby, 2004d
-  Order Sphaerocoeliida Wendt, 1979
-  Order Lithonida Döderlein, 1892
-    Eudea Lamouroux, 1821 | | CAM
-    Trachytila Welter, 1911 | | CRET
-    Eudea Lamouroux, 1821 | | CAM
-    Broglio Lorica & others, 1991 | | CRET
-Class Demospongiae Sollas, 1885
-  Order Agelasida Verrill, 1907
-    Family Angullongiidae Webby & Rigby, 198
-      Angullongia Webby & Rigby, 1985
-      Amblysiphonelloides Rigby & Potter, 1986
-      Belubulaia Webby & Rigby, 1985
-      Nibiconia Rigby & Webby, 1988
-    Family Phragmocoeliidae Ott, 1974
-      Phragmocoelia Ott, 1974
-      Radiothalamos Pickett & Rigby, 1983
-    Family Intrasporeocoeliidae Fan & Zhang,
-      Intrasporeocoelia Fan & Zhang, 1985
-      Rhabdactinia Yabe & Sugiyama, 1934
-    Family Cryptocoeliidae Steinmann, 1882
-      Cryptocoelia Steinmann, 1882 | | CAM
-    Family Palermocoeliidae Senowbari-Daryan
-    Family Thaumastocoeliidae Ott, 1967
-      Subfamily Thaumastocoeliinae Ott, 1967
-        Thaumastocoelia Steinmann, 1882
-        ?Calymenospongia Elliott, 1963
-        ?Follicatena Ott, 1967
-        Henricellum Wilckens, 1937
-        Porefieldia Rigby & Potter, 1986
-        ?Solenocoelia Cuif, 1973
-        Sollasia Steinmann, 1882
-      Subfamily Enoplocoeliinae Senowbari-Dar
-        Enoplocoelia Steinmann, 1882
-        Girtyocoelia Cossmann, 1909
-        Girtyocoeliana Rigby & others, 2005
-    Family Amphorithalamiidae Senowbari-Dar
-    Family Polyedridae Termier & Termier, 197
-    Family Aphrosalpingidae Myagkova, 1955b
-      Subfamily Fistulospongiinae Termier & Term
-        ?Fistulosponginina Termier & Termier, 1977
-        Cystothalamiella Rigby & Potter, 1986
-      Subfamily Vesicocauliinae Senowbari-Dary
-        Vesicocaulis Ott, 1967
-      Subfamily Palaeoschadinae Myagkova, 195
-    Family Glomocystospongiidae Rigby, Fan, &
-    Family Sebargasiidae de Laubenfels, 1955
-      ?Sebargasia Steinmann, 1882
-      Amblysiphonella Steinmann, 1882
-      Chinaspongia Belyaeva, 2000
-      Polycystocoelia Zhang, 1983
-      Stylocoelia Wu, 1991
-    Family Olangocoeliidae Bechstädt & Bran
-    Family Cliefdenellidae Webby, 1969
-      Cliefdenella Webby, 1969
-      Khalfinaea Webby & Lin, 1988
-      Rigbyetia Webby & Lin, 1988
-    Family Guadalupiidae Girty, 1908a
-      ?Cystauletes King, 1943
-      Discosiphonella Inai, 1936
-      Praethalamopora Russo, 1981
-    Family Tabasiidae Senowbari-Daryan, 2005
-  Order Verticillitida Termier & Termier, 1977
-    Family Solenolmiidae Engeser, 1986
-      Subfamily Solenolmiinae Engeser, 1986
-        Solenolmia Pomel, 1872
-        ?Adrianella Parona, 1933
-        ?Cryptocoeliopsis Wilckens, 1937
-        ?Deningeria Wilckens, 1937
-        Hormospongia Rigby & Blodgett, 1983
-        ?Polysiphonaria Finks, 1997
-        Polythalamia Debrenne & Wood, 1990
-        Preverticillites Parona, 1933
-        Sahraja Moiseev, 1944
-        ?Seranella Wilckens, 1937
-      Subfamily Battagliinae Senowbari-Daryan
-    Family Colospongiidae Senowbari-Daryan,
-      Subfamily Colospongiinae Senowbari-Dar
-        Colospongia Laube, 1865
-        Blastulospongia Pickett & Jell, 1983
-        Subascosymplegma Deng, 1981
-      Subfamily Corymbospongiinae Senowbari-
-        Corymbospongia Rigby & Potter, 1986
-        Lichuanospongia Zhang, 1983
-        Neoguadalupia Zhang, 1987
-      Subfamily Kashanelliinae Senowbari-Darya
-    Family Gigantothalamiidae Senowbari-Dary
-    Family Tebagathalamiidae Senowbari-Darya
-      Graminospongia Termier & Termier, 1977
-    Family Annaecoeliidae Senowbari-Daryan,
-    Family Cheilosporitiidae Fischer, 1962
-    Family Salzburgiidae Senowbari-Daryan &
-    Family Cribrothalamiidae Senowbari-Darya
-    Family Verticillitidae Steinmann, 1882
-      Subfamily Verticillitinae Steinmann, 1882
-        Verticillites Defrance, 1829
-        Boikothalamia Reitner & Engeser, 1985
-        Marinduqueia Yabe & Sugiyama, 1939
-        ?Menathalamia Reitner & Engeser, 1985
-        Stylothalamia Ott, 1967
-        Vaceletia Pickett, 1982
-    Family Vaceletidae (see discussion, p. 273
-      Vascothalamia Reitner & Engeser, 1985
-      ?Wienbergia Clausen, 1982
-      Subfamily Polytholosiinae Seilacher, 1962
-        Polytholosia Rauff, 1938
-        ?Ascosymplegma Rauff, 1938
-        ?Tetraproctosia Rauff, 1938
-      Subfamily Fanthalamiinae Senowbari-Dary
-      Subfamily Polysiphospongiinae Senowbari-
-  Order Hadromerida Topsent, 1898
-    Family Celyphiidae de Laubenfels, 1955
-      Celyphia Pomel, 1872
-      Montanaroa Russo, 1981
-      Tongluspongia Belyaeva, 2000
-      Uvanella Ott, 1967
-    Family Ceotinellidae Senowbari-Daryan in
-      Ceotinella Pantic, 1975
-    Family Polysiphonidae Girty, 1908a
-  Subclass Lithistida Schmidt, 1870
-  Order Tetralithistida Lagneau-Hérenger, 196
-    Suborder Tetracladina Zittel, 1878
-    Family Radiocelliidae Senowbari-Daryan &
-Class Calcarea Bowerbank, 1869
-  Subclass Calcinea Bidder, 1898
-  Order Sphaerocoeliida Vacelet, 1979b
-    Family Sphaerocoeliidae Steinmann, 1882
-      Sphaerocoelia Steinmann, 1882
-      Sphinctonella Hurcewicz, 1975
-      Thalamopora Roemer, 1840
-      Tremacystia Hinde, 1884
-  Order Lithonida Döderlein, 1892
-    Family Minchinelliidae Dendy & Row, 191
-Class Hexactinellida Schmidt, 1870
-  Subclass Hexasterophora Schulze, 1887
-  Order Hexactinosa Schrammen, 1903
-    Family Craticulariidae Rauff, 1893
-      Subfamily Caseariinae Schrammen, 1937
-        Casearia Quenstedt, 1858
-        Dracolychnos Wu & Xiao, 1989
-Class Heteractinida de Laubenfels, 1955
-  Order Octactinellida Hinde, 1887
-    Family Nuchidae Pickett, 2002
-      Nucha Pickett & Jell, 1983
-      Jawonya Kruse, 1987
-      Wagima Kruse, 1987
-Class Demospongiae Sollas, 1885
-  Order Agelasida Verrill, 1907
-    Family Catenispongiidae Finks, 1995
-      Catenispongia Finks, 1995
-      Ossiminus Finks, 1995
-      Stratispongia Finks, 1995
-    Family Virgolidae Termier & Termier in H.
-      Subfamily Virgolinae Termier & Termier in H
-        Dactylocoelia Cuif, 1979
-        Keriocoelia Cuif, 1974
-        Reticulocoelia Cuif, 1973
-        Sclerocoelia Cuif, 1974
-      Subfamily Preeudinae Rigby & Senowbari-D
-      Subfamily Pseudohimatellinae Rigby & Seno
-      Subfamily Parahimatellinae Rigby & Senow
-    Family Sphaeropontiidae Rigby & Senowbar
-    Family Exotubispongiidae Rigby & Senowba
-    Family Sestrostomellidae de Laubenfels, 195
-      Sestrostomella Zittel, 1878
-      Brevisiphonella Russo, 1981
-      Himatella Zittel, 1878
-      Polysiphonella Russo, 1981
-      Trachytila Welter, 1911
-      Winwoodia Richardson & Thacker, 1920
-    Family Pharetrospongiidae de Laubenfels, 19
-      Subfamily Pharetrospongiinae de Laubenfel
-        Pharetrospongia Sollas, 1877
-      Subfamily Leiofungiinae Finks & Rigby, 20
-        Aulacopagia Pomel, 1872
-        Elasmopagia Pomel, 1872
-        Loenopagia Pomel, 1872
-    Family Auriculospongiidae Termier & Termi
-      Subfamily Auriculospongiinae Rigby & Seno
-        Auriculospongia Termier & Termier, 1974
-      Subfamily Daharelliinae Rigby & Senowbar
-      Subfamily Gigantospongiinae Rigby & Seno
-      Subfamily Spinospongiinae Rigby & Senow
-      Subfamily Acoeliinae Wu, 1991
-        ?Acoelia Wu, 1991
-    Family Stellispongiellidae Wu, 1991
-      Subfamily Stellispongiellinae Wu, 1991
-        Stellispongiella Wu, 1991
-      Subfamily Prestellispongiinae Rigby & Seno
-      Subfamily Estrellospongiinae Rigby & Seno
-    Family Preperonidellidae Finks & Rigby, 200
-      Subfamily Preperonidellinae Finks & Rigby,
-        Bisiphonella Wu, 1991
-      Subfamily Permocorynellinae Rigby & Seno
-      Subfamily Precorynellinae Termier & Term
-        Stollanella Bizzarini & Russo, 1986
-      Subfamily Heptatubispongiinae Rigby & Se
-    Family Fissispongiidae Finks & Rigby, 2004d
-      Fissispongia King, 1938
-    Family Maeandrostiidae Finks, 1971
-      Stylopegma King, 1943
-Class Calcarea Bowerbank, 1869
-  Subclass Calcinea Bidder, 1898
-  Order Stellispongiida Finks & Rigby, 2004d
-    Family Stellispongiidae de Laubenfels, 1955
-      Subfamily Stellispongiinae de Laubenfels, 1
-        Blastinoidea Richardson & Thacker, 1920
-        Conocoelia Zittel, 1878
-        Diaplectia Hinde, 1884
-        Euzittelia Zeise, 1897
-        ?Heteropenia Pomel, 1872
-        Pachymura Welter, 1911
-        Pachytilodia Zittel, 1878
-        Steinmanella Welter, 1911
-        Trachypenia Pomel, 1872
-        Trachysinia Hinde, 1884
-        Trachysphecion Pomel, 1872
-      Subfamily Holcospongiinae Finks & Rigby,
-        Holcospongia Hinde, 1893
-        Calicia Dullo & Lein, 1980
-        Eudea Lamouroux, 1821
-        Mammillopora Bronn, 1825
-        Tretocalia Hinde, 1900
-        ?Corynospongia Deng, 1990
-Class Archaeocyatha Bornemann, 1884.
+  # Treatise: "Class and Order Uncertain (?Demospongiae or ?Calcarea)"
+  Order UNCERTAIN
+    Family DISJECTOPORIDAE Tornquist, 1901
+      Disjectopora WAAGEN & WENTZEL, 1887 [*D. milleporaeformis Waagen & Wentzel, 1887, p. 948] | upper Permian–Upper Triassic, ?Upper Jurassic: Pakistan, South China, Japan, Italy, Indonesia, ?Canada (eastern continental shelf) | UPERM-UJUR
+      Aksopora BOIKO, 1970b [*A. tenuitrabeculata] | Upper Triassic: Pamir Mountains, Tadjikistan | UTRIAS
+        = Aksupora Boiko, 1979
+      Arduorhiza WENTZEL, 1889 [*Carterina pyramidata Waagen & Wentzel, 1887, p. 945–947] | upper Permian: Pakistan (Salt Range), Slovenia | UPERM
+        = Carterina Waagen & Wentzel, 1887
+      Balatonia VINASSA DE REGNY, 1908 [*B. koechi Vinassa de Regny, 1908, p. 14–17] | ?middle Permian, Upper Triassic: ?South China, Austria, Hungary | PERM-UTRIAS
+      Cancellistroma WU, 1991 [*C. ramosa] | middle Permian: China (Guangxi) | PERM
+        = Concentristroma Wu, 1991
+      Irregulatopora WAAGEN & WENTZEL, 1887 [*I. undulata Waagen & Wentzel, 1887, p. 952] | upper Permian, ?Upper Triassic: Pakistan, ?Indonesia | UPERM-UTRIAS
+      Pamiropora BOIKO, 1970b [*P. concentrica] | Upper Triassic: Tadjikistan (Pamir Mountains) | UTRIAS
+      Pseudopalaeoaplysina FAN, RIGBY, & ZHANG, 1991 [*P. sinensis] | middle Permian: China (Guangxi) | PERM
+      Radiotrabeculopora FAN, RIGBY, & ZHANG, 1991 [*R. xiangboensis] | lower Permian–upper Permian: USA (California), South China (Guangxi, Yunnan), Tunisia | LPERM-UPERM
+        = Tubulispongia Wu, 1991
+      Spinostella TERMIER & TERMIER, 1980 [*S. praecursor] | upper Permian: Tunisia (Djebel Tebaga) | UPERM
+      Tabulatispongia TERMIER & TERMIER, 1977a [*T. stromatoporoides] | upper Permian: Tunisia (Djebel Tebaga) | UPERM
+    # The book lists the following upper Paleozoic–Mesozoic stromatoporoid-like genera (Stearn & Stock,
+    # pp. 307-310) without placing them in a class, order or family.
+    Family UNCERTAIN
+      Actinostromina GERMOVSEK, 1954 [*A. oppidana] | Upper Jurassic: Slovenia | UJUR
+      Adriatella MILAN, 1969 [*A. poljaki Milan, 1969, p. 181] | Upper Triassic: Tadjikistan (Pamirs) | UTRIAS
+      Aphralysia GARWOOD, 1914 [*A. carbonaria Garwood, 1914, p. 269] | Carboniferous (Missippian): England (Westmoreland) | CARB
+      Astrostylopsis GERMOVSEK, 1954 [*A. slovenica] | Upper Jurassic: Slovenia | UJUR
+        = Trupetostromaria Germovsek, 1954
+      Atelostroma DONG & WANG, 1983 [*A. jurassicum Dong & Wang, 1983, p. 418] | Upper Jurassic: China (Xizang) | UJUR
+      Axiotubullina DONG & WANG, 1983 [*A. columna] | Upper Jurassic: China (Xizang) | UJUR
+      Baastadiostroma BROOD, 1972 [*B. typicum] | Upper Cretaceous: Sweden | UCRET
+      Burgundostromaria TURNSEK, 1970 [*B. zlatibornensis Turnsek, 1970, p. 200] | Upper Cretaceous: Serbia | UCRET
+      Cassianostroma FLUGEL, 1960 [*C. kupperi Flugel, 1960, p. 51–52] | Triassic: Italy | TRIAS
+      Ceraostroma KUHN, 1926 [*C. steinmanni] | Jurassic: Austria | JUR
+      Circopora WAAGEN & WENTZEL, 1887 [*C. foveolata Waagen & Wentzel, 1887, p. 958–960] | Permian, ?Triassic: Pakistan, Austria, Russia, Indonesia | PERM-TRIAS
+      Coenostella TURNSEK, 1966 [*C. thomasi Turnsek, 1966, p. 356] | Upper Jurassic: Slovenia | UJUR
+      Convexistroma BOIKO, 1984b [*C. irregularis] | Lower Jurassic: Tadjikistan (Pamirs) | LJUR
+      Crimestroma YAVORSKY, 1947 [*C. borissiaki] | Upper Jurassic: Ukraine (Crimea) | UJUR
+      Cylicopsis LE MAITRE, 1935 [*Stromatomorpha (Cylicopsis) atlantis Le Maitre, 1935, p. 43] | Lower Jurassic: Morocco | LJUR
+      Dehornaeporella TERMIER IN G. TERMIER, H. TERMIER, & RAMALHO, 1985 [*Stromatopora choffati Dehorne, 1917a, p. 118] | Upper Jurassic: Egypt (Sinai), Israel, Oman, Portugal, Slovenia | UJUR
+      Desmopora YAVORSKY, 1947 [*D. listrigonorum] | Upper Jurassic: Ukraine (Crimea) | UJUR
+      Disparistromaria SCHNORF, 1960b [*D. tenuissima Schnorf, 1960b, p. 440] | Cretaceous: Switzerland | CRET
+      Dongqiastroma DONG & WANG, 1983 [*D. lamellatum] | Upper Jurassic: China (Xizang) | UJUR
+      Dongqiastromaria DONG & WANG, 1983 [*D. grossa] | Upper Jurassic: China (Xizang) | UJUR
+      Ellipsactinia STEINMANN, 1878 [*E. ellipsoidea Steinmann, 1878, p. 117] | Upper Jurassic: Austria | UJUR
+      Emscheria SCHNORF-STEINER, 1958 [*E. netherensis Schnorf-Steiner, 1958, p. 462] | Upper Cretaceous: France | UCRET
+      Gurumdistroma BOIKO, 1984b [*G. astrorhizoides] | Lower Jurassic: Tadjikistan (Pamirs) | LJUR
+      Hudsonella TURNSEK, 1966 [*H. otlicensis Turnsek, 1966, p. 362] | Upper Jurassic: Slovenia | UJUR
+      Incrustospongia MOLINEUX, 1994 [*I. meandrica Molineux, 1994, p. 980–981] | Carboniferous (Pennsylvanian): USA (Texas) | PENN
+      Jillua KRUMBECK, 1913 [*J. tubifera] | Upper Triassic: Indonesia | UTRIAS
+      Komia KORDE, 1951 [*K. abundans] | Carboniferous (Pennsylvanian): Japan, Russia (Urals), USA (southwestern states) | PENN
+        = Ungdarella Maslov, 1956
+      Lamellata FLUGEL & SY, 1959 [*L. wahneri Flugel & Sy, 1959, p. 61] | Upper Triassic: Austria, Greece (Corfu) | UTRIAS
+      Lithopora TORNQUIST, 1900 [*L. koeneni] | Triassic: Italy | TRIAS
+      Milleporidium STEINMANN, 1903 [*H. remesi] | Upper Jurassic: Austria | UJUR
+      Millestroma GREGORY, 1898 [*M. nicholsoni Gregory, 1898, p. 341] | Upper Cretaceous: Egypt | UCRET
+      Palaeoaplysina KROTOW, 1888 [*P. laminaeformis] | Carboniferous (Pennsylvanian)–lower Permian: Canada (arctic islands, Yukon), Russia (Urals, Russian platform), USA (California, Idaho) | PENN-LPERM
+        = Mezenia Stuckenberg, 1895
+      Palaeomillepora GABILLY & LAFUSTE, 1957 [*P. liasica] | Lower Jurassic: France | LJUR
+      Paradehornella BOIKO, 1989 [*P. astriferum] | Middle Jurassic: Tadjikistan (Pamirs) | MJUR
+      Paramilleporella FENNINGER IN FENNINGER & HOTZL, 1965 [*P. gracilis] | Upper Jurassic: Austria | UJUR
+      Paratubuliella DONG & WANG, 1983 [*P. pertabulata] | Upper Jurassic: China (Xizang) | UJUR
+      Parksia LECOMPTE, 1952a [*Stromatopora douvillei Dehorne, 1918, p. 220] | Upper Jurassic: Tunisia | UJUR
+      Paronaria TERMIER & TERMIER, 1984 [*Parkeria provali Parona in Parona, Crema, & Prever, 1909, p. 161] | Cretaceous: Italy | CRET
+      Periomipora H. TERMIER, G. TERMIER, & RAMALHO, 1985 [*P. elegantissima] | Upper Jurassic: Portugal | UJUR
+      Reticullina TURNSEK, 1966 [*R. rectiangularis Turnsek, 1966, p. 365] | Upper Jurassic: Slovenia | UJUR
+      Rhizoporidium PARONA IN PARONA, CREMA, & PREVER, 1909 [*R. irregulare] | Cretaceous: Italy | CRET
+      Sarawakia HASHIMOTO, 1973 [*S. ellipsactinoides Hashimoto, 1973, p. 211] | Upper Jurassic: Malaysia (Sarawak) | UJUR
+      Saresiastroma BOIKO, 1989 [*S. conceptum Boiko, 1989, p. 58] | Middle Jurassic: Tadjikistan (Pamirs) | MJUR
+      Sarmentofascis G. TERMIER, H. TERMIER, & VACHARD, 1977 [*Cladocoropsis cretacica Turnsek, 1968, p. 357] | Lower Cretaceous: Montenegro | LCRET
+      Scaniostroma BROOD, 1972 [*S. gracilis] | Upper Cretaceous: Sweden | UCRET
+      Sedekiastroma BOIKO, 1984b [*S. liassica Boiko, 1984b, p. 61] | Lower Jurassic: Tadjikistan (Pamirs) | LJUR
+      Shamovella RAUSER-CHERNOUSOVA, 1950 [*S. obscura Maslov, 1956, p. 82] | Carboniferous–Cretaceous (mainly Permian) | CARB-PERM
+        = Tubiphytes Maslov, 1956
+      Siphostroma STEINER, 1932 [*S. arzieri Steiner, 1932, p. 99] | Cretaceous: Switzerland | CRET
+      Sphaeractinia STEINMANN, 1878 [*S. diceratina] | Upper Jurassic: Austria | UJUR
+      Sporadoporidium GERMOVSEK, 1954 [*S. rakoveci] | Upper Jurassic: Slovenia | UJUR
+      Steinerella LECOMPTE, 1952a [*Stromatopora mecosola Steiner, 1932, p. 103] | Lower Cretaceous: Switzerland | LCRET
+      Stromatoporellata BAKALOW, 1910 [*S. mammillaris] | Upper Triassic: Bulgaria | UTRIAS
+        = Astrorhizopora Schnorf-Steiner, 1958
+      Stromatorhiza BAKALOW, 1906 [*Thamnaraea? granulosa Koby, 1888, p. unknown] | Jurassic: Switzerland | JUR
+      Stromatostroma BAKALOW, 1910 [*S. triassicum] | Triassic: Bulgaria | TRIAS
+      Tauripora YAVORSKY, 1947 [*T. astroites Yavorsky, 1947, p. 16–17] | Permian: Crimea | PERM
+      Tosastroma YABE & SUGIYAMA, 1935 [*T. tokunagai Yabe & Sugiyama, 1935, p. 185] | Upper Jurassic: Japan | UJUR
+      Tubuliella TURNSEK, 1966 [*T. fluegeli] | Upper Jurassic: Slovenia | UJUR
+      Tubulopareites SCHNORF, 1960a [*T. constans Schnorf, 1960a, p. 432] | Upper Cretaceous: France | UCRET
+      Xizangstromatopora DONG, 1981 [*X. densata Dong, 1981, p. 119] | Upper Jurassic: China (Xizang) | UJUR
+      Yezoactinia HASHIMOTO, 1960 [*Y. shotombestuensis Hashimoto, 1960, p. 96] | Upper Jurassic: Japan | UJUR
+
+# --- Sphinctozoa (summary list, printed pp. 387-395) ---
+Class DEMOSPONGIAE Sollas, 1885
+  Order AGELASIDA Verrill, 1907
+    Family ANGULLONGIIDAE Webby & Rigby, 1985
+      Angullongia WEBBY & RIGBY, 1985 | Ordovician | ORD
+      Alaskaspongia RIGBY, POTTER, & BLODGETT, 1988 | Ordovician | ORD
+      Amblysiphonelloides RIGBY & POTTER, 1986 | Ordovician | ORD
+      Belubulaia WEBBY & RIGBY, 1985 | Ordovician | ORD
+      Nibiconia RIGBY & WEBBY, 1988 | Ordovician | ORD
+    Family PHRAGMOCOELIIDAE Ott, 1974
+      Phragmocoelia OTT, 1974 | Triassic | TRIAS
+      ?Baghevangia SENOWBARI-DARYAN, RASHIDI, & HAMEDANI, 2005 | Permian | PERM
+      Radiothalamos PICKETT & RIGBY, 1983 | Devonian | DEV
+    Family INTRASPOREOCOELIIDAE Fan & Zhang, 1985
+      Intrasporeocoelia FAN & ZHANG, 1985 | Permian | PERM
+      Belyaevaspongia SENOWBARI-DARYAN & INGAVAT-HELMCKE, 1994 | Permian | PERM
+      Delijania SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+      Rahbahthalamia WEIDLICH & SENOWBARI-DARYAN, 1996 | Permian | PERM
+      Rhabdactinia YABE & SUGIYAMA, 1934 | Permian | PERM
+    Family CRYPTOCOELIIDAE Steinmann, 1882
+      Cryptocoelia STEINMANN, 1882 | Permian–Triassic | PERM-TRIAS
+      Anisothalamia SENOWBARI-DARYAN & OTHERS, 1993 | Triassic | TRIAS
+      Antalythalamia SENOWBARI-DARYAN, 1994 | Triassic | TRIAS
+      ?Calabrispongia SENOWBARI-DARYAN & ZAMPARELLI, 2003 | Triassic | TRIAS
+      Rigbyspongia DE FREITAS, 1987 | Silurian | SIL
+      Sphaerothalamia SENOWBARI-DARYAN, 1994 | Triassic | TRIAS
+    Family PALERMOCOELIIDAE Senowbari-Daryan, 1990
+      Palermocoelia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+    Family THAUMASTOCOELIIDAE Ott, 1967
+      Subfamily THAUMASTOCOELIINAE Ott, 1967
+        Thaumastocoelia STEINMANN, 1882 | Permian–Triassic | PERM-TRIAS
+        ?Calymenospongia ELLIOTT, 1963 | Cenozoic | TERT
+        ?Follicatena OTT, 1967 | Permian–Triassic | PERM-TRIAS
+        Henricellum WILCKENS, 1937 | Permian–Triassic | PERM-TRIAS
+        Pamirothalamia BOIKO IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Triassic | TRIAS
+        Pamiroverticillites BOIKO IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Triassic | TRIAS
+        Porefieldia RIGBY & POTTER, 1986 | Ordovician | ORD
+        Pseudoporefieldia RIGBY, POTTER, & BLODGETT, 1988 | Ordovician | ORD
+        ?Solenocoelia CUIF, 1973 | Triassic | TRIAS
+        Sollasia STEINMANN, 1882 | Carboniferous–Triassic | CARB-TRIAS
+        Sphaeroverticillites BOIKO, 1990 | Triassic | TRIAS
+      Subfamily ENOPLOCOELIINAE Senowbari-Daryan, 1990
+        Enoplocoelia STEINMANN, 1882 | Permian–Triassic | PERM-TRIAS
+        Girtyocoelia COSSMANN, 1909 | Ordovician–Triassic | ORD-TRIAS
+        Girtyocoeliana RIGBY & OTHERS, 2005 | Ordovician | ORD
+        Naybandella SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+        Phraethalamia SENOWBARI-DARYAN & INGAVAT-HELMCKE, 1994 | Permian | PERM
+    Family AMPHORITHALAMIIDAE Senowbari-Daryan & Rigby, 1988
+      Amphorithalamia SENOWBARI-DARYAN & RIGBY, 1988 | Permian | PERM
+    Family POLYEDRIDAE Termier & Termier, 1977a
+      Polyedra TERMIER & TERMIER, 1977 | Permian | PERM
+    Family APHROSALPINGIDAE Myagkova, 1955b
+      Subfamily FISTULOSPONGIINAE Termier & Termier, 1977a
+        ?Fistulosponginina TERMIER & TERMIER, 1977 | Permian | PERM
+        Aphrosalpinx MYAGKOVA, 1955 | Silurian | SIL
+        Cystothalamiella RIGBY & POTTER, 1986 | Ordovician–Silurian | ORD-SIL
+        Nematosalpinx MYAGKOVA, 1955 | Silurian | SIL
+        Uvacoelia KUGEL, 1987 | Carboniferous | CARB
+      Subfamily VESICOCAULIINAE Senowbari-Daryan, 1990
+        Vesicocaulis OTT, 1967 | Triassic | TRIAS
+        Russospongia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+        Tolminothalamia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+        Yukonella SENOWBARI-DARYAN & REID, 1987 | Triassic | TRIAS
+      Subfamily PALAEOSCHADINAE Myagkova, 1955a
+        Palaeoscheda MYAGKOVA, 1955 | Silurian | SIL
+    Family GLOMOCYSTOSPONGIIDAE Rigby, Fan, & Zhang, 1989a
+      Glomocystospongia RIGBY, FAN, & ZHANG, 1989 | Permian | PERM
+      Huayingia RIGBY, FAN, & OTHERS, 1994 | Permian | PERM
+    Family SEBARGASIIDAE de Laubenfels, 1955
+      ?Sebargasia STEINMANN, 1882 | Carboniferous | CARB
+      Amblysiphonella STEINMANN, 1882 | ?Cambrian, ?Ordovician, Carboniferous–Triassic | CARB-TRIAS
+      Calabrisiphonella SENOWBARI-DARYAN & ZAMPARELLI, 2003 | Triassic | TRIAS
+      Chinaspongia BELYAEVA, 2000 | Permian | PERM
+      Crymocoelia BELYAEVA IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Permian | PERM
+      ?Laccosiphonella ALEOTTI, DIECI, & RUSSO, 1986 | Permian | PERM
+      ?Lingyunocoelia FAN, WANG, & WU, 2002 | Permian | PERM
+      Minisiphonella BOIKO IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Triassic | TRIAS
+      ?Oligocoelia VINASSA DE REGNY, 1901 | Triassic | TRIAS
+      ?Paramblysiphonella DENG, 1982 | Permian | PERM
+      Polycystocoelia ZHANG, 1983 | Permian–Triassic | PERM-TRIAS
+      Pseudoamblysiphonella SENOWBARI-DARYAN & RIGBY, 1988 | Permian | PERM
+      Pseudoguadalupia TERMIER & TERMIER, 1977 | Permian | PERM
+      Stylocoelia WU, 1991 | Permian | PERM
+      Vesicotubularia BELYAEVA IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Permian | PERM
+    Family OLANGOCOELIIDAE Bechstadt & Brandner, 1970
+      Olangocoelia BECHSTADT & BRANDNER, 1970 | Triassic | TRIAS
+    Family CLIEFDENELLIDAE Webby, 1969
+      Cliefdenella WEBBY, 1969 | Ordovician | ORD
+      Khalfinaea WEBBY & LIN, 1988 | Ordovician | ORD
+      Rigbyetia WEBBY & LIN, 1988 | Ordovician | ORD
+    Family GUADALUPIIDAE Girty, 1908a
+      Guadalupia GIRTY, 1908 | Permian | PERM
+      ?Cystauletes KING, 1943 | Carboniferous–Triassic | CARB-TRIAS
+      Cystothalamia GIRTY, 1908 | Carboniferous–Triassic | CARB-TRIAS
+      Diecithalamia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+      Discosiphonella INAI, 1936 | Carboniferous–Triassic | CARB-TRIAS
+      Lemonea SENOWBARI-DARYAN, 1990 | Permian | PERM
+      Praethalamopora RUSSO, 1981 | Triassic | TRIAS
+    Family TABASIIDAE Senowbari-Daryan, 2005a
+      Tabasia SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+      ?Madonia SENOWBARI-DARYAN & SCHAFER, 1986 | Triassic | TRIAS
+  Order VERTICILLITIDA Termier & Termier, 1977a
+    Family SOLENOLMIIDAE Engeser, 1986
+      Subfamily SOLENOLMIINAE Engeser, 1986
+        Solenolmia POMEL, 1872 | Permian–Triassic | PERM-TRIAS
+        ?Adrianella PARONA, 1933 | Permian | PERM
+        Ambithalamia SENOWBARI-DARYAN & INGAVAT-HELMCKE, 1994 | Permian | PERM
+        ?Cryptocoeliopsis WILCKENS, 1937 | Triassic, ?Jurassic | TRIAS
+        ?Deningeria WILCKENS, 1937 | Triassic, ?Jurassic | TRIAS
+        Hormospongia RIGBY & BLODGETT, 1983 | Devonian | DEV
+        Panormida SENOWBARI-DARYAN, 1980 | Triassic | TRIAS
+        Paradeningeria SENOWBARI-DARYAN & SCHAFER, 1979 | Permian–Triassic | PERM-TRIAS
+        ?Polysiphonaria FINKS, 1997 | Permian | PERM
+        Polythalamia DEBRENNE & WOOD, 1990 | Cambrian | CAM
+          # described as a capsulocyathid archaeocyath by Debrenne, Zhuravlev, & Kruse (see p. 918)
+        Preverticillites PARONA, 1933 | Permian | PERM
+        Prosiphonella DIECI, ANTONACCI, & ZARDINI, 1968 | Triassic | TRIAS
+        Sahraja MOISEEV, 1944 | Triassic | TRIAS
+        Senowbaridaryana ENGESER & NEUMANN, 1986 | Triassic | TRIAS
+        ?Seranella WILCKENS, 1937 | Triassic | TRIAS
+        Welteria VINASSA DE REGNY, 1915 | Permian–Triassic | PERM-TRIAS
+      Subfamily BATTAGLIINAE Senowbari-Daryan, 1990
+        Battaglia SENOWBARI-DARYAN & SCHAFER, 1986 | Triassic | TRIAS
+    Family COLOSPONGIIDAE Senowbari-Daryan, 1990
+      Subfamily COLOSPONGIINAE Senowbari-Daryan, 1990
+        Colospongia LAUBE, 1865 | Carboniferous–Triassic | CARB-TRIAS
+        Blastulospongia PICKETT & JELL, 1983 | Cambrian | CAM
+        Pseudoimperatoria SENOWBARI-DARYAN & RIGBY, 1988 | Ordovician–Permian | ORD-PERM
+        Subascosymplegma DENG, 1981 | Permian | PERM
+        Tristratocoelia SENOWBARI-DARYAN & RIGBY, 1988 | Permian | PERM
+        Uvothalamia SENOWBARI-DARYAN, 1990 | Permian | PERM
+      Subfamily CORYMBOSPONGIINAE Senowbari-Daryan, 1990
+        Corymbospongia RIGBY & POTTER, 1986 | Ordovician, ?Permian | ORD
+        Exaulipora RIGBY, SENOWBARI-DARYAN, & LIU, 1998 | ?Ordovician, Permian | PERM
+        Imbricatocoelia RIGBY, FAN, & ZHANG, 1989 | Permian | PERM
+        Lichuanospongia ZHANG, 1983 | Permian | PERM
+        Neoguadalupia ZHANG, 1987 | Permian–Triassic | PERM-TRIAS
+        Parauvanella SENOWBARI-DARYAN & DI STEFANO, 1988 | Permian–Triassic | PERM-TRIAS
+        Platythalamiella SENOWBARI-DARYAN & RIGBY, 1988 | Permian–Triassic | PERM-TRIAS
+        Shotorispongia SENOWBARI-DARYAN, RASHIDI, & HAMEDANI, 2006 | |
+      Subfamily KASHANELLIINAE Senowbari-Daryan, 2005b
+        Kashanella SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+    Family GIGANTOTHALAMIIDAE Senowbari-Daryan, 1994a
+      Gigantothalamia SENOWBARI-DARYAN, 1994 | Triassic | TRIAS
+      Zanklithalamia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+      Lucaniaspongia SENOWBARI-DARYAN, ABATE, & OTHERS, 1999 | Triassic | TRIAS
+    Family TEBAGATHALAMIIDAE Senowbari-Daryan & Rigby, 1988
+      Tebagathalamia SENOWBARI-DARYAN & RIGBY, 1988 | Permian | PERM
+      Graminospongia TERMIER & TERMIER, 1977 | Permian | PERM
+    Family ANNAECOELIIDAE Senowbari-Daryan, 1978
+      Annaecoelia SENOWBARI-DARYAN, 1978 | Triassic | TRIAS
+    Family CHEILOSPORITIIDAE Fischer, 1962
+      Cheilosporites WAHNER, 1903 | Triassic | TRIAS
+    Family SALZBURGIIDAE Senowbari-Daryan & Schafer, 1979
+      Salzburgia SENOWBARI-DARYAN & SCHAFER, 1979 | Permian–Triassic | PERM-TRIAS
+    Family CRIBROTHALAMIIDAE Senowbari-Daryan, 1990
+      Cribrothalamia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+    Family VERTICILLITIDAE Steinmann, 1882
+      Subfamily VERTICILLITINAE Steinmann, 1882
+        Verticillites DEFRANCE, 1829 | Jurassic–Cenozoic | JUR-TERT
+        Boikothalamia REITNER & ENGESER, 1985 | Jurassic | JUR
+        Marinduqueia YABE & SUGIYAMA, 1939 | Cenozoic | TERT
+          # this genus has recently been given an alternative assignment to that presented here and classified within the Order Dictyoceratida, Family Vaceletiidae (see discussion, p. 273–275)
+        ?Menathalamia REITNER & ENGESER, 1985 | Cretaceous | CRET
+        Murguiathalamia REITNER & ENGESER, 1985 | Cretaceous | CRET
+        Stylothalamia OTT, 1967 | Permian–Cretaceous | PERM-CRET
+        # Vaceletia Pickett, 1982 (Cr–R) is also listed here; given in the systematic part (Dictyoceratida, Vaceletiidae).
+        Vascothalamia REITNER & ENGESER, 1985 | Cretaceous | CRET
+        ?Wienbergia CLAUSEN, 1982 | Cenozoic | TERT
+      Subfamily POLYTHOLOSIINAE Seilacher, 1962
+        Polytholosia RAUFF, 1938 | Permian–Triassic | PERM-TRIAS
+        ?Ascosymplegma RAUFF, 1938 | Triassic | TRIAS
+        Nevadathalamia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+        ?Tetraproctosia RAUFF, 1938 | Triassic | TRIAS
+      Subfamily FANTHALAMIINAE Senowbari-Daryan & Engeser, 1996
+        Fanthalamia SENOWBARI-DARYAN & ENGESER, 1996 | Triassic | TRIAS
+        Cinnabaria SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+        Iranothalamia SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+      Subfamily POLYSIPHOSPONGIINAE Senowbari-Daryan, 1990
+        Polysiphospongia SENOWBARI-DARYAN & SCHAFER, 1986 | Triassic | TRIAS
+    Family UNCERTAIN
+      Platysphaerocoelia BOIKO IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Triassic | TRIAS
+  Order HADROMERIDA Topsent, 1898
+    Family CELYPHIIDAE de Laubenfels, 1955
+      Celyphia POMEL, 1872 | Permian–Triassic, Cretaceous | PERM-CRET
+      Alpinothalamia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+      Cassianothalamia REITNER, 1987 | Triassic | TRIAS
+      Jablonskyia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+      Leinia SENOWBARI-DARYAN, 1990 | Triassic | TRIAS
+      Loczia VINASSA DE REGNY, 1901 | Triassic | TRIAS
+      Montanaroa RUSSO, 1981 | Triassic | TRIAS
+      Pamirocoelia BOIKO IN BOIKO, BELYAEVA, & ZHURAVLEVA, 1991 | Triassic | TRIAS
+      Paravesicocaulis KOVACS, 1978 | Triassic | TRIAS
+      Pisothalamia SENOWBARI-DARYAN & RIGBY, 1988 | Permian | PERM
+      Pseudouvanella SENOWBARI-DARYAN, 1994 | Triassic | TRIAS
+      Tongluspongia BELYAEVA, 2000 | Permian | PERM
+      Uvanella OTT, 1967 | Permian–Triassic | PERM-TRIAS
+    Family CEOTINELLIDAE Senowbari-Daryan in Flugel, Lein, & Senowbari-Daryan, 1978
+      Ceotinella PANTIC, 1975 | Triassic | TRIAS
+    Family POLYSIPHONIDAE Girty, 1908a
+      Polysiphon GIRTY, 1908 | Permian | PERM
+      Arbusculana FINKS & RIGBY, 2004 | Permian | PERM
+      ?Zardinia DIECI, ANTONACCI, & ZARDINI, 1968 | Triassic | TRIAS
+  Subclass LITHISTIDA Schmidt, 1870
+    Order TETRALITHISTIDA Lagneau-Herenger, 1962
+      Suborder TETRACLADINA Zittel, 1878
+        Family RADIOCELLIIDAE Senowbari-Daryan & Wurm, 1994
+          Radiocella SENOWBARI-DARYAN & WURM, 1994 | Triassic | TRIAS
+Class CALCAREA Bowerbank, 1869
+  Subclass CALCINEA Bidder, 1898
+    Order SPHAEROCOELIIDA Vacelet, 1979b
+      Family SPHAEROCOELIIDAE Steinmann, 1882
+        Sphaerocoelia STEINMANN, 1882 | Permian–Cretaceous | PERM-CRET
+        Barroisia MUNIER-CHALMAS, 1882 | Jurassic–Cretaceous | JUR-CRET
+        Sphinctonella HURCEWICZ, 1975 | Jurassic | JUR
+        Thalamopora ROEMER, 1840 | Jurassic–Cretaceous | JUR-CRET
+        Tremacystia HINDE, 1884 | Cretaceous | CRET
+    Order LITHONIDA Doderlein, 1892
+      Family MINCHINELLIIDAE Dendy & Row, 1913
+        Muellerithalamia REITNER, 1987 | Jurassic | JUR
+Class UNCERTAIN
+  Order UNCERTAIN
+    Family UNCERTAIN
+      Pseudodictyocoelia BOIKO, 1984 | Triassic | TRIAS
+Class HEXACTINELLIDA Schmidt, 1870
+  Subclass HEXASTEROPHORA Schulze, 1887
+    Order HEXACTINOSA Schrammen, 1903
+      Family CRATICULARIIDAE Rauff, 1893
+        Subfamily CASEARIINAE Schrammen, 1937
+          Casearia QUENSTEDT, 1858 | Triassic–Jurassic | TRIAS-JUR
+          Caucasocoelia BOIKO, 1990 | Triassic | TRIAS
+          Dracolychnos WU & XIAO, 1989 | Triassic | TRIAS
+          Innaecoelia BOIKO, 1990 | Jurassic | JUR
+          Pseudoverticillites BOIKO, 1990 | Triassic | TRIAS
+Class HETERACTINIDA de Laubenfels, 1955
+  Order OCTACTINELLIDA Hinde, 1887
+    Family NUCHIDAE Pickett, 2002
+      Nucha PICKETT & JELL, 1983 | Cambrian | CAM
+      Jawonya KRUSE, 1987 | Cambrian | CAM
+      Wagima KRUSE, 1987 | Cambrian | CAM
+# --- Inozoa (summary list, printed pp. 387-395) ---
+Class DEMOSPONGIAE Sollas, 1885
+  Order AGELASIDA Verrill, 1907
+    Family CATENISPONGIIDAE Finks, 1995
+      Catenispongia FINKS, 1995 | Permian | PERM
+      # Hartmanina Dieci, Russo, & Russo, 1974b (T) is also listed here; given in the systematic part (as an objective synonym of Leiospongia).
+      Ossiminus FINKS, 1995 | Permian | PERM
+      Stratispongia FINKS, 1995 | Permian | PERM
+    Family VIRGOLIDAE Termier & Termier in H. Termier, G. Termier, & Vachard, 1977
+      Subfamily VIRGOLINAE Termier & Termier in H. Termier, G. Termier, & Vachard, 1977
+        Virgola DE LAUBENFELS, 1955 | Permian | PERM
+        Dactylocoelia CUIF, 1979 | Triassic | TRIAS
+        Intratubospongia RIGBY, FAN, & ZHANG, 1989 | Permian | PERM
+        # Keriocoelia Cuif, 1974 (T) is also listed here; given in the systematic part (Agelasida, Family Uncertain).
+        Reticulocoelia CUIF, 1973 | Triassic | TRIAS
+        # Sclerocoelia Cuif, 1974 (T) is also listed here; given in the systematic part (Agelasida, Family Uncertain).
+      Subfamily PREEUDINAE Rigby & Senowbari-Daryan, 1996a
+        Preeudea TERMIER & TERMIER IN H. TERMIER, G. TERMIER, & VACHARD, 1977 | Permian | PERM
+        Medenina RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Microsphaerispongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Polytubifungia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Pseudovirgula GIRTY, 1908 | Permian | PERM
+        Vermispongiella FINKS & RIGBY, 2004 | Permian | PERM
+      Subfamily PSEUDOHIMATELLINAE Rigby & Senowbari-Daryan, 1996a
+        Pseudohimatella RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+      Subfamily PARAHIMATELLINAE Rigby & Senowbari-Daryan, 1996a
+        Parahimatella RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+    Family SPHAEROPONTIIDAE Rigby & Senowbari-Daryan, 1996a
+      Sphaeropontia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+    Family EXOTUBISPONGIIDAE Rigby & Senowbari-Daryan, 1996a
+      Exotubispongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+    Family SESTROSTOMELLIDAE de Laubenfels, 1955
+      Sestrostomella ZITTEL, 1878 | Triassic–Jurassic | TRIAS-JUR
+      Brevisiphonella RUSSO, 1981 | Triassic | TRIAS
+      Epitheles DE FROMENTEL, 1860 | Jurassic | JUR
+      Himatella ZITTEL, 1878 | Permian–Triassic | PERM-TRIAS
+      Polysiphonella RUSSO, 1981 | Triassic | TRIAS
+      Trachytila WELTER, 1911 | Cretaceous | CRET
+      Winwoodia RICHARDSON & THACKER, 1920 | Jurassic | JUR
+    Family PHARETROSPONGIIDAE de Laubenfels, 1955
+      Subfamily PHARETROSPONGIINAE de Laubenfels, 1955
+        Pharetrospongia SOLLAS, 1877 | Cretaceous | CRET
+        Euepirrhysia DIECI, ANTONACCI, & ZARDINI, 1968 | Triassic | TRIAS
+      Subfamily LEIOFUNGIINAE Finks & Rigby, 2004d
+        Leiofungia DE FROMENTEL, 1860 | Triassic | TRIAS
+        Aulacopagia POMEL, 1872 | Jurassic | JUR
+        Elasmopagia POMEL, 1872 | Cretaceous | CRET
+        Grossotubenella RIGBY, FAN, & ZHANG, 1989 | Permian | PERM
+        # Leiospongia d’Orbigny, 1849b (T) is also listed here; given in the systematic part (Agelasida, Family Uncertain).
+        Loenopagia POMEL, 1872 | Triassic | TRIAS
+        Radicanalospongia RIGBY, FAN, & ZHANG, 1989 | Permian | PERM
+    Family AURICULOSPONGIIDAE Termier & Termier, 1977b
+      Subfamily AURICULOSPONGIINAE Rigby & Senowbari-Daryan, 1996a
+        Auriculospongia TERMIER & TERMIER, 1974 | Permian | PERM
+        Anguispongia SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+        Cavusonella RIGBY, FAN, & ZHANG, 1989 | Permian | PERM
+        Molengraaffia VINASSA DE REGNY, 1915 | Triassic | TRIAS
+        # Radiotrabeculopora Rigby, Fan, & Zhang, 1989b (P) is also listed here; given in the systematic part (Disjectoporidae).
+      Subfamily DAHARELLIINAE Rigby & Senowbari-Daryan, 1996a
+        Daharella RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Aliabadia SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+      Subfamily GIGANTOSPONGIINAE Rigby & Senowbari-Daryan, 1996a
+        Gigantospongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+      Subfamily SPINOSPONGIINAE Rigby & Senowbari-Daryan, 1996a
+        Spinospongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+      Subfamily ACOELIINAE Wu, 1991
+        ?Acoelia WU, 1991 | Permian | PERM
+          = Molengraaffia Vinassa de Regny, 1915
+        Solutossaspongia SENOWBARI-DARYAN & INGAVAT-HELMCKE, 1994 | Permian | PERM
+    Family STELLISPONGIELLIDAE Wu, 1991
+      Subfamily STELLISPONGIELLINAE Wu, 1991
+        Stellispongiella WU, 1991 | Permian–Triassic | PERM-TRIAS
+        Lutia SENOWBARI-DARYAN, 2005 | Triassic | TRIAS
+      Subfamily PRESTELLISPONGIINAE Rigby & Senowbari-Daryan, 1996a
+        Prestellispongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+      Subfamily ESTRELLOSPONGIINAE Rigby & Senowbari-Daryan, 1996a
+        Estrellospongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+    Family PREPERONIDELLIDAE Finks & Rigby, 2004d
+      Subfamily PREPERONIDELLINAE Finks & Rigby, 2004d
+        Preperonidella FINKS & RIGBY, 2004 | Permian–Triassic | PERM-TRIAS
+        Bisiphonella WU, 1991 | Permian | PERM
+        Radiofibra RIGBY & SENOWBARI-DARYAN, 1996 | Permian–Triassic | PERM-TRIAS
+      Subfamily PERMOCORYNELLINAE Rigby & Senowbari-Daryan, 1996a
+        Permocorynella RIGBY & SENOWBARI-DARYAN, 1996 | Permian–Triassic | PERM-TRIAS
+        Djemelia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Saginospongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+      Subfamily PRECORYNELLINAE Termier & Termier, 1977b
+        Precorynella DIECI, ANTONACCI, & ZARDINI, 1968 | Permian–Triassic | PERM-TRIAS
+        Bicoelia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Imperatoria DE GREGORIO, 1930 | Ordovician, Permian | ORD-PERM
+        Minispongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Ramostella RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Stollanella BIZZARINI & RUSSO, 1986 | Triassic | TRIAS
+      Subfamily HEPTATUBISPONGIINAE Rigby & Senowbari-Daryan, 1996a
+        Heptatubispongia RIGBY & SENOWBARI-DARYAN, 1996 | Permian | PERM
+        Marawandia SENOWBARI-DARYAN, SEYED-EMAMI, & AGHANABATI, 1997 | Triassic | TRIAS
+    Family FISSISPONGIIDAE Finks & Rigby, 2004d
+      Fissispongia KING, 1938 | Devonian–Carboniferous | DEV-CARB
+    Family MAEANDROSTIIDAE Finks, 1971
+      Maeandrostia GIRTY, 1908 | Carboniferous–Triassic | CARB-TRIAS
+      Stylopegma KING, 1943 | Permian | PERM
+Class CALCAREA Bowerbank, 1869
+  Subclass CALCINEA Bidder, 1898
+    Order STELLISPONGIIDA Finks & Rigby, 2004d
+      Family STELLISPONGIIDAE de Laubenfels, 1955
+        Subfamily STELLISPONGIINAE de Laubenfels, 1955
+          Stellispongia D’ORBIGNY, 1849 | ?Jurassic, Cretaceous | CRET
+          Amorphospongia D’ORBIGNY, 1849 | Jurassic | JUR
+          Blastinoidea RICHARDSON & THACKER, 1920 | Jurassic | JUR
+          Conocoelia ZITTEL, 1878 | Cretaceous | CRET
+          Diaplectia HINDE, 1884 | Jurassic | JUR
+          Elasmoierea DE FROMENTEL, 1860 | Cretaceous | CRET
+          ?Elasmostoma DE FROMENTEL, 1860 | Jurassic, Cretaceous–Cenozoic | JUR-TERT
+          Euzittelia ZEISE, 1897 | Jurassic–Cretaceous | JUR-CRET
+          ?Heteropenia POMEL, 1872 | Cretaceous | CRET
+          # Lutia Senowbari-Daryan, 2005a (T) is listed a second time here in the book; the first entry is kept.
+          Pachymura WELTER, 1911 | Cretaceous | CRET
+          Pachytilodia ZITTEL, 1878 | Cretaceous | CRET
+          Pareudea ETALLON, 1859 | Triassic–Jurassic | TRIAS-JUR
+          Paronadella RIGBY & SENOWBARI-DARYAN, 1996 | Permian–Jurassic | PERM-JUR
+          Peronidella ZITTEL IN HINDE, 1893 | Jurassic–Cretaceous, Recent | JUR-HOL
+          Steinmanella WELTER, 1911 | Cretaceous | CRET
+          Trachypenia POMEL, 1872 | Cretaceous | CRET
+          Trachysinia HINDE, 1884 | Jurassic | JUR
+          Trachysphecion POMEL, 1872 | Jurassic, Recent | JUR-HOL
+        Subfamily HOLCOSPONGIINAE Finks & Rigby, 2004d
+          Holcospongia HINDE, 1893 | Jurassic | JUR
+          Actinospongia D’ORBIGNY, 1849 | Jurassic | JUR
+          Astrospongia ETALLON, 1859 | Jurassic | JUR
+          Calicia DULLO & LEIN, 1980 | Triassic | TRIAS
+          Enaulofungia DE FROMENTEL, 1860 | ?Triassic, Jurassic, ?Cretaceous | JUR
+          Eudea LAMOUROUX, 1821 | Triassic–Jurassic, Recent | TRIAS-HOL
+          Mammillopora BRONN, 1825 | Jurassic, ?Cretaceous, Recent | JUR-HOL
+          Oculospongia DE FROMENTEL, 1860 | Permian, ?Triassic, Jurassic–Cretaceous | PERM-CRET
+          Tremospongia D’ORBIGNY, 1849 | Cretaceous | CRET
+          Tretocalia HINDE, 1900 | Cenozoic | TERT
+Class UNCERTAIN
+  Order UNCERTAIN
+    Family UNCERTAIN
+      Bortepesia BOIKO, 1984 | Triassic | TRIAS
+      Cornuaspongia SENOWBARI-DARYAN, 1994 | Triassic–Jurassic | TRIAS-JUR
+      ?Corynospongia DENG, 1990 | Permian | PERM
+      Lamellispongia BOIKO, 1984 | Triassic | TRIAS
+      ?Trammeria SENOWBARI-DARYAN, 1994 | Triassic–Jurassic | TRIAS-JUR
+

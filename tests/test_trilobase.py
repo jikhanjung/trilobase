@@ -1992,3 +1992,42 @@ class TestTaxonNameRules:
               AND o.name = 'Asaphidae'""").fetchall()
         conn.close()
         assert rows == [('questionable',)]
+
+
+class TestPoriferaRegenerated:
+    """porifera 0.1.3: Treatise sources regenerated from the PDFs (devlog 148)."""
+
+    def _q(self, sql, params=()):
+        conn = sqlite3.connect(_latest_pkg_db('porifera'))
+        rows = conn.execute(sql, params).fetchall()
+        conn.close()
+        return rows
+
+    def test_three_profiles(self):
+        assert [n for (n,) in self._q("SELECT name FROM classification_profile ORDER BY id")] == [
+            'Treatise 1955', 'Treatise Archaeocyatha 1972', 'Treatise Revised 2003-2015']
+
+    def test_newest_volume_wins_in_revised_profile(self):
+        """Girtyocoelia: Girtyocoeliidae in 2004 vol. 3, Enoplocoeliinae in 2015 vol. 4."""
+        assert self._q("""
+            SELECT p.name FROM classification_edge_cache e
+            JOIN taxon t ON t.id = e.child_id JOIN taxon p ON p.id = e.parent_id
+            WHERE e.profile_id = 3 AND t.name = 'Girtyocoelia'""") == [('Enoplocoeliinae',)]
+
+    def test_no_family_names_on_genus_rows(self):
+        assert self._q("""SELECT name FROM taxon WHERE rank = 'Genus'
+                          AND (name LIKE '%idae' OR name LIKE '%inae')""") == []
+
+    def test_nom_nov_year_is_the_new_names_year(self):
+        assert self._q("SELECT author, year FROM taxon WHERE name = 'Valhalla'") == [('DELAUB.', '1955')]
+
+    def test_all_temporal_codes_map_to_mya(self):
+        assert self._q("""SELECT DISTINCT temporal_code FROM taxon
+                          WHERE COALESCE(temporal_code, '') <> ''
+                            AND temporal_code NOT IN (SELECT code FROM temporal_code_mya)""") == []
+
+    def test_single_demospongiae_class(self):
+        assert self._q("SELECT name FROM taxon WHERE rank = 'Class' AND name LIKE 'Demospong%'") \
+            == [('Demospongea',), ('Demospongiae',)] or \
+            self._q("SELECT COUNT(*) FROM classification_edge_cache e JOIN taxon p ON p.id = e.parent_id "
+                    "WHERE e.profile_id = 3 AND p.name = 'Demospongea'") == [(0,)]

@@ -8,14 +8,18 @@ Reports structural problems that the build parsers cannot repair:
   - missing / malformed YAML header
   - genera listed before any Family line (they get no family)
   - family-group names (…idae, …inae) on genus lines
-  - genus lines without a temporal code in the last '|' field
+  - genus lines without a temporal code in the last '|' field, or with a code
+    that paleocore does not define (no Mya range, so no timeline)
   - names that break the scoda-engine name rule (non-Latin letters, OCR junk)
   - lines starting with lower-case text (prose) or a bare author ("See X", "In X")
   - indentation that does not follow the rank nesting
 Exit status 1 if any ERROR is found; WARN lines are advisory.
 """
 
+import glob
+import os
 import re
+import sqlite3
 import sys
 
 RANKS = ["Phylum", "Subphylum", "Class", "Subclass", "Infraclass", "Superorder",
@@ -29,6 +33,23 @@ SUPERFAMILY_LIKE = re.compile(r'(oidea|acea)$')
 TEMPORAL = re.compile(r'^\??[A-Z][A-Z0-9?\-]*(\s*\(.*\))?$')
 BARE_AUTHOR = {"See", "In", "And", "The", "Le", "Ko", "Un", "Unce", "U"}
 CYRILLIC = re.compile('[Ѐ-ӿ]')
+
+
+def _known_codes():
+    """Temporal codes defined in the latest db/paleocore-*.db (None if absent)."""
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'db')
+    dbs = sorted(glob.glob(os.path.join(root, 'paleocore-*.db')),
+                 key=lambda p: [int(x) for x in re.findall(r'\d+', os.path.basename(p))])
+    if not dbs:
+        return None
+    conn = sqlite3.connect(dbs[-1])
+    codes = {c for (c,) in conn.execute(
+        "SELECT code FROM temporal_ranges WHERE start_mya IS NOT NULL")}
+    conn.close()
+    return codes
+
+
+KNOWN_CODES = _known_codes()
 
 
 def check(path):
@@ -98,6 +119,11 @@ def check(path):
             fields = [f.strip() for f in s.split("|")]
             if len(fields) < 2 or not TEMPORAL.match(fields[-1]):
                 n_no_temporal += 1
+            elif KNOWN_CODES:
+                parts = fields[-1].split()[0].split("-")
+                unknown = [c for c in parts if c.lstrip("?") not in KNOWN_CODES]
+                if unknown:
+                    warns.append((ln, f"temporal code {fields[-1]!r}: {unknown} not in paleocore"))
 
         # indentation must deepen with rank
         while stack and stack[-1][1] >= order:

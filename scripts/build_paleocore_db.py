@@ -33,7 +33,7 @@ from datetime import date, datetime, timezone
 
 from db_path import find_paleocore_db
 
-PALEOCORE_VERSION = "0.1.5"
+PALEOCORE_VERSION = "0.1.6"
 
 DEFAULT_OUTPUT = os.path.join(
     os.path.dirname(__file__), '..', 'db', f'paleocore-{PALEOCORE_VERSION}.db')
@@ -302,6 +302,11 @@ def insert_provenance(conn):
     return len(sources)
 
 
+TEMPORAL_ICS_ADDITIONS = [
+    ('PRECAM', 'Precambrian'),
+]
+
+
 def insert_temporal_ranges(conn):
     """Insert temporal range codes (Paleozoic through Recent).
 
@@ -397,6 +402,9 @@ def insert_temporal_ranges(conn):
         ('TERT',    'Tertiary',             'Cenozoic',       None,             66.0,   2.58),
         # Indeterminate
         ('INDET',   'Indeterminate',        None,             None,             None,   None),
+        # Precambrian (0.1.6; appended so earlier ids stay stable). Used by
+        # Ediacaran/Cryogenian sponges and archaeocyath-like taxa (porifera).
+        ('PRECAM',  'Precambrian',          'Precambrian',    None,           4567.0, 538.8),
     ]
     for i, (code, name, period, epoch, start_mya, end_mya) in enumerate(rows, start=1):
         uid = f'scoda:strat:temporal:code:{code}'
@@ -990,6 +998,18 @@ def create_paleocore(source_db, output_path):
     count = insert_temporal_ranges(dst_conn)
     print(f"  temporal_ranges: {count:,} records (inline)")
     total_records += count
+
+    # temporal_ics_mapping additions for codes added after the source DB
+    for code, ics_name in TEMPORAL_ICS_ADDITIONS:
+        exists = dst_conn.execute(
+            "SELECT 1 FROM temporal_ics_mapping WHERE temporal_code = ?", (code,)).fetchone()
+        ics = dst_conn.execute(
+            "SELECT id FROM ics_chronostrat WHERE name = ?", (ics_name,)).fetchone()
+        if not exists and ics:
+            dst_conn.execute(
+                "INSERT INTO temporal_ics_mapping (temporal_code, ics_id, mapping_type) "
+                "VALUES (?, ?, 'exact')", (code, ics[0]))
+            print(f"  temporal_ics_mapping: + {code} -> {ics_name}")
 
     dst_conn.commit()
     dst_conn.execute("PRAGMA foreign_keys = ON")

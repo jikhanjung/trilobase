@@ -1,77 +1,151 @@
 ---
-reference: Kaesler, R.L. (ed.), 2003. Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volume 2 (Introduction to the Porifera). University of Kansas and Geological Society of America, 375 p.
+reference: Kaesler, R.L. (ed.), 2003. Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volume 2 (Introduction to the Porifera). Geological Society of America and University of Kansas, xxvii + 349 p.
 scope:
   - taxon: Porifera
     coverage: classification summary only
 notes: |
-  Volume 2 contains an introduction and classification summary for all Porifera.
-  Covers Demospongea, Hexactinellida, Heteractinida, Calcarea.
-  Genus-level systematic descriptions are in volumes 3-5.
-  Pages 41-100 extracted (classification hierarchy only, no genus entries).
+  Regenerated 2026-12-11 from "Summary of Classification" (J. K. Rigby), printed pp. 13-14 =
+  PDF pp. 41-42 of PaperMeister doc 4354. Nesting checked against the page images.
+  The volume has no genus entries; genera are in vols 3-5. The book gives the number of recognized
+  fossil genera (and subgenera after the semicolon) for each group; these are kept as comments, as
+  are the book's "Uncertain" groups, which have no names of their own.
+  "**" in the book (Hadromerida, Agelasida, Vaceletida) marks demosponges with calcareous skeletons.
+  The book spells the class "Demospongea" (vols 4-5 use Demospongiae).
 ---
 
-Class Demospongea Sollas, 1875
- Subclass Clavaxinellida Lévi, 1956 (54)
- Order Protomonaxonida Finks & Rigby, he
- Order Clavulina Vosmaer, 1887
- Subclass Choristida Sollas, 1880
- Order Plakinida Reid, 1968
- Order Pachastrellida Reid, herein (13)
- Order Ancorinida Reid, 1968
- Order Craniellida Reid, 1968
- Order Uncertain (12)
- Subclass Tetractinomorpha Lévi, 1953 (30)
- Order Streptosclerophorida Dendy, 1924
- Suborder Eutaxicladina Rauff, 1894
- Order Hadromerida Topsent, 1898
- Subclass Ceractinomorpha Lévi, 1953 (479;9
- Order Dictyoceratida Minchin, 1900
- Order Dendroceratida Minchin, 1900
- Order Verongida Bergquist, 1978
- Order Halichondrida Topsent, 1898
- Order Poecilosclerida Topsent, 1928
- Order Haplosclerida Topsent, 1898
- Order Sigmatosclerophorida Burton, 1956
- Order Agelasida Verrill, 1907
- Order Vaceletida Finks & Rigby, herein** (
- Order Lithistida Schmidt, 1870
- Suborder Orchocladina Rauff, 1895
- Order Tetralithistida Lagneau-Hérenger, 19
- Suborder Tetracladina Zittel, 1878
- Suborder Dicranocladina Schrammen, 19
- Suborder Pseudorhizomorina Schrammen
- Suborder Didymmorina Rauff, 1893
- Order Megalithistida Reid, herein (28)
- Suborder Helomorina Schrammen, 1924
- Suborder Megamorina Zittel, 1878
- Order Axinellida Bergquist, 1967
- Order Uncertain (1)
- Order Monolithistida Lagneau-Hérenger, 1
- Suborder Megarhizomorina Schrammen,
- Suborder Sphaerocladina Schrammen, 19
- Order Spirosclerophorida Reid, 1963
- Suborder Rhizomorina Zittel, 1878
- Suborder Uncertain (26)
-Class Hexactinellida Schmidt, 1870
- Subclass Amphidiscophora Schulze, 1887
- Order Amphidiscosa Schrammen, 1924
- Order Reticulosa Reid, 1958
- Order Hemidiscosa Schrammen, 1924
- Subclass Hexasterophora Schulze, 1887
- Order Lyssacinosa Zittel, 1877
- Order Hexactinosa Schrammen, 1903
- Order Lychniscosa Schrammen, 1903
- Order Uncertain (15)
-Class Heteractinida de Laubenfels, 1955
- Order Octactinella Hinde, 1887
-Class Calcarea Bowerbank, 1864
- Subclass Calcinea Bidder, 1898
- Order Clathrinida Hartman, 1958
- Order Murrayonida Vacelet, 1981
- Subclass Calcaronea Bidder, 1898
- Order Leucosolenida Hartman, 1958
- Order Sycettida Bidder, 1898
- Order Stellispongiida Finks & Rigby, herei
- Order Sphaerocoeliida Vacelet, 1979
- Order Lithonida Doederlein, 1892
-Class Uncertain (13)
+Phylum PORIFERA Grant, 1836
+  # 1,183 genera; 30 subgenera
+  # printed: Class DEMOSPONGEA Sollas, 1875 (spelling unified with vol. 4-5: Demospongiae)
+  Class DEMOSPONGIAE Sollas, 1875
+    # 615 genera; 11 subgenera
+    Subclass CLAVAXINELLIDA Lévi, 1956
+      # 54 genera
+      Order PROTOMONAXONIDA Finks & Rigby, 2003
+        # 39 genera ("herein")
+      Order CLAVULINA Vosmaer, 1887
+        # 15 genera
+    Subclass CHORISTIDA Sollas, 1880
+      # 52 genera; 2 subgenera
+      Order PLAKINIDA Reid, 1968
+        # 5 genera
+      Order PACHASTRELLIDA Reid, 2003
+        # 13 genera ("herein")
+      Order ANCORINIDA Reid, 1968
+        # 19 genera; 2 subgenera
+      Order CRANIELLIDA Reid, 1968
+        # 2 genera
+      # Order Uncertain: 12 genera; Order and Family Uncertain: 1 genus
+    Subclass TETRACTINOMORPHA Lévi, 1953
+      # 30 genera
+      Order STREPTOSCLEROPHORIDA Dendy, 1924
+        # 13 genera
+        Suborder EUTAXICLADINA Rauff, 1894
+          # 13 genera
+      Order HADROMERIDA Topsent, 1898
+        # 17 genera; ** calcareous-skeleton demosponges included
+    Subclass CERACTINOMORPHA Lévi, 1953
+      # 479 genera; 9 subgenera
+      Order DICTYOCERATIDA Minchin, 1900
+        # 5 genera
+      Order DENDROCERATIDA Minchin, 1900
+        # 0 fossil genera
+      Order VERONGIDA Bergquist, 1978
+        # 3 genera
+      Order HALICHONDRIDA Topsent, 1898
+        # 2 genera
+      Order POECILOSCLERIDA Topsent, 1928
+        # 16 genera
+      Order HAPLOSCLERIDA Topsent, 1898
+        # 18 genera
+      Order SIGMATOSCLEROPHORIDA Burton, 1956
+        # 4 genera
+      Order AGELASIDA Verrill, 1907
+        # 145 genera; ** calcareous-skeleton demosponges included
+      Order VACELETIDA Finks & Rigby, 2003
+        # 51 genera ("herein"); ** calcareous-skeleton demosponges included
+      Order LITHISTIDA Schmidt, 1870
+        # 114 genera
+        Suborder ORCHOCLADINA Rauff, 1895
+          # 114 genera
+      Order TETRALITHISTIDA Lagneau-Hérenger, 1962
+        # 93 genera; 9 subgenera
+        Suborder TETRACLADINA Zittel, 1878
+          # 70 genera; 9 subgenera
+        Suborder DICRANOCLADINA Schrammen, 1924
+          # 16 genera
+        Suborder PSEUDORHIZOMORINA Schrammen, 1901
+          # 2 genera
+        Suborder DIDYMMORINA Rauff, 1893
+          # 5 genera
+      Order MEGALITHISTIDA Reid, 2003
+        # 28 genera ("herein")
+        Suborder HELOMORINA Schrammen, 1924
+          # 6 genera
+        Suborder MEGAMORINA Zittel, 1878
+          # 22 genera
+      Order AXINELLIDA Bergquist, 1967
+        # 1 genus
+      # Order Uncertain: 1 genus; Order and Family Uncertain: 5 genera
+      Order MONOLITHISTIDA Lagneau-Hérenger, 1955
+        # 18 genera
+        Suborder MEGARHIZOMORINA Schrammen, 1924
+          # 2 genera
+        Suborder SPHAEROCLADINA Schrammen, 1910
+          # 16 genera
+      # Order and Suborder Uncertain: 1 genus
+      Order SPIROSCLEROPHORIDA Reid, 1963
+        # 114 genera; 9 subgenera
+        Suborder RHIZOMORINA Zittel, 1878
+          # 88 genera; 9 subgenera
+        # Suborder Uncertain: 26 genera
+  Class HEXACTINELLIDA Schmidt, 1870
+    # 432 genera; 19 subgenera
+    Subclass AMPHIDISCOPHORA Schulze, 1887
+      # 160 genera
+      Order AMPHIDISCOSA Schrammen, 1924
+        # 41 genera
+      Order RETICULOSA Reid, 1958
+        # 118 genera
+      Order HEMIDISCOSA Schrammen, 1924
+        # 1 genus
+    Subclass HEXASTEROPHORA Schulze, 1887
+      # 272 genera; 19 subgenera
+      Order LYSSACINOSA Zittel, 1877
+        # 36 genera
+      Order HEXACTINOSA Schrammen, 1903
+        # 134 genera; 8 subgenera
+      Order LYCHNISCOSA Schrammen, 1903
+        # 81 genera; 11 subgenera
+      # Order and Family Uncertain: 6 genera; Order Uncertain: 15 genera
+  # Class and Order Uncertain: 2 genera
+  Class HETERACTINIDA de Laubenfels, 1955
+    # 32 genera
+    Order OCTACTINELLA Hinde, 1887
+      # 26 genera (the book spells it Octactinella; vol. 3 uses Octactinellida)
+    # the book marks this rank as questionably placed: ?Order Hetairacythida
+    Order HETAIRACYTHIDA Bedford & Bedford, 1937
+      # 4 genera
+    # Order and Family Uncertain: 2 genera
+  # Class, Order, and Family Uncertain: 3 genera
+  Class CALCAREA Bowerbank, 1864
+    # 57 genera
+    Subclass CALCINEA Bidder, 1898
+      # 3 genera
+      Order CLATHRINIDA Hartman, 1958
+        # genus count printed as "(???)"
+      Order MURRAYONIDA Vacelet, 1981
+        # 3 genera
+    Subclass CALCARONEA Bidder, 1898
+      # 54 genera
+      Order LEUCOSOLENIDA Hartman, 1958
+        # 0 fossil genera
+      Order SYCETTIDA Bidder, 1898
+        # 4 genera
+      Order STELLISPONGIIDA Finks & Rigby, 2003
+        # 32 genera ("herein")
+      Order SPHAEROCOELIIDA Vacelet, 1979
+        # 5 genera
+      Order LITHONIDA Doederlein, 1892
+        # 12 genera
+      # Order and Family Uncertain: 1 genus
+  # Class and Order Uncertain: 29 genera; Class Uncertain: 13 genera; Unrecognizable Genera: 235

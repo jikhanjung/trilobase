@@ -22,11 +22,12 @@ from pathlib import Path
 from db_path import find_paleocore_db
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from taxon_names import clean_taxon_name, is_noise_line, is_subgenus_line  # noqa: E402
+from taxon_names import (  # noqa: E402
+    clean_taxon_name, is_noise_line, is_subgenus_line, parse_authority)
 from treatise_synonyms import (  # noqa: E402
     derive_junior_validity, insert_synonym, parse_treatise_synonym)
 
-VERSION = "0.1.2"
+VERSION = "0.1.3"
 
 # ---------------------------------------------------------------------------
 # Source file groups per classification profile
@@ -53,25 +54,49 @@ PROFILES = [
         },
     },
     {
-        "name": "Treatise Revised 1972-2015",
-        "description": "Treatise on Invertebrate Paleontology, Part E (Revised), Archaeocyatha (1972) & Porifera (2003-2015)",
+        "name": "Treatise Archaeocyatha 1972",
+        "description": "Treatise on Invertebrate Paleontology, Part E (Revised), Volume 1, Archaeocyatha (1972)",
         "sources": [
             "treatise_archaeocyatha_revised_1972.txt",
-            "treatise_porifera_revised_2003_vol2.txt",
-            "treatise_porifera_revised_2004_vol3.txt",
-            "treatise_porifera_revised_2015_vol4.txt",
-            "treatise_porifera_revised_2015_vol5.txt",
         ],
         "reference": {
-            "authors": "HILL, D., FINKS, R.M., RIGBY, J.K., DEBRENNE, F., WEBBY, B.D. & others",
+            "authors": "HILL, D.",
             "year": 1972,
-            "title": "Treatise on Invertebrate Paleontology, Part E (Revised), Archaeocyatha & Porifera, Volumes 1-5",
+            "title": "Treatise on Invertebrate Paleontology, Part E (Revised), Volume 1, Archaeocyatha",
             "publisher": "Geological Society of America & University of Kansas",
             "reference_type": "book",
             "raw_entry": (
-                "Hill, D. (ed.), 1972; Kaesler, R.L. (ed.), 2003-2004; "
-                "Selden, P.A. (ed.), 2015. Treatise on Invertebrate Paleontology, "
-                "Part E (Revised), Archaeocyatha (Vol. 1) & Porifera (Vols. 2-5)."
+                "Hill, D. (ed.), 1972. Treatise on Invertebrate Paleontology, "
+                "Part E (Revised), Archaeocyatha, Volume 1. Second Edition."
+            ),
+        },
+    },
+    {
+        # The 2015 volume 5 revises the archaeocyaths, so 1972 is kept as its
+        # own profile instead of being mixed in here (a genus has one parent
+        # per profile, and the first source would win).
+        "name": "Treatise Revised 2003-2015",
+        "description": "Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volumes 2-5 (2003-2015)",
+        # Newest first: a taxon gets one parent per profile and the first
+        # source wins, so the 2015 volumes (which revise the hypercalcified
+        # sponges and archaeocyaths) take precedence over 2004 and the 2003
+        # outline.
+        "sources": [
+            "treatise_porifera_revised_2015_vol5.txt",
+            "treatise_porifera_revised_2015_vol4.txt",
+            "treatise_porifera_revised_2004_vol3.txt",
+            "treatise_porifera_revised_2003_vol2.txt",
+        ],
+        "reference": {
+            "authors": "FINKS, R.M., REID, R.E.H., RIGBY, J.K., WEST, R.R., STEARN, C.W., DEBRENNE, F. & others",
+            "year": 2003,
+            "title": "Treatise on Invertebrate Paleontology, Part E (Revised), Porifera, Volumes 2-5",
+            "publisher": "Geological Society of America & University of Kansas",
+            "reference_type": "book",
+            "raw_entry": (
+                "Kaesler, R.L. (ed.), 2003-2004; Selden, P.A. (ed.), 2015. "
+                "Treatise on Invertebrate Paleontology, Part E (Revised), "
+                "Porifera, Volumes 2-5."
             ),
         },
     },
@@ -212,12 +237,7 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
         author = ""
         year = ""
         if authority_str:
-            ym = re.search(r',?\s*(\d{4}[a-z]?)\s*$', authority_str)
-            if ym:
-                year = ym.group(1)
-                author = authority_str[:ym.start()].strip().rstrip(",")
-            else:
-                author = authority_str
+            author, year = parse_authority(authority_str)
 
         # Parent from rank hierarchy
         cur_order = RANK_ORDER.get(rank, 7)
