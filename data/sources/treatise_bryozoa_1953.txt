@@ -792,7 +792,8 @@ Class GYMNOLAEMATA Allman,
  Phylactella HINCKS, 1880 [*'Lepralia labrosa BUSK] | -Rec | REC
  Hippophylactella VIG., 1949 [*'Phylactella aqttitanica OUVERGIER] | Mio | NEOG
  Nimba JULLIEN, 1903 [*'N. praetexta] | Rec | REC
- Nimbella JULLIEN, 1103 [*'N. limbata] | Rec | REC
+ # OCR '1103' -> 1903 (Treatise 1953 Part G p. 231)
+ Nimbella JULLIEN, 1903 [*N. limbata] | Rec | REC
  Psilopsella CANU-B., 1927 [*P. uniseriata] | Rec | REC
  Temachia JULLIEN, 1882 [*T. opulenta] | Rec., E.At!' | REC
  Teuchopora NEVIANI, 1895 [*Alecto castrocariensis MANZONI] | Plio | NEOG

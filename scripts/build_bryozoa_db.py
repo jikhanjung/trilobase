@@ -22,9 +22,10 @@ from pathlib import Path
 from db_path import find_paleocore_db
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from taxon_names import clean_taxon_name, is_noise_line, is_subgenus_line  # noqa: E402
+from taxon_names import (  # noqa: E402
+    clean_taxon_name, is_noise_line, is_subgenus_line, parse_authority)
 
-VERSION = "0.1.2"
+VERSION = "0.1.3"
 
 # ---------------------------------------------------------------------------
 # Source file groups per classification profile
@@ -213,12 +214,7 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
         author = ""
         year = ""
         if authority_str:
-            ym = re.search(r',?\s*(\d{4}[a-z]?)\s*$', authority_str)
-            if ym:
-                year = ym.group(1)
-                author = authority_str[:ym.start()].strip().rstrip(",")
-            else:
-                author = authority_str
+            author, year = parse_authority(authority_str)
 
         # Parent from rank hierarchy
         cur_order = RANK_ORDER.get(rank, 6)

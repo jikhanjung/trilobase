@@ -2031,3 +2031,27 @@ class TestPoriferaRegenerated:
             == [('Demospongea',), ('Demospongiae',)] or \
             self._q("SELECT COUNT(*) FROM classification_edge_cache e JOIN taxon p ON p.id = e.parent_id "
                     "WHERE e.profile_id = 3 AND p.name = 'Demospongea'") == [(0,)]
+
+
+class TestAuthorityParsing:
+    """Treatise builds split 'AUTHOR, YEAR, p. N, nom. nov. pro …' with
+    taxon_names.parse_authority(): no year or page text left in author."""
+
+    PKGS = ['brachiopoda', 'graptolithina', 'mollusca', 'porifera', 'bryozoa',
+            'coelenterata', 'echinodermata', 'hexapoda', 'chelicerata', 'ostracoda']
+
+    @pytest.mark.parametrize('pkg', PKGS)
+    def test_no_year_in_author(self, pkg):
+        import re as _re
+        conn = sqlite3.connect(_latest_pkg_db(pkg))
+        rows = conn.execute("SELECT name, author FROM taxon WHERE author IS NOT NULL").fetchall()
+        conn.close()
+        bad = [(n, a) for n, a in rows if _re.search(r'\b(1[6-9]\d\d|20[0-2]\d)\b', a)]
+        assert bad == []
+
+    def test_brachiopoda_page_reference(self):
+        conn = sqlite3.connect(_latest_pkg_db('brachiopoda'))
+        rows = conn.execute(
+            "SELECT name, author, year FROM taxon WHERE name IN ('Arctomeristina', 'Eurythyris') ORDER BY name").fetchall()
+        conn.close()
+        assert rows == [('Arctomeristina', 'AMSDEN', '1978'), ('Eurythyris', 'CLOUD', '1942')]
