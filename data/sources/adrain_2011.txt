@@ -6,6 +6,10 @@ scope:
 notes: |
   Suprafamilial classification only (Order → Family). No genera.
   Agnostida is excluded from Trilobita sensu stricto by Adrain (2011).
+  Synonym lines (= X) list families that Adrain (2011) includes in the family
+  above ("Includes X." footnotes): X is the junior name, the family above is
+  the senior. Note: this is the opposite direction from jell_adrain_2002.txt,
+  where "= X" under a genus names that genus's senior synonym X.
 ---
 
 Order Eodiscida Kobayashi, 1939
@@ -31,6 +35,7 @@ Order Redlichiida Richter, 1932
       Family Agraulidae Raymond, 1913
       Family Bigotinidae Hupé, 1953
       Family Ellipsocephalidae Matthew, 1887
+        = Protolenidae (includes, fide ADRAIN, 2011, note 6)
       Family Estaingiidae Öpik, 1975
       Family Palaeolenidae Hupé, 1953
       Family Yunnanocephalidae Hupé, 1953
@@ -63,16 +68,20 @@ Order Corynexochida Kobayashi, 1935
     Family Edelsteinaspididae Hupé, 1953
     Family Jakutidae Suvorova, 1959
     Family Oryctocephalidae Beecher, 1897
+      = Cheiruroididae (includes, fide ADRAIN, 2011, note 7)
     Family Zacanthoididae Swinnerton, 1915
   Suborder Illaenina Jaanusson, 1959
     Family Illaenidae Hawle & Corda, 1847
     Family Panderiidae Bruton, 1968
     Family Styginidae Vogdes, 1890
+      = Scutelluidae (includes, fide ADRAIN, 2011, note 9)
     Family Tsinaniidae Kobayashi, 1935
   Suborder Leiostegiina Bradley, 1925
     Family Illaenuridae Vogdes, 1890
+      = Licanopygidae (includes, fide ADRAIN, 2011, note 10)
     Family Kaolishaniidae Kobayashi, 1955
     Family Leiostegiidae Bradley, 1925 11
+      = Pagodiidae (includes, fide ADRAIN, 2011, note 11)
     Family Shirakiellidae Hupé, 1953
 Order Lichida Moore, 1959
   Family Lichakephalidae Tripp, 1957
@@ -94,8 +103,11 @@ Order Phacopida Salter, 1864
       Family Prosopiscidae Fortey & Shergold, 1984
   Suborder Cheirurina Harrington & Leanza, 1957
     Family Cheiruridae Hawle & Corda, 1847
+      = Pilekiidae (includes, fide ADRAIN, 2011, note 17)
     Family Encrinuridae Angelin, 1854
+      = Stauracephalidae (includes, fide ADRAIN, 2011, note 18)
     Family Pliomeridae Raymond, 1913
+      = Hammatocnemidae (includes, fide ADRAIN, 2011, note 19)
   Suborder Calymenina Swinnerton, 1915
     Family Bathycheilidae Přibyl, 1953
     Family Bavarillidae Sdzuy, 1957
@@ -104,6 +116,7 @@ Order Phacopida Salter, 1864
     Family Pharostomatidae Hupé, 1953
 Order Proetida Fortey & Owens, 1975
   Family Proetidae Salter, 1864
+    = Phillipsiidae (includes, fide ADRAIN, 2011, note 22)
   Family Tropidocoryphidae Přibyl, 1946
 Order Aulacopleurida Adrain, 2011
   Family Alokistocaridae Resser, 1939
@@ -116,10 +129,12 @@ Order Aulacopleurida Adrain, 2011
   Family Holotrachelidae Warburg, 1925
   Family Hystricuridae Hupé, 1953
   Family Marjumiidae Kobayashi, 1935
+    = Coosellidae (includes, fide ADRAIN, 2011, note 27)
   Family Rorringtoniidae Owens, 1990
   Family Scharyiidae Osmólska, 1957
   Family Solenopleuridae Angelin, 1854
   Family Telephinidae Marek, 1952
+    = Opipeuteridae (includes, fide ADRAIN, 2011, note 28)
   Family Tricrepicephalidae Palmer, 1955
 Order Asaphida Salter, 1864
   Superfamily Asaphoidea Burmeister, 1843
@@ -127,10 +142,14 @@ Order Asaphida Salter, 1864
     Family Ceratopygidae Linnarsson, 1869
   Superfamily Cyclopygoidea Raymond, 1925
     Family Cyclopygidae Raymond, 1925
+      = Bohemillidae (includes, fide ADRAIN, 2011, note 31)
     Family Nileidae Angelin, 1854
     Family Taihungshaniidae Sun, 1931
   Superfamily Trinucleoidea Hawle & Corda, 1847
     Family Alsataspididae Turner, 1940
+      = Orometopidae (includes, fide ADRAIN, 2011, note 32)
+      = Hapalopleuridae (includes, fide ADRAIN, 2011, note 32)
+      = Jegorovaiidae (includes, fide ADRAIN, 2011, note 32)
     Family Dionididae Gürich, 1907
     Family Liostracinidae Raymond, 1937
     Family Raphiophoridae Angelin, 1854
@@ -139,6 +158,7 @@ Order Olenida Adrain, 2011
   Family Andrarinidae Raymond, 1937
   Family Aphelaspididae Palmer, 1960
   Family Asaphiscidae Raymond, 1924
+    = Emmrichellidae (includes, fide ADRAIN, 2011, note 34)
   Family Cedariidae Raymond, 1937
   Family Dokimokephalidae Kobayashi, 1935
   Family Eulomidae Kobayashi, 1935
@@ -148,8 +168,11 @@ Order Olenida Adrain, 2011
   Family Parabolinoididae Lochman, 1956
   Family Pterocephaliidae Kobayashi, 1935
   Family Remopleurididae Hawle and Corda, 1847
+    = Richardsonellidae (includes, fide ADRAIN, 2011, note 35)
+    = Kainellidae (includes, fide ADRAIN, 2011, note 35)
 Order Harpida Whittington, 1959
   Family Harpetidae Hawle & Corda, 1847
+    = Entomaspididae (includes, fide ADRAIN, 2011, note 36)
 Order Uncertain
   Family Acrocephalitidae Hupé, 1953
   Family Aldonaiidae Hupé, 1953
@@ -168,12 +191,14 @@ Order Uncertain
   Family Damesellidae Kobayashi, 1935
   Family Diceratocephalidae Lu, 1954
   Family Dikelocephalidae Miller, 1889
+    = Saukiidae (includes, fide ADRAIN, 2011, note 39)
   Family Ellipsocephaloididae Hupé, 1955
   Family Elviniidae Kobayashi, 1935
   Family Eurekiidae Hupé, 1953
   Family Harpididae Whittington, 1950
   Family Holocephalinidae Hupé, 1953
   Family Hungaiidae Raymond, 1924
+    = Dikelocephalinidae (includes, fide ADRAIN, 2011, note 40)
   Family Ignotogregatidae Zhang & Jell, 1987
   Family Inouyiidae Zhang, 1963
   Family Isocolidae Angelin, 1854
@@ -197,9 +222,13 @@ Order Uncertain
   Family Plethopeltidae Raymond, 1925
   Family Polycyrtaspididae Öpik, 1967
   Family Proasaphiscidae Zhang, 1963
+    = Tengfengiidae (includes, fide ADRAIN, 2011, note 41)
+    = Holanshaniidae (includes, fide ADRAIN, 2011, note 41)
   Family Ptychaspididae Raymond, 1924
   Family Ptychopariidae Matthew, 1887
   Family Raymondinidae Clark, 1924
+    = Glaphuridae (includes, fide ADRAIN, 2011, note 43)
+    = Celmidae (includes, fide ADRAIN, 2011, note 43)
   Family Rhyssometopidae Öpik, 1967
   Family Sarkiidae Hupé, 1953
   Family Shirakiellidae Hupé, 1953

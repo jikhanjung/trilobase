@@ -1301,7 +1301,9 @@ class TestAgnostidaOrder:
             assert row[0] == 1  # object_taxon_id = Trilobita
 
     def test_order_uncertain_reduced(self):
-        """Order Uncertain should have 68 families in default profile."""
+        """Order Uncertain should have 63 families in default profile
+        (68 minus 5 families merged by Adrain 2011: Bohemillidae, Pagodiidae,
+        Pilekiidae, Saukiidae, Scutelluidae)."""
         conn = sqlite3.connect(self.DB_PATH)
         cursor = conn.cursor()
         cursor.execute(
@@ -1309,15 +1311,20 @@ class TestAgnostidaOrder:
             "JOIN taxon t ON ec.child_id = t.id "
             "WHERE ec.parent_id = 144 AND ec.profile_id = 1 AND t.rank = 'Family'"
         )
-        assert cursor.fetchone()[0] == 68
+        assert cursor.fetchone()[0] == 63
         conn.close()
 
     def test_total_assertions_count(self):
-        """Total assertions: PLACED_IN 7305 + SPELLING_OF 2 + SYNONYM_OF 1075 = 8382."""
+        """Total assertions: PLACED_IN 7300 + SPELLING_OF 2 + SYNONYM_OF 1081 = 8383.
+
+        0.3.6: -5 PLACED_IN (merged junior families no longer fall back to
+        Uncertain), +5 Adrain 2011 family synonyms, +2 alternative seniors
+        (X or Y), -1 bogus "either" synonym; canonical duplicate absorbed.
+        """
         conn = sqlite3.connect(self.DB_PATH)
         cursor = conn.cursor()
         cursor.execute("SELECT COUNT(*) FROM assertion")
-        assert cursor.fetchone()[0] == 8382
+        assert cursor.fetchone()[0] == 8383
         conn.close()
 
 
@@ -1692,6 +1699,73 @@ class TestQueryParamsJsonIsMapping:
         conn.close()
         bad = [name for name, pj in rows if not isinstance(json.loads(pj), dict)]
         assert not bad, f"{os.path.basename(db_path)}: list-form params_json in {bad}"
+
+
+class TestJA2002SynonymyAndAdrainMerges:
+    """0.3.6: JA2002 synonym parsing, genus validity, Adrain 2011 family merges."""
+
+    DB_PATH = find_trilobita_db()
+
+    def _q(self, sql, params=()):
+        conn = sqlite3.connect(self.DB_PATH)
+        rows = conn.execute(sql, params).fetchall()
+        conn.close()
+        return rows
+
+    def test_no_bogus_either_taxon(self):
+        assert self._q("SELECT id FROM taxon WHERE name = 'either'") == []
+
+    def test_alternative_seniors_are_questionable(self):
+        rows = self._q("""
+            SELECT s.name, o.name, a.assertion_status FROM assertion a
+            JOIN taxon s ON s.id = a.subject_taxon_id JOIN taxon o ON o.id = a.object_taxon_id
+            WHERE a.predicate = 'SYNONYM_OF' AND a.reference_id = 2132
+              AND s.name IN ('Innitagnostus', 'Mauraspis')""")
+        assert sorted(rows) == [
+            ('Innitagnostus', 'Agnostus', 'questionable'),
+            ('Innitagnostus', 'Micragnostus', 'questionable'),
+            ('Mauraspis', 'Isoprusia', 'questionable'),
+            ('Mauraspis', 'Koneprusia', 'questionable'),
+        ]
+
+    def test_ja2002_synonyms_keep_source_note(self):
+        n = self._q("""SELECT COUNT(*) FROM assertion WHERE predicate = 'SYNONYM_OF'
+                       AND reference_id = 2132 AND (notes IS NULL OR notes = '')""")[0][0]
+        assert n == 0
+
+    def test_ja2002_synonyms_are_invalid(self):
+        rows = self._q("""
+            SELECT name FROM taxon WHERE rank = 'Genus' AND is_valid = 1
+              AND id IN (SELECT subject_taxon_id FROM assertion
+                         WHERE predicate = 'SYNONYM_OF' AND reference_id = 2132)""")
+        assert [r[0] for r in rows] == ['Maurotarion']  # nomen protectum, JA2002 NOTE 5
+
+    def test_nomen_oblitum_and_reported_genera(self):
+        valid = dict(self._q("""SELECT name, is_valid FROM taxon WHERE rank = 'Genus'
+            AND name IN ('Goniopleura', 'Maurotarion', 'Quadraticephalus', 'Hsuaspis')"""))
+        assert valid == {'Goniopleura': 0, 'Maurotarion': 1,
+                         'Quadraticephalus': 0, 'Hsuaspis': 0}
+
+    def test_adrain_family_merges_in_profile1(self):
+        merged = self._q("""
+            SELECT s.name, o.name FROM assertion a
+            JOIN taxon s ON s.id = a.subject_taxon_id JOIN taxon o ON o.id = a.object_taxon_id
+            WHERE a.predicate = 'SYNONYM_OF' AND a.reference_id = 2131""")
+        assert ('Saukiidae', 'Dikelocephalidae') in merged
+        assert len(merged) >= 5
+        junior = [m[0] for m in merged]
+        ph = ",".join("?" * len(junior))
+        edges = self._q(f"""
+            SELECT COUNT(*) FROM classification_edge_cache e
+            JOIN taxon c ON c.id = e.child_id JOIN taxon p ON p.id = e.parent_id
+            WHERE e.profile_id = 1 AND (c.name IN ({ph}) OR p.name IN ({ph}))""",
+            (*junior, *junior))[0][0]
+        assert edges == 0
+        parent = self._q("""
+            SELECT p.name FROM classification_edge_cache e
+            JOIN taxon c ON c.id = e.child_id JOIN taxon p ON p.id = e.parent_id
+            WHERE e.profile_id = 1 AND c.name = 'Platysaukia'""")
+        assert parent == [('Dikelocephalidae',)]
 
 
 # ═══════════════════════════════════════════════════════════════════════

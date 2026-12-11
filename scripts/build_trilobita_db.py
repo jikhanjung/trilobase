@@ -29,7 +29,7 @@ from pathlib import Path
 
 from db_path import find_canonical_db, find_paleocore_db
 
-ASSERTION_VERSION = "0.3.5"
+ASSERTION_VERSION = "0.3.6"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -42,6 +42,11 @@ JA2002_REF_ID = None  # set after insert
 TREATISE_1959_REF_ID = None
 TREATISE_1997_CH4_REF_ID = None
 TREATISE_1997_CH5_REF_ID = None
+
+# Adrain (2011) family merges, filled by process_source_default:
+# junior family id -> senior family id, and (junior, senior) names not in the DB.
+FAMILY_MERGES = {}
+FAMILY_MERGES_SKIPPED = []
 
 
 # ---------------------------------------------------------------------------
@@ -79,6 +84,47 @@ RANK_ORDER = {"Phylum": 0, "Class": 1, "Order": 2, "Suborder": 3, "Superfamily":
               "Family": 5, "Subfamily": 6, "Genus": 7}
 
 
+def parse_synonym_text(syn_text: str):
+    """Parse the text after "= " on a synonym line.
+
+    Forms seen in the sources:
+      "Agnostus (j.s.s., fide X, 2000)"
+      "Hsuaspis (=Estaingia) (j.s.s., fide X, 1997)"       — alias of the target
+      "Agnostus or Micragnostus (j.s.s., fide X, 2000)"     — alternative seniors
+      "either Koneprusia or Isoprusia (j.s.s., fide X)"
+      "Cephalacanthus LAPWORTH in WALCOTT, 1890b and thus ... (j.o.s.)"
+
+    Returns (target, alt_targets, detail). detail is the trailing parenthesized
+    note; text around the target name that is not part of it (aliases, extra
+    words) is appended to detail so the source wording is not lost.
+    """
+    text = syn_text.strip()
+    detail = ""
+    m = re.match(r'^(.*?)\s*\(([^()]*)\)\s*$', text)
+    if m and not m.group(2).startswith("="):
+        text, detail = m.group(1).strip(), m.group(2).strip()
+
+    extra = []
+    for alias in re.findall(r'\((=[^()]*)\)', text):
+        extra.append(alias)
+    text = re.sub(r'\s*\(=[^()]*\)', '', text).strip()
+
+    or_m = re.match(r'^(?:either\s+)?([A-Z]\w+)\s+or\s+([A-Z]\w+)$', text)
+    if or_m:
+        target, alt_targets = or_m.group(1), [or_m.group(2)]
+        extra.append(f"senior: {or_m.group(1)} or {or_m.group(2)}")
+    else:
+        parts = text.split(None, 1)
+        target = parts[0] if parts else text
+        alt_targets = []
+        if len(parts) > 1:
+            extra.append(parts[1])
+
+    if extra:
+        detail = "; ".join([d for d in [detail] if d] + extra)
+    return target, alt_targets, detail
+
+
 def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
     """Parse hierarchy body into list of placement records.
 
@@ -111,17 +157,11 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
             marker = syn_match.group(1)
             syn_text = syn_match.group(2).strip()
             predicate = "SYNONYM_OF" if marker == "=" else "SPELLING_OF"
-            # Parse: "Target (j.s.s., fide AUTHOR, YEAR)"
-            sm = re.match(r'^(\S+)\s*\(([^)]+)\)$', syn_text)
-            if sm:
-                target = sm.group(1)
-                detail = sm.group(2)
-            else:
-                target = syn_text.split()[0] if syn_text else syn_text
-                detail = ""
+            target, alt_targets, detail = parse_synonym_text(syn_text)
             placements[-1]["synonyms"].append({
                 "predicate": predicate,
                 "target": target,
+                "alt_targets": alt_targets,
                 "detail": detail,
             })
             continue
@@ -593,6 +633,26 @@ def process_source_default(dst, taxon_index, name_index, new_taxa_cache):
             except sqlite3.IntegrityError:
                 print(f"     WARN: duplicate PLACED_IN for {p['name']} ({p['rank']}) id={child_id}")
 
+        # "= X" under a family: Adrain (2011) includes family X in this family
+        # (X is the junior name). Only families already in the DB are linked;
+        # names with no genera here are not created.
+        for syn in p["synonyms"]:
+            junior_id = taxon_index.get((syn["target"].lower(), "family"))
+            if junior_id is None:
+                FAMILY_MERGES_SKIPPED.append((syn["target"], p["name"]))
+                continue
+            dst.execute("""
+                INSERT INTO assertion
+                    (subject_taxon_id, predicate, object_taxon_id,
+                     reference_id, assertion_status, curation_confidence,
+                     synonym_type, notes)
+                VALUES (?, 'SYNONYM_OF', ?, ?, 'asserted', 'high', 'j.s.s.', ?)
+            """, (junior_id, child_id, ADRAIN_2011_BIB_ID, syn["detail"]))
+            counts["SYNONYM_OF"] += 1
+            FAMILY_MERGES[junior_id] = child_id
+            # Keep the junior family out of the profile-1 tree (no fallback edge)
+            placed_children.add(junior_id)
+
     # --- JA2002: genus → family placements + synonyms ---
     ja_text = (SOURCES / "jell_adrain_2002.txt").read_text(encoding="utf-8")
     _, ja_body = parse_source_header(ja_text)
@@ -625,8 +685,9 @@ def process_source_default(dst, taxon_index, name_index, new_taxa_cache):
 
         # Synonyms
         for syn in p["synonyms"]:
-            target_id = resolve_taxon(
-                syn["target"], "Genus", dst, taxon_index, name_index, new_taxa_cache)
+            # "X or Y": one assertion per alternative senior, each questionable
+            targets = [syn["target"]] + syn.get("alt_targets", [])
+            status = "questionable" if len(targets) > 1 else "asserted"
             syn_type = ""
             if syn["detail"]:
                 # Extract synonym type from detail: "j.s.s., fide AUTHOR, YEAR"
@@ -641,15 +702,18 @@ def process_source_default(dst, taxon_index, name_index, new_taxa_cache):
                     syn_type = "incorrect spelling"
 
             pred = syn["predicate"]
-            dst.execute("""
-                INSERT INTO assertion
-                    (subject_taxon_id, predicate, object_taxon_id,
-                     reference_id, assertion_status, curation_confidence,
-                     synonym_type, notes)
-                VALUES (?, ?, ?, ?, 'asserted', 'high', ?, ?)
-            """, (child_id, pred, target_id, JA2002_REF_ID,
-                  syn_type, syn["detail"]))
-            counts[pred] = counts.get(pred, 0) + 1
+            for target in targets:
+                target_id = resolve_taxon(
+                    target, "Genus", dst, taxon_index, name_index, new_taxa_cache)
+                dst.execute("""
+                    INSERT INTO assertion
+                        (subject_taxon_id, predicate, object_taxon_id,
+                         reference_id, assertion_status, curation_confidence,
+                         synonym_type, notes)
+                    VALUES (?, ?, ?, ?, ?, 'high', ?, ?)
+                """, (child_id, pred, target_id, JA2002_REF_ID,
+                      status, syn_type, syn["detail"]))
+                counts[pred] = counts.get(pred, 0) + 1
 
     return counts, default_edges, placed_children
 
@@ -701,6 +765,56 @@ def fallback_canonical_parent_id(src, dst, placed_children, default_edges,
             pass
 
     return count
+
+
+def apply_family_merges(default_edges):
+    """Rewrite profile-1 edges for Adrain (2011) family merges, in place.
+
+    Children placed in a junior family are placed in its senior family, and
+    edges whose child is a junior family are removed. Returns children moved.
+    """
+    moved = 0
+    kept = []
+    for child_id, parent_id in default_edges:
+        if child_id in FAMILY_MERGES:
+            continue
+        if parent_id in FAMILY_MERGES:
+            parent_id = FAMILY_MERGES[parent_id]
+            moved += 1
+        kept.append((child_id, parent_id))
+    default_edges[:] = kept
+    return moved
+
+
+# Genera that JA2002 lists as junior synonyms but that remain valid names.
+VALIDITY_EXCEPTIONS = {
+    # JA2002 NOTE 5: Goniopleura designated a nomen oblitum and suppressed;
+    # Maurotarion is a nomen protectum (ICZN Art. 23.9).
+    "Maurotarion": "nomen protectum (JA2002 NOTE 5)",
+}
+
+
+def derive_genus_validity(dst):
+    """Set is_valid = 0 for genera that JA2002 treats as synonyms.
+
+    Only turns valid genera invalid; genera already invalid for other reasons
+    (preoccupied, nomina nuda, ...) are left alone. Returns genera changed.
+    """
+    placeholders = ",".join("?" * len(VALIDITY_EXCEPTIONS))
+    cur = dst.execute(f"""
+        UPDATE taxon SET is_valid = 0
+        WHERE rank = 'Genus' AND is_valid = 1
+          AND name NOT IN ({placeholders})
+          AND id IN (SELECT subject_taxon_id FROM assertion
+                     WHERE predicate = 'SYNONYM_OF' AND reference_id = ?)
+    """, (*VALIDITY_EXCEPTIONS, JA2002_REF_ID))
+    n = cur.rowcount
+    # JA2002 NOTE 5: Goniopleura is a nomen oblitum, suppressed in favour of
+    # Maurotarion — not a valid name although nothing lists it as a synonym.
+    cur = dst.execute(
+        "UPDATE taxon SET is_valid = 0 WHERE rank = 'Genus' AND is_valid = 1 "
+        "AND name = 'Goniopleura'")
+    return n + cur.rowcount
 
 
 def import_canonical_opinions(src, dst):
@@ -3003,11 +3117,27 @@ def main():
     dst.commit()
     print(f"   → {n_fallback} genera placed via canonical parent_id")
 
+    # 5b2. Adrain (2011) family merges: move profile-1 children of junior
+    # families to the senior family; drop any edge of the junior family itself.
+    n_moved = apply_family_merges(default_edges)
+    print(f"   → Adrain 2011 family merges: {len(FAMILY_MERGES)} families, "
+          f"{n_moved} children moved to senior family")
+    if FAMILY_MERGES_SKIPPED:
+        print(f"     (not in DB, skipped: "
+              f"{', '.join(j for j, _ in FAMILY_MERGES_SKIPPED)})")
+
     # 5c. Import canonical opinions (SYNONYM_OF/SPELLING_OF)
     print("   Importing canonical DB opinions...")
     n_opinions = import_canonical_opinions(src, dst)
     dst.commit()
     print(f"   → {n_opinions} additional synonym/spelling assertions")
+
+    # 5d. Genus validity from JA2002 synonymy (is_valid was copied from the
+    # legacy canonical DB and contradicted 97 JA2002 synonym assertions).
+    n_invalid = derive_genus_validity(dst)
+    dst.commit()
+    print(f"   → is_valid: {n_invalid} genera set invalid from JA2002 synonymy "
+          f"(exceptions kept valid: {', '.join(sorted(VALIDITY_EXCEPTIONS))})")
 
     # 6. Process Treatise sources
     print("6. Processing Treatise 1959...")
