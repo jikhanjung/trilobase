@@ -302,6 +302,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - junior의 저자·연도·synonym_type 보존. 배치되지 않은 junior는 is_valid=0
 - brachiopoda 0.2.8, graptolithina 0.1.4, mollusca 0.1.1, porifera 0.1.1. 공통 로직은 `scripts/treatise_synonyms.py`
 - 나머지 6개 Treatise 패키지는 동의어 줄이 없지만 빌드 코드는 예전 그대로
+- 릴리스 `v0.3.8` + paleo-server `/data` 교체 (재시작은 scoda-engine 세션)
 - **상세**: `devlog/20261211_145_treatise_synonym_direction.md`
 
 ### Taxonomy Management (R01 로드맵)

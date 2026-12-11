@@ -59,3 +59,9 @@ PaperMeister와 scoda-engine 세션이 라이브 MCP에서 문제를 보고했�
   - `taxon_assertions(junior)`에서 SYNONYM_OF senior를 볼 수 있다.
   - trilobita의 `genus_synonyms`도 junior 쪽만 보여 준다.
 - senior 쪽에서 junior 목록을 보는 쿼리는 아직 없다.
+
+## 릴리스 및 배포
+- 태그 `v0.3.8`, GitHub Release 작업 성공.
+- paleo-server `/data`에서 4개 패키지를 새 버전으로 교체했다. 릴리스 자산과 sha256 일치.
+- 이전 파일과 overlay는 `~/backups/scoda-server-20261211/data/`에 백업했다. overlay의 user_annotations는 모두 0건.
+- 컨테이너 재시작은 scoda-engine 세션이 맡기로 했다(그 세션 요청).
