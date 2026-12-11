@@ -89,7 +89,7 @@ python scripts/build_hexapoda_db.py           # → db/hexapoda-0.1.0.db
 python scripts/build_porifera_db.py           # → db/porifera-0.1.0.db
 python scripts/build_echinodermata_db.py      # → db/echinodermata-0.1.0.db
 python scripts/build_mollusca_db.py           # → db/mollusca-0.1.0.db
-python scripts/build_paleocore_db.py          # → db/paleocore-0.1.4.db
+python scripts/build_paleocore_db.py          # → db/paleocore-0.1.4.db (원본: 직전 paleocore DB, PALEOCORE_VERSION 상수로 버전 지정)
 python scripts/validate_trilobita_db.py       # → 17/17 검증 통과
 
 # .scoda 패키지 빌드 (각 DB에 대응하는 build_{name}_scoda.py)

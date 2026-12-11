@@ -1,28 +1,42 @@
 #!/usr/bin/env python3
 """
-Create paleocore.db from trilobita.db
+Build db/paleocore-{PALEOCORE_VERSION}.db.
 
-Extracts 8 data tables (geography, lithostratigraphy, chronostratigraphy)
-from trilobita.db into a standalone PaleoCore database with SCODA metadata.
+The 7 PaleoCore data tables (countries, geographic_regions, cow_states,
+country_cow_mapping, formations, ics_chronostrat, temporal_ics_mapping) live
+only in PaleoCore DBs since the PaleoCore split (Phase 34 dropped them from
+trilobita.db). Each build therefore copies them from the previous PaleoCore DB
+(default: latest db/paleocore-*.db) and regenerates temporal_ranges and all SCODA
+metadata (artifact_metadata, ui_queries, ui_manifest, ...) from this script.
+
+Do NOT rebuild these tables from raw sources (scripts/archive/pipeline/):
+trilobita genus_locations / genus_formations reference their ids, and later
+manual fixes (uids, ISO codes, country cleanup, formation metadata) are not in
+that pipeline. Raw sources, for reference: data/trilobite_genus_list.txt,
+vendor/cow/v2024 (COW), vendor/ics/gts2020 (ICS).
 
 Usage:
-  python scripts/build_paleocore_db.py              # create paleocore.db
+  python scripts/build_paleocore_db.py              # → db/paleocore-{PALEOCORE_VERSION}.db
   python scripts/build_paleocore_db.py --dry-run    # preview without creating
-  python scripts/build_paleocore_db.py --output path/to/paleocore.db
+  python scripts/build_paleocore_db.py --source db/paleocore-0.1.3.db --output path/to/out.db
 """
 
 import argparse
 import json
 import os
+import shutil
 import sqlite3
 import sys
+import tempfile
 from datetime import date, datetime, timezone
 
 
-from db_path import find_trilobita_db
+from db_path import find_paleocore_db
 
-SOURCE_DB = find_trilobita_db()
-DEFAULT_OUTPUT = os.path.join(os.path.dirname(__file__), '..', 'db', 'paleocore.db')
+PALEOCORE_VERSION = "0.1.4"
+
+DEFAULT_OUTPUT = os.path.join(
+    os.path.dirname(__file__), '..', 'db', f'paleocore-{PALEOCORE_VERSION}.db')
 
 # Tables to extract (order matters for FK dependencies)
 # Note: temporal_ranges is NOT copied from source — it is defined inline
@@ -167,16 +181,6 @@ def get_source_columns(src_conn, table):
     return [row[1] for row in cursor.fetchall()]
 
 
-def get_target_columns(table):
-    """Get column names for target table (excluding dropped columns)."""
-    # Parse from CREATE TABLE SQL
-    src_conn = sqlite3.connect(SOURCE_DB)
-    all_cols = get_source_columns(src_conn, table)
-    src_conn.close()
-    drop = COLUMNS_TO_DROP.get(table, [])
-    return [c for c in all_cols if c not in drop]
-
-
 def copy_table_data(src_conn, dst_conn, table):
     """Copy data from source to destination, excluding dropped columns."""
     src_cols = get_source_columns(src_conn, table)
@@ -259,7 +263,7 @@ def insert_artifact_metadata(conn):
     metadata = [
         ('artifact_id', 'paleocore'),
         ('name', 'PaleoCore'),
-        ('version', '0.1.4'),
+        ('version', PALEOCORE_VERSION),
         ('schema_version', '1.0'),
         ('created_at', str(date.today())),
         ('description',
@@ -901,8 +905,8 @@ def dry_run(source_db):
               file=sys.stderr)
         for t in missing:
             print(f"  - {t}", file=sys.stderr)
-        print(f"\nPhase 34 dropped PaleoCore tables from trilobita.db.", file=sys.stderr)
-        print(f"If paleocore.db already exists, use it directly.", file=sys.stderr)
+        print("\nUse a previous PaleoCore DB as --source (e.g. db/paleocore-0.1.3.db).",
+              file=sys.stderr)
         sys.exit(1)
 
     src_conn = sqlite3.connect(source_db)
@@ -925,9 +929,9 @@ def dry_run(source_db):
     print("\nSCODA metadata tables:")
     print("  artifact_metadata: 7 entries")
     print("  provenance: 3 entries")
-    print("  schema_descriptions: ~80 entries")
+    print("  schema_descriptions: 88 entries")
     print("  ui_display_intent: 4 entries")
-    print("  ui_queries: 8 entries")
+    print("  ui_queries: 13 entries")
     print("  ui_manifest: 1 entry")
 
     src_conn.close()
@@ -946,7 +950,7 @@ def check_source_tables(source_db):
 
 
 def create_paleocore(source_db, output_path):
-    """Create paleocore.db from source trilobita.db."""
+    """Create a PaleoCore DB from a source DB holding the PaleoCore data tables."""
     # Check source tables exist
     missing = check_source_tables(source_db)
     if missing:
@@ -954,10 +958,15 @@ def create_paleocore(source_db, output_path):
               file=sys.stderr)
         for t in missing:
             print(f"  - {t}", file=sys.stderr)
-        print(f"\nPhase 34 dropped PaleoCore tables from trilobita.db.", file=sys.stderr)
-        print(f"If paleocore.db already exists, use it directly.", file=sys.stderr)
-        print(f"To recreate, restore trilobita.db from git or use a backup.", file=sys.stderr)
+        print("\nUse a previous PaleoCore DB as --source (e.g. db/paleocore-0.1.3.db).",
+              file=sys.stderr)
         sys.exit(1)
+
+    # Rebuilding a version in place: read from a copy, since the output is replaced.
+    tmp_dir = None
+    if os.path.exists(output_path) and os.path.samefile(source_db, output_path):
+        tmp_dir = tempfile.mkdtemp()
+        source_db = shutil.copy(source_db, os.path.join(tmp_dir, 'source.db'))
 
     if os.path.exists(output_path):
         os.remove(output_path)
@@ -1029,6 +1038,8 @@ def create_paleocore(source_db, output_path):
 
     src_conn.close()
     dst_conn.close()
+    if tmp_dir:
+        shutil.rmtree(tmp_dir)
 
     size = os.path.getsize(output_path)
     print(f"\nCreated: {output_path}")
@@ -1038,19 +1049,19 @@ def create_paleocore(source_db, output_path):
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Create paleocore.db from trilobita.db')
+        description=f'Build db/paleocore-{PALEOCORE_VERSION}.db from the previous PaleoCore DB')
     parser.add_argument(
-        '--source', default=SOURCE_DB,
-        help='Path to source trilobita.db (default: trilobita.db)')
+        '--source', default=None,
+        help='Source DB with the PaleoCore data tables (default: latest db/paleocore-*.db)')
     parser.add_argument(
         '--output', default=DEFAULT_OUTPUT,
-        help='Output paleocore.db path (default: paleocore.db)')
+        help=f'Output path (default: db/paleocore-{PALEOCORE_VERSION}.db)')
     parser.add_argument(
         '--dry-run', action='store_true',
         help='Preview without creating file')
     args = parser.parse_args()
 
-    source_db = os.path.abspath(args.source)
+    source_db = os.path.abspath(args.source or find_paleocore_db())
     output_path = os.path.abspath(args.output)
 
     if not os.path.exists(source_db):
