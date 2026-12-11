@@ -28,7 +28,7 @@ A paleontological taxonomic database project. Started with trilobite data from J
 | **Paleobase** | **0.2.0** (메타 패키지, 11 bindings) |
 | TSF source files | 39 (`data/sources/*.txt`) |
 | SCODA packages | 13 (11 taxonomy + paleocore + paleobase) |
-| Tests | 129 passing |
+| Tests | 140 passing |
 | Legacy canonical DB | `trilobita-canonical-0.2.6.db` (보존) |
 
 ## Database Status
@@ -79,16 +79,16 @@ python scripts/build_all.py
 
 # 개별 빌드 (패턴: build_{name}_db.py → db/, build_{name}_scoda.py → dist/)
 python scripts/build_trilobita_db.py          # → db/trilobita-0.3.6.db
-python scripts/build_brachiopoda_db.py        # → db/brachiopoda-0.2.7.db
-python scripts/build_graptolithina_db.py      # → db/graptolithina-0.1.3.db
+python scripts/build_brachiopoda_db.py        # → db/brachiopoda-0.2.8.db
+python scripts/build_graptolithina_db.py      # → db/graptolithina-0.1.4.db
 python scripts/build_chelicerata_db.py        # → db/chelicerata-0.1.3.db
 python scripts/build_ostracoda_db.py          # → db/ostracoda-0.1.3.db
 python scripts/build_bryozoa_db.py            # → db/bryozoa-0.1.0.db
 python scripts/build_coelenterata_db.py       # → db/coelenterata-0.1.0.db
 python scripts/build_hexapoda_db.py           # → db/hexapoda-0.1.0.db
-python scripts/build_porifera_db.py           # → db/porifera-0.1.0.db
+python scripts/build_porifera_db.py           # → db/porifera-0.1.1.db
 python scripts/build_echinodermata_db.py      # → db/echinodermata-0.1.0.db
-python scripts/build_mollusca_db.py           # → db/mollusca-0.1.0.db
+python scripts/build_mollusca_db.py           # → db/mollusca-0.1.1.db
 python scripts/build_paleocore_db.py          # → db/paleocore-0.1.5.db (원본: 직전 paleocore DB, PALEOCORE_VERSION 상수로 버전 지정)
 python scripts/validate_trilobita_db.py       # → 17/17 검증 통과
 
@@ -296,6 +296,14 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - 릴리스 `v0.3.7` + paleo-server 배포
 - **상세**: `devlog/20261211_144_trilobita_036_synonymy_validity_family_merges.md`
 
+### Treatise 4개 패키지: SYNONYM_OF 방향 수정 ✅
+
+- 원본의 '= Junior' 줄이 senior SYNONYM_OF junior로 들어가던 문제 → junior SYNONYM_OF senior로 수정
+- junior의 저자·연도·synonym_type 보존. 배치되지 않은 junior는 is_valid=0
+- brachiopoda 0.2.8, graptolithina 0.1.4, mollusca 0.1.1, porifera 0.1.1. 공통 로직은 `scripts/treatise_synonyms.py`
+- 나머지 6개 Treatise 패키지는 동의어 줄이 없지만 빌드 코드는 예전 그대로
+- **상세**: `devlog/20261211_145_treatise_synonym_direction.md`
+
 ### Taxonomy Management (R01 로드맵)
 
 - **Phase A: 최소 구조 보강** — `assertion.effective_year`, `reference.scope_type`, taxon opinion history UI
@@ -347,16 +355,16 @@ trilobase/                                 # Domain data, scripts, and tests onl
 ├── requirements.txt                       # scoda-engine dependency
 ├── db/                                    # Canonical DBs (git tracked, versioned filenames)
 │   ├── trilobita-0.3.6.db                # ★ Trilobita (assertion-centric)
-│   ├── brachiopoda-0.2.7.db             # Brachiopoda
-│   ├── graptolithina-0.1.3.db           # Graptolithina
+│   ├── brachiopoda-0.2.8.db             # Brachiopoda
+│   ├── graptolithina-0.1.4.db           # Graptolithina
 │   ├── chelicerata-0.1.3.db             # Chelicerata
 │   ├── ostracoda-0.1.3.db               # Ostracoda
 │   ├── bryozoa-0.1.0.db                 # Bryozoa (신규)
 │   ├── coelenterata-0.1.0.db            # Coelenterata (신규)
 │   ├── hexapoda-0.1.0.db                # Hexapoda (신규)
-│   ├── porifera-0.1.0.db                # Porifera (신규)
+│   ├── porifera-0.1.1.db                # Porifera (신규)
 │   ├── echinodermata-0.1.0.db           # Echinodermata (신규)
-│   ├── mollusca-0.1.0.db                # Mollusca (신규)
+│   ├── mollusca-0.1.1.db                # Mollusca (신규)
 │   ├── paleocore-0.1.5.db              # PaleoCore reference DB
 │   └── trilobita-canonical-0.2.6.db      # Legacy canonical DB (보존용)
 ├── dist/                                  # Build artifacts (gitignored)
@@ -385,7 +393,7 @@ trilobase/                                 # Domain data, scripts, and tests onl
 │   └── archive/                          # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                       # Shared fixtures
-│   └── test_trilobase.py                # Trilobase domain tests (129)
+│   └── test_trilobase.py                # Trilobase domain tests (140)
 ├── vendor/                               # Third-party reference data
 ├── design/                               # Design & concept documents
 ├── docs/                                 # MkDocs documentation site (EN/KO)
@@ -411,7 +419,7 @@ scoda-engine/                              # Separate repo: /mnt/d/projects/scod
 
 | File | Tests | Status |
 |------|-------|--------|
-| `tests/test_trilobase.py` | 129 | ✅ Passing |
+| `tests/test_trilobase.py` | 140 | ✅ Passing |
 
 ### scoda-engine (separate repo)
 
