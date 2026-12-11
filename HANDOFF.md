@@ -13,7 +13,7 @@ A paleontological taxonomic database project. Started with trilobite data from J
 
 | Item | Value |
 |------|-------|
-| **Trilobita** | **0.3.5** — 5,628 taxa, 8,382 assertions, 3 profiles |
+| **Trilobita** | **0.3.6** — 5,628 taxa, 8,382 assertions, 3 profiles |
 | **Brachiopoda** | **0.2.7** — 5,837 taxa, 7,154 assertions, 2 profiles |
 | **Graptolithina** | **0.1.3** — 624 taxa, 1,022 assertions, 3 profiles |
 | **Chelicerata** | **0.1.3** — 506 taxa, 502 assertions, 1 profile |
@@ -28,12 +28,12 @@ A paleontological taxonomic database project. Started with trilobite data from J
 | **Paleobase** | **0.2.0** (메타 패키지, 11 bindings) |
 | TSF source files | 39 (`data/sources/*.txt`) |
 | SCODA packages | 13 (11 taxonomy + paleocore + paleobase) |
-| Tests | 123 passing |
+| Tests | 129 passing |
 | Legacy canonical DB | `trilobita-canonical-0.2.6.db` (보존) |
 
 ## Database Status
 
-**Trilobita DB (trilobita-0.3.5.db) — assertion-centric 통합 (가장 상세한 DB):**
+**Trilobita DB (trilobita-0.3.6.db) — assertion-centric 통합 (가장 상세한 DB):**
 
 | Table/View | Records | Description |
 |------------|---------|-------------|
@@ -78,7 +78,7 @@ A paleontological taxonomic database project. Started with trilobite data from J
 python scripts/build_all.py
 
 # 개별 빌드 (패턴: build_{name}_db.py → db/, build_{name}_scoda.py → dist/)
-python scripts/build_trilobita_db.py          # → db/trilobita-0.3.5.db
+python scripts/build_trilobita_db.py          # → db/trilobita-0.3.6.db
 python scripts/build_brachiopoda_db.py        # → db/brachiopoda-0.2.7.db
 python scripts/build_graptolithina_db.py      # → db/graptolithina-0.1.3.db
 python scripts/build_chelicerata_db.py        # → db/chelicerata-0.1.3.db
@@ -288,6 +288,13 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - **paleocore 0.1.5**: params_json 리스트 → 매핑 (엔진 0.3.10 MCP의 `'list' object is not a mapping` 해소), `v0.3.6` 릴리스 + paleo-server 배포 → `devlog/20261211_143_paleocore_params_json_mapping.md`
 - **상세**: `devlog/20261211_140_country_query_region_id_fix.md`, `devlog/20261211_141_paleocore_country_detail_uid_fix.md`
 
+### trilobita 0.3.6: JA2002 동의어·유효성·Adrain 2011 과 통합 ✅
+
+- 동의어 줄 파싱 수정(18줄): "X or Y"는 questionable assertion 2개, 가짜 속 "either" 제거
+- is_valid를 JA2002 SYNONYM_OF에서 계산 → 97속 변경. 예외 Maurotarion(nomen protectum)
+- Adrain 2011 "Includes" 26건을 `adrain_2011.txt`에 기록, DB에 있는 5개 과를 profile 1에서 통합(속 71개 이동)
+- **상세**: `devlog/20261211_144_trilobita_036_synonymy_validity_family_merges.md`
+
 ### Taxonomy Management (R01 로드맵)
 
 - **Phase A: 최소 구조 보강** — `assertion.effective_year`, `reference.scope_type`, taxon opinion history UI
@@ -296,6 +303,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 
 ## Open Issues
 
+- **Peratagnostus 상위 동의어 미결**: J&A p.93 판독이 Phaldagnostus(doc 4183/10806, 현재 데이터)와 Phalagnostus(doc 5065)로 갈림. Shergold 1982 맥락은 Phalagnostus 쪽 → 문헌 확인 후 결정 (devlog #144)
 - **Hub 인덱스 정지**: scoda-engine `Docs + Hub Pages` workflow가 비활성으로 자동 중지(2026-06-16 이후) → Hub에는 아직 trilobita 0.3.4 / paleocore 0.1.3
 - **1 unlinked synonym**: Szechuanella (syn 960) — preocc., not replaced (normal per NOTE 8)
 - **257 parent_id NULL**: all invalid genera (normal) — valid genera **0건** (전수 해소)
@@ -338,7 +346,7 @@ trilobase/                                 # Domain data, scripts, and tests onl
 ├── pytest.ini                             # pytest config (testpaths=tests)
 ├── requirements.txt                       # scoda-engine dependency
 ├── db/                                    # Canonical DBs (git tracked, versioned filenames)
-│   ├── trilobita-0.3.5.db                # ★ Trilobita (assertion-centric)
+│   ├── trilobita-0.3.6.db                # ★ Trilobita (assertion-centric)
 │   ├── brachiopoda-0.2.7.db             # Brachiopoda
 │   ├── graptolithina-0.1.3.db           # Graptolithina
 │   ├── chelicerata-0.1.3.db             # Chelicerata
@@ -377,7 +385,7 @@ trilobase/                                 # Domain data, scripts, and tests onl
 │   └── archive/                          # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                       # Shared fixtures
-│   └── test_trilobase.py                # Trilobase domain tests (123)
+│   └── test_trilobase.py                # Trilobase domain tests (129)
 ├── vendor/                               # Third-party reference data
 ├── design/                               # Design & concept documents
 ├── docs/                                 # MkDocs documentation site (EN/KO)
@@ -403,7 +411,7 @@ scoda-engine/                              # Separate repo: /mnt/d/projects/scod
 
 | File | Tests | Status |
 |------|-------|--------|
-| `tests/test_trilobase.py` | 123 | ✅ Passing |
+| `tests/test_trilobase.py` | 129 | ✅ Passing |
 
 ### scoda-engine (separate repo)
 
@@ -433,7 +441,7 @@ pytest tests/
 
 ## DB Schema
 
-### Trilobita DB (trilobita-0.3.5.db)
+### Trilobita DB (trilobita-0.3.6.db)
 
 ```sql
 -- taxon: 5,628 records — all taxa (Class~Genus + Subfamily + placeholders)
@@ -485,7 +493,7 @@ ui_display_intent, ui_queries (53), ui_manifest (1)
 
 **SQLite ATTACH usage (3-DB):**
 ```python
-conn = sqlite3.connect('db/trilobita-0.3.5.db')
+conn = sqlite3.connect('db/trilobita-0.3.6.db')
 conn.execute("ATTACH DATABASE 'dist/trilobita_overlay.db' AS overlay")
 conn.execute("ATTACH DATABASE 'db/paleocore-0.1.5.db' AS pc")
 ```
@@ -493,7 +501,7 @@ conn.execute("ATTACH DATABASE 'db/paleocore-0.1.5.db' AS pc")
 ## Notes
 
 - `data/sources/*.txt`가 assertion DB 빌드의 정규 소스 (현재 39개 파일)
-- `db/trilobita-0.3.5.db`가 현재 메인 DB (`scripts/db_path.py:find_trilobita_db()`로 resolve)
+- `db/trilobita-0.3.6.db`가 현재 메인 DB (`scripts/db_path.py:find_trilobita_db()`로 resolve)
 - `data/paleobase_bindings.json`이 Paleobase 메타 패키지 바인딩 정의
 - `db/trilobita-canonical-0.2.6.db`는 이전 canonical DB (taxonomic_ranks 기반, 보존용)
 - `temporal_code_mya`는 PaleoCore에서 중앙 관리 → 각 DB 빌드 시 자동 삽입
