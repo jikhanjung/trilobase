@@ -303,7 +303,6 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 
 ## Open Issues
 
-- **Peratagnostus 상위 동의어 미결**: J&A p.93 판독이 Phaldagnostus(doc 4183/10806, 현재 데이터)와 Phalagnostus(doc 5065)로 갈림. Shergold 1982 맥락은 Phalagnostus 쪽 → 문헌 확인 후 결정 (devlog #144)
 - **Hub 인덱스 정지**: scoda-engine `Docs + Hub Pages` workflow가 비활성으로 자동 중지(2026-06-16 이후) → Hub에는 아직 trilobita 0.3.4 / paleocore 0.1.3
 - **1 unlinked synonym**: Szechuanella (syn 960) — preocc., not replaced (normal per NOTE 8)
 - **257 parent_id NULL**: all invalid genera (normal) — valid genera **0건** (전수 해소)

@@ -56,11 +56,11 @@ PaperMeister 세션이 위키를 trilobita 0.3.5와 원문(J&A 2002 doc 5065, Ad
 - profile 1 edge -76 / +71. profile 2, 3은 변화 없음.
 - `validate_trilobita_db.py` 17/17, 테스트 129 passing(`TestJA2002SynonymyAndAdrainMerges` 6개 추가, 기대값 2개 갱신).
 
-## 미결: Peratagnostus의 상위 동의어
-J&A 2002 p.93: "Peratagnostus … [j.s.s. of Ph?agnostus, fide SHERGOLD, 1982]"
-- 사본 간 판독이 다르다.
-  - doc 5065 OCR: **Phalagnostus**
-  - doc 4183, doc 10806, 이 저장소의 원본 추출: **Phaldagnostus**
-- Lee & Choi 1995(doc 1611 p.19): Shergold(1982)는 Phalagnostus minor와 비슷한 오스트레일리아 상부 캄브리아 표본을 *Peratagnostus nobilis*의 meraspid로 해석했다. 이는 Shergold 1982를 **Phalagnostus**와 연결한다(Phalagnostus HOWELL, 1955가 선임).
-- Phaldagnostus와의 연결은 Peng & Robison 2000에서 나온다(Monaxagnostus 항목 "Peratagnostus (=Phaldagnostus)").
-- 사용자 판단: 문헌을 다시 확인한 뒤 결정한다. 0.3.6에서는 바꾸지 않았다(Phaldagnostus 유지).
+## Peratagnostus의 상위 동의어 — 현재 데이터 유지 (해결)
+J&A 2002 p.93의 doc 5065 OCR은 "Phalagnostus"로 읽었지만, PaperMeister 세션이 **페이지 이미지**를 직접 확인했다.
+세 사본 모두 **"j.s.s. of Phaldagnostus, fide SHERGOLD, 1982"**이다. 따라서 현재 데이터가 원문과 같다.
+- 처음에는 Lee & Choi 1995의 Shergold(1982) 해석(Phalagnostus형 표본 = Peratagnostus meraspid)을 근거로 Phalagnostus 쪽을 추정했으나, 원문 이미지와 다르므로 철회한다.
+- Phalagnostus HOWELL, 1955(Agnostidae, MCAM)와 Phaldagnostus IVSHIN in KHALFIN, 1960(Agnostina family uncertain, UCAM)은 서로 다른 속이다. DB의 저자와 연도도 맞다.
+- 참고(데이터 변경 없음):
+  - J&A 안에서 p.151 과 목록은 "Peratagnostus (=Monaxagnostus), Phaldagnostus"를 따로 나열해 p.93과 어긋난다. profile 1은 p.93 항목을 따른다.
+  - Treatise 1997(Shergold & Laurie)은 Peratagnostus를 유효 속(Spinagnostidae)으로 보고 Phaldagnostus를 판별 불가로 본다. 이는 profile 3(treatise1997)에 이미 반영되어 있다(Peratagnostus → Spinagnostinae).
