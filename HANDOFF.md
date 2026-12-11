@@ -311,6 +311,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - 원본 수정: 키릴 문자, OCR 억양, Kloučekia/Pflückeria 통일, 속명이 사라진 OCR 줄 주석 처리, hexapoda 헤더
 - 빌드: `scripts/taxon_names.py` (약어 아속 줄, YAML/산문 줄, '?', 구두점, Uncertain 헤더, '? = X' 동의어)
 - trilobita 0.3.7: 'Family X?' 아래 속은 questionable 배치
+- 릴리스 `v0.3.9` + paleo-server `/data` 교체 (재시작은 scoda-engine 세션)
 - **상세**: `devlog/20261211_146_taxon_name_hygiene.md`
 
 ### Taxonomy Management (R01 로드맵)

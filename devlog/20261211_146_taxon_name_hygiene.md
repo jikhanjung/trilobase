@@ -76,3 +76,11 @@ trilobita(`build_trilobita_db.py`)도 고쳤다.
 - 서버 overlay의 user_annotations는 0건이라 잃는 것이 없다.
 - bryozoa 원본(treatise_bryozoa_revised_1983)은 자동 OCR 품질이 낮다. 예: `Arthrosrylus`, `Osbumosrylus` 같은 오타, 과 이름이 속 자리에 나열된 줄. 이번에는 규칙 위반만 고쳤고, 원본 전체 정리는 따로 해야 한다.
 - ostracoda의 `Jla QPIK, 1937`은 OCR 오타로 의심된다. 원문을 확인해야 한다.
+
+## 릴리스 및 배포
+- 태그 `v0.3.9`, GitHub Release 작업 성공.
+- paleo-server `/data`에서 10개 패키지를 새 버전으로 교체했다.
+  - 릴리스 자산 → 서버 sha256 일치를 확인했다.
+  - 이전 파일과 overlay는 `~/backups/scoda-server-20261211-v039/data/`에 백업했다. user_annotations는 모두 0건.
+- paleobase 0.2.0의 의존성은 버전 범위(`<0.4.0` 등)라 그대로 맞는다. 바인딩은 이름 기준이다.
+- 컨테이너 재시작은 scoda-engine 세션이 맡는다.
