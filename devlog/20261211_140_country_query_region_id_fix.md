@@ -57,12 +57,12 @@
 ## 다른 패키지 점검
 
 - brachiopoda, graptolithina 등 다른 taxonomy 패키지 10개의 `ui_queries`에는 지리 관련 쿼리가 없다.
-- **paleocore (미수정)**: `country_detail`이 `pc.countries.id`(c.id)로 `geographic_regions.parent_id`를 세어
-  `region_count`를 계산한다. 같은 이름의 나라도 두 테이블에서 id가 다른 경우가 많다(142개국 중 55개).
-  paleocore를 별도로 버전 범프해 처리해야 한다.
+- **paleocore**: `country_detail`이 `countries.id`(c.id)로 `geographic_regions.parent_id`를 세어
+  `region_count`를 계산하던 같은 종류의 혼용이 있었다. 이름이 겹치는 55개국은 모두 두 테이블의 id가 다르다.
+  → devlog #141에서 수정 (paleocore 0.1.4).
 
 ## 빌드 산출물
 
 - `db/trilobita-0.3.5.db`, `db/trilobita-0.3.5.manifest.json`
 - `dist/trilobita-0.3.5.scoda` (의존성: paleocore >=0.1.1,<0.2.0)
-- Hub 게시는 하지 않았다. 사용자 확인 후 진행한다.
+- 사용자 승인 후 `v0.3.5` 태그로 GitHub Release 게시 (paleocore 0.1.4와 함께).

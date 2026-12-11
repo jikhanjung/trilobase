@@ -54,7 +54,7 @@ trilobase/
 │   └── archive/                     # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                  # Shared fixtures
-│   └── test_trilobase.py            # Trilobase domain tests (120)
+│   └── test_trilobase.py            # Trilobase domain tests (121)
 ├── vendor/                           # Third-party reference data
 ├── devlog/                           # 작업 기록
 │   ├── YYYYMMDD_NNN_*.md           # 작업 로그
