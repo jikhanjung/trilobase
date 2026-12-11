@@ -284,6 +284,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - **paleocore 0.1.4**: `country_detail.region_count`도 `countries.id` ↔ `geographic_regions.parent_id` 혼용 → `uid`로 연결 (China 18 → 48)
   - `build_paleocore_db.py`는 원본 테이블이 trilobita DB에서 빠져 재실행 불가 → 0.1.4 DB는 0.1.3에서 쿼리·버전만 패치
 - 릴리스: `v0.3.5` 태그 (GitHub Release)
+- paleocore 빌드 원본을 직전 paleocore DB로 변경 (`build_paleocore_db.py` 기본값), paleo-server를 trilobita 0.3.5 / paleocore 0.1.4로 교체 → `devlog/20261211_142_paleocore_build_source_and_deploy.md`
 - **상세**: `devlog/20261211_140_country_query_region_id_fix.md`, `devlog/20261211_141_paleocore_country_detail_uid_fix.md`
 
 ### Taxonomy Management (R01 로드맵)
@@ -294,6 +295,8 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 
 ## Open Issues
 
+- **Hub 인덱스 정지**: scoda-engine `Docs + Hub Pages` workflow가 비활성으로 자동 중지(2026-06-16 이후) → Hub에는 아직 trilobita 0.3.4 / paleocore 0.1.3
+- **paleocore params_json 리스트 형식**: 파라미터 있는 paleocore 쿼리가 MCP에서 `'list' object is not a mapping` 오류 (0.1.3부터 있던 문제)
 - **1 unlinked synonym**: Szechuanella (syn 960) — preocc., not replaced (normal per NOTE 8)
 - **257 parent_id NULL**: all invalid genera (normal) — valid genera **0건** (전수 해소)
 - **1 valid genus without temporal_code**: Dignagnostus — no code in source (T-3a complete)
