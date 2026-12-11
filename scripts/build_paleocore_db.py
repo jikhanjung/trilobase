@@ -33,7 +33,7 @@ from datetime import date, datetime, timezone
 
 from db_path import find_paleocore_db
 
-PALEOCORE_VERSION = "0.1.4"
+PALEOCORE_VERSION = "0.1.5"
 
 DEFAULT_OUTPUT = os.path.join(
     os.path.dirname(__file__), '..', 'db', f'paleocore-{PALEOCORE_VERSION}.db')
@@ -626,21 +626,21 @@ def insert_ui_queries(conn):
         (6, 'country_regions', 'Regions for a specific country',
          'SELECT id, name FROM geographic_regions '
          "WHERE parent_id = :country_id AND level = 'region' ORDER BY name",
-         json.dumps(['country_id']), now),
+         json.dumps({'country_id': 'integer'}), now),
         (7, 'country_cow_info', 'COW mapping for a country',
          'SELECT ccm.cow_ccode, cs.abbrev, cs.name AS cow_name, '
          'cs.start_date, cs.end_date '
          'FROM country_cow_mapping ccm '
          'LEFT JOIN cow_states cs ON ccm.cow_ccode = cs.cow_ccode '
          'WHERE ccm.country_id = :country_id',
-         json.dumps(['country_id']), now),
+         json.dumps({'country_id': 'integer'}), now),
         (8, 'temporal_ics_mapping_list', 'ICS units for a temporal code',
          'SELECT tim.mapping_type, ic.name, ic.rank, ic.start_mya, '
          'ic.end_mya, ic.color '
          'FROM temporal_ics_mapping tim '
          'JOIN ics_chronostrat ic ON tim.ics_id = ic.id '
          'WHERE tim.temporal_code = :temporal_code',
-         json.dumps(['temporal_code']), now),
+         json.dumps({'temporal_code': 'text'}), now),
         (9, 'country_detail', 'Country detail with regions',
          # countries.id and geographic_regions.id are different id spaces:
          # link the two tables through the shared uid.
@@ -649,21 +649,21 @@ def insert_ui_queries(conn):
          '   JOIN geographic_regions g ON r.parent_id = g.id '
          '   WHERE g.uid = c.uid AND g.level = \'country\' AND r.level = \'region\') as region_count '
          'FROM countries c WHERE c.id = :id',
-         json.dumps(['id']), now),
+         json.dumps({'id': 'integer'}), now),
         (10, 'formation_detail', 'Formation detail',
          'SELECT id, name, normalized_name, formation_type, country, region, period '
          'FROM formations WHERE id = :id',
-         json.dumps(['id']), now),
+         json.dumps({'id': 'integer'}), now),
         (11, 'chronostrat_detail', 'Chronostratigraphy unit detail',
          'SELECT ic.id, ic.name, ic.rank, ic.parent_id, ic.start_mya, ic.end_mya, '
          '  ic.color, p.name as parent_name, p.rank as parent_rank '
          'FROM ics_chronostrat ic LEFT JOIN ics_chronostrat p ON ic.parent_id = p.id '
          'WHERE ic.id = :id',
-         json.dumps(['id']), now),
+         json.dumps({'id': 'integer'}), now),
         (12, 'temporal_range_detail', 'Temporal range detail with ICS mappings',
          'SELECT id, code, name, period, epoch, start_mya, end_mya '
          'FROM temporal_ranges WHERE id = :id',
-         json.dumps(['id']), now),
+         json.dumps({'id': 'integer'}), now),
         (13, 'temporal_range_ics_mappings', 'ICS mappings for a temporal range',
          'SELECT tim.mapping_type, ic.name, ic.rank, ic.start_mya, ic.end_mya, '
          'ic.color, ic.id as ics_id '
@@ -671,7 +671,7 @@ def insert_ui_queries(conn):
          'JOIN ics_chronostrat ic ON tim.ics_id = ic.id '
          'JOIN temporal_ranges tr ON tim.temporal_code = tr.code '
          'WHERE tr.id = :id',
-         json.dumps(['id']), now),
+         json.dumps({'id': 'integer'}), now),
     ]
     for q in queries:
         conn.execute(

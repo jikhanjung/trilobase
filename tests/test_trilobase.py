@@ -1679,6 +1679,21 @@ class TestPaleocoreCountryDetailRegionCount:
         assert china[3] == 48
 
 
+class TestQueryParamsJsonIsMapping:
+    """params_json must be a name -> type mapping. Engines up to 0.3.10 merge it
+    with {**db_params, **params}; a JSON list fails with
+    "'list' object is not a mapping"."""
+
+    @pytest.mark.parametrize('db_path', [find_paleocore_db(), find_trilobita_db()])
+    def test_params_json_is_object(self, db_path):
+        conn = sqlite3.connect(db_path)
+        rows = conn.execute(
+            "SELECT name, params_json FROM ui_queries WHERE params_json IS NOT NULL").fetchall()
+        conn.close()
+        bad = [name for name, pj in rows if not isinstance(json.loads(pj), dict)]
+        assert not bad, f"{os.path.basename(db_path)}: list-form params_json in {bad}"
+
+
 # ═══════════════════════════════════════════════════════════════════════
 # Assertion DB — editable_entities manifest validation
 # ═══════════════════════════════════════════════════════════════════════
