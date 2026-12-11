@@ -37,5 +37,5 @@
 - 태그 `v0.3.11`을 만들었고 GitHub Release 작업이 성공했다. 패키지 6개를 받아 sha256이 일치함을 확인했다.
 - paleo-server `/data`에 새 파일을 넣었다. 서버에서 다시 잰 sha256도 일치한다.
 - 예전 파일과 overlay는 `~/backups/scoda-server-20261211-v0311/data/`에 백업했다. user_annotations는 모두 0건이다.
-- 예전 버전 파일은 `/data`에 남겨 두었다. 엔진 0.3.15가 manifest 버전을 숫자로 비교해 높은 것만 쓰므로 무해하다.
+- 예전 버전 파일 6개는 사용자 승인 후 scoda-engine 세션이 삭제했다(백업과 sha256 대조 후). `/data`에는 패키지당 파일 하나, 13개가 남았다.
 - 재시작은 scoda-engine 세션이 맡는다.
