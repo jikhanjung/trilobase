@@ -82,8 +82,8 @@ python scripts/build_trilobita_db.py          # → db/trilobita-0.3.7.db
 python scripts/build_brachiopoda_db.py        # → db/brachiopoda-0.2.9.db
 python scripts/build_graptolithina_db.py      # → db/graptolithina-0.1.5.db
 python scripts/build_chelicerata_db.py        # → db/chelicerata-0.1.4.db
-python scripts/build_ostracoda_db.py          # → db/ostracoda-0.1.4.db
-python scripts/build_bryozoa_db.py            # → db/bryozoa-0.1.1.db
+python scripts/build_ostracoda_db.py          # → db/ostracoda-0.1.5.db
+python scripts/build_bryozoa_db.py            # → db/bryozoa-0.1.2.db
 python scripts/build_coelenterata_db.py       # → db/coelenterata-0.1.0.db
 python scripts/build_hexapoda_db.py           # → db/hexapoda-0.1.1.db
 python scripts/build_porifera_db.py           # → db/porifera-0.1.2.db
@@ -314,6 +314,13 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - 릴리스 `v0.3.9` + paleo-server `/data` 교체 (재시작은 scoda-engine 세션)
 - **상세**: `devlog/20261211_146_taxon_name_hygiene.md`
 
+### OCR 속명 수정 + TSF 작성 가이드 ✅ / porifera 원본 재작성 진행 중
+
+- ostracoda 0.1.5(?Hesperidella), bryozoa 0.1.2(오타 10개): PaperMeister 세션의 PDF 대조 결과
+- `docs/TSF_authoring_guide.md`, `scripts/check_tsf.py` 추가
+- **진행 중**: porifera 원본 6개를 PaperMeister 세션에서 다시 만드는 중. 결과는 `data/sources/_regen/`로 받는다
+- **상세**: `devlog/20261211_147_ocr_genus_fixes_and_tsf_guide.md`
+
 ### Taxonomy Management (R01 로드맵)
 
 - **Phase A: 최소 구조 보강** — `assertion.effective_year`, `reference.scope_type`, taxon opinion history UI
@@ -368,8 +375,8 @@ trilobase/                                 # Domain data, scripts, and tests onl
 │   ├── brachiopoda-0.2.9.db             # Brachiopoda
 │   ├── graptolithina-0.1.5.db           # Graptolithina
 │   ├── chelicerata-0.1.4.db             # Chelicerata
-│   ├── ostracoda-0.1.4.db               # Ostracoda
-│   ├── bryozoa-0.1.1.db                 # Bryozoa (신규)
+│   ├── ostracoda-0.1.5.db               # Ostracoda
+│   ├── bryozoa-0.1.2.db                 # Bryozoa (신규)
 │   ├── coelenterata-0.1.0.db            # Coelenterata (신규)
 │   ├── hexapoda-0.1.1.db                # Hexapoda (신규)
 │   ├── porifera-0.1.2.db                # Porifera (신규)
