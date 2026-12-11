@@ -334,6 +334,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 
 - Treatise 빌드 9개에 `parse_authority()` 적용. 이제 쪽 번호와 nom. nov.를 처리하고, 끝 쉼표를 지운다.
 - brachiopoda 0.2.10(연도 687개 채움), bryozoa 0.1.3, coelenterata 0.1.1, echinodermata 0.1.2, graptolithina 0.1.6, mollusca 0.1.3
+- 릴리스 `v0.3.11` + paleo-server `/data` 배치 (재시작은 scoda-engine 세션; 엔진 0.3.15는 같은 패키지 중 최고 버전만 사용)
 - **상세**: `devlog/20261211_149_authority_parsing.md`
 
 ### Taxonomy Management (R01 로드맵)
