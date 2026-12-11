@@ -142,7 +142,8 @@ Subclass OSTRACODA Latreille, 1806
         Piretella QPIK, 1937 [P]
         Bolbina HENNINGSMOEN, 1953 [Bollia ornata KRAUSE, 1896] | ORD
         Bromidella HARRIS, 1931 [B] | MORD
-        Jla QPIK, 1937 [·P]
+        # OCR (checked against PDF p. Q147/Q149): Jla QPIK, 1937 [·P]
+        ?Hesperidella OPIK, 1937 [*P. esthonica BONNEMA, 1909] | NW Europe (Baltoscandia) | MORD
         Oepikium AGNEW, 1942 [OBifiabellllm lenerttm QPIK, 1935] | LORD
         Rakverella OPIK, 1937 [.R] | MORD
         Uhakiella OPIK, 1937 [·U] | MORD

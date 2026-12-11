@@ -23,7 +23,7 @@ from db_path import find_paleocore_db
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from taxon_names import clean_taxon_name, is_noise_line, is_subgenus_line  # noqa: E402
 
-VERSION = "0.1.4"
+VERSION = "0.1.5"
 
 # ---------------------------------------------------------------------------
 # Source file groups per classification profile

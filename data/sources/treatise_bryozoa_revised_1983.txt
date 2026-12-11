@@ -111,12 +111,15 @@ Family RHINIDICTYIDAE
   Stictopora HALL, 1847 | Chazy Gr | MORD
   Stictopora HALL, 1847
   Carinodictya ASTROVA, 1965 | . Zoarium branched | MORD
-  Eurydicrya ULRICH in MILLER, 1889 | OD; U | UORD
+  # OCR (spelling checked against PDF/index): Eurydicrya ULRICH in MILLER, 1889 | OD; U | UORD
+  Eurydictya ULRICH in MILLER, 1889 | OD; U | UORD
   Goniotrypa ULRICH, 1889 | UORD
-  Pachydicrya ULRICH, 1882 | MORD
+  # OCR (spelling checked against PDF/index): Pachydicrya ULRICH, 1882 | MORD
+  Pachydictya ULRICH, 1882 | MORD
   Phyllodictya ULRICH, 1882 | . Zoarium explanate, irregularly lobate locally | MORD
   Sibiredictya NEKHOROSHEV, 1960 | MORD
-  Trigonodicrya ULRICH, 1893 | aD; Decorah Sh | MORD
+  # OCR (spelling checked against PDF/index): Trigonodicrya ULRICH, 1893 | aD; Decorah Sh | MORD
+  Trigonodictya ULRICH, 1893 | aD; Decorah Sh | MORD
   Astreptodictya KARKLINS, 1969
 Family STICTOPORELLIDAE
 Family VIRGATELLIDAE
@@ -132,7 +135,8 @@ Family Un
   Taeniodictya ULRICH, 1888 | OD; Keokuk Ls | MISS
 Family Unce
 Family Unce
-  Trepocrypropora YANG, 1957 | . Zoarium branched or unbranched and explanate | ORD
+  # OCR (spelling checked against PDF/index): Trepocrypropora YANG, 1957 | . Zoarium branched or unbranched and explanate | ORD
+  Trepocryptopora YANG, 1957 | . Zoarium branched or unbranched and explanate | ORD
 Family Uncertain (p. 527).
 Suborder U
 Suborder Uncertain
@@ -141,7 +145,8 @@ suborder and, as open tubular structures,
 suborder and generally not of taxonomic
 Suborder RHABDOMESINA
 Family ARTHROSTYLIDAE
-  Arthrosrylus ULRICH, 1882 | pro Arthronema ULRICH, 1882, p | UORD
+  # OCR (spelling checked against PDF/index): Arthrosrylus ULRICH, 1882 | pro Arthronema ULRICH, 1882, p | UORD
+  Arthrostylus ULRICH, 1882 | pro Arthronema ULRICH, 1882, p | UORD
   Arthroclema BILLINGS, 1865 | MORD
   Arthrostyloecia BASSLER, 1952 | . Zoarium dendroid, jointed, branching at ends of segments only | MORD
   Cuneatopora SIEGFRIED, 1963 | MORD
@@ -162,27 +167,31 @@ Family RHABDOMESIDAE
 Family RHOMBOPORIDAE
   Rhombopora MEEK, 1872 | PENN
   Klaucena TRIZNA, 1958
-  Megacanrhopora MOORE, 1929 | UPENN
+  # OCR (spelling checked against PDF/index): Megacanrhopora MOORE, 1929 | UPENN
+  Megacanthopora MOORE, 1929 | UPENN
   Pamirella GORYUNOVA, 1975 | LPERM
   Primorella ROMANCHUK & KISELEVA, 1968 | UPERM
   Saffordotaxis BASSLER, 1952 | . Zoarium with jointing unknown; branch diameters 0 | MISS
 Family BACTROPORIDAE
   Bactropora HALL & SIMPSON, 1887 | aD; nudlowville Sh | MDEV
 Family NIKIFOROVELLIDAE
-  Strebiotrypella NIKIFOROVA, 1948
+  # OCR (spelling checked against PDF/index): Strebiotrypella NIKIFOROVA, 1948
+  Streblotrypella NIKIFOROVA, 1948
 Family HYPHASMOPORIDAE
   Hyphasmopora ETHERIDGE, 1875 | CARB
   Ogbinopora SHISHOVA, 1965 | . Branch diameters 2 | UPERM
   Streblotrypa VINE, 1885 | CARB
 Family Un
 Family Uncertain
-  Bacrropora HALL & SIMPSON, 1887
+  # OCR (spelling checked against PDF/index): Bacrropora HALL & SIMPSON, 1887
+  Bactropora HALL & SIMPSON, 1887
   Cuneatopora SIEGFRIED, 1963
   Hyphasmoporidae VINE, 1886
   Lanopora ROMANCHUK, 1975
   Nematopora ULRICH, 1888
   Neorhombopora SHISHOVA, 1964
-  Osbumosrylus BASSLER, 1952
+  # OCR (spelling checked against PDF/index): Osbumosrylus BASSLER, 1952
+  Osburnostylus BASSLER, 1952
 family uncertain.
   Rhabdomesidae VINE, 1884
   Rhabdomeson YOUNG & YOUNG, 1874
@@ -192,7 +201,8 @@ family uncertain.
   Trematella HALL, 1886
   Tropidopora HALL, 1886
   Vetofistula ETHERIDGE, 1917
-  Goldjussitrypa BASSLER, 1952
+  # OCR (spelling checked against PDF/index): Goldjussitrypa BASSLER, 1952
+  Goldfussitrypa BASSLER, 1952
 family Rhinidictyidae (Bryozoa, Cryptostomata).}
 suborder of late Paleozoic bryozoans of the order
 Order Cryptostomata.]
