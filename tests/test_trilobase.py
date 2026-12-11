@@ -1609,6 +1609,50 @@ class TestCountryIdConsistency:
         conn.close()
 
 
+class TestCountryQueriesUseRegionId:
+    """Country queries must join genus_locations.region_id (pc.geographic_regions ids),
+    not genus_locations.country_id (pc.countries ids — a different id space)."""
+
+    DB_PATH = find_trilobita_db()
+    PC_DB_PATH = find_paleocore_db()
+
+    def _conn(self):
+        conn = sqlite3.connect(self.DB_PATH)
+        conn.execute(f"ATTACH DATABASE '{self.PC_DB_PATH}' AS pc")
+        queries = dict(conn.execute("SELECT name, sql FROM ui_queries"))
+        return conn, queries
+
+    def test_no_country_id_join_to_geographic_regions(self):
+        conn, queries = self._conn()
+        conn.close()
+        for name in ('countries_list', 'country_detail', 'genera_by_country'):
+            assert 'gl.country_id' not in queries[name], f"{name} still uses gl.country_id"
+
+    def test_all_country_queries_agree_with_country_genera(self):
+        conn, q = self._conn()
+        listed = {r[0]: r[3] for r in conn.execute(q['countries_list'])}
+        countries = conn.execute(
+            "SELECT id, name FROM pc.geographic_regions "
+            "WHERE level = 'country' AND parent_id IS NULL").fetchall()
+        for cid, name in countries:
+            expected = {r[0] for r in conn.execute(q['country_genera'], {'country_id': cid})}
+            by_name = {r[0] for r in conn.execute(q['genera_by_country'], {'country_name': name})}
+            detail = conn.execute(q['country_detail'], {'country_id': cid}).fetchone()[3]
+            assert by_name == expected, f"genera_by_country({name}) != country_genera({cid})"
+            assert detail == len(expected), f"country_detail({name}) {detail} != {len(expected)}"
+            assert listed[cid] == len(expected), f"countries_list({name}) {listed[cid]} != {len(expected)}"
+        conn.close()
+
+    def test_south_korea_genera(self):
+        conn, q = self._conn()
+        rows = conn.execute(q['genera_by_country'], {'country_name': 'South Korea'}).fetchall()
+        names = {r[1] for r in rows}
+        conn.close()
+        assert len({r[0] for r in rows}) == 31
+        assert 'Coreanocephalus' in names
+        assert 'Tadjikia' not in names  # Central Asian genus returned by the old buggy join
+
+
 # ═══════════════════════════════════════════════════════════════════════
 # Assertion DB — editable_entities manifest validation
 # ═══════════════════════════════════════════════════════════════════════

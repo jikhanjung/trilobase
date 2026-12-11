@@ -29,7 +29,7 @@ from pathlib import Path
 
 from db_path import find_canonical_db, find_paleocore_db
 
-ASSERTION_VERSION = "0.3.4"
+ASSERTION_VERSION = "0.3.5"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -1315,7 +1315,7 @@ def _build_queries():
         ("countries_list", "Countries with trilobite occurrences",
          "SELECT gr.id, gr.name, gr.cow_ccode as code,\n"
          "       (SELECT COUNT(DISTINCT gl.genus_id) FROM genus_locations gl\n"
-         "        WHERE gl.country_id = gr.id\n"
+         "        WHERE gl.region_id = gr.id\n"
          "           OR gl.region_id IN (SELECT id FROM pc.geographic_regions WHERE parent_id = gr.id)\n"
          "       ) as taxa_count\n"
          "FROM pc.geographic_regions gr\n"
@@ -1325,7 +1325,7 @@ def _build_queries():
         ("country_detail", "Country detail with taxa count",
          "SELECT gr.id, gr.name, gr.cow_ccode,\n"
          "       (SELECT COUNT(DISTINCT gl.genus_id) FROM genus_locations gl\n"
-         "        WHERE gl.country_id = gr.id\n"
+         "        WHERE gl.region_id = gr.id\n"
          "           OR gl.region_id IN (SELECT id FROM pc.geographic_regions WHERE parent_id = gr.id)\n"
          "       ) as taxa_count\n"
          "FROM pc.geographic_regions gr\n"
@@ -1415,11 +1415,13 @@ def _build_queries():
 
         # --- Cross-cutting ---
         ("genera_by_country", "Genera by country name",
-         "SELECT t.id, t.name, t.author, t.year, gl.region\n"
+         "SELECT DISTINCT t.id, t.name, t.author, t.year, gl.region\n"
          "FROM taxon t\n"
          "JOIN genus_locations gl ON t.id = gl.genus_id\n"
-         "JOIN pc.geographic_regions c ON gl.country_id = c.id\n"
-         "WHERE c.name = :country_name\n"
+         "JOIN pc.geographic_regions gr ON gl.region_id = gr.id\n"
+         "LEFT JOIN pc.geographic_regions p ON gr.parent_id = p.id\n"
+         "WHERE (gr.level = 'country' AND gr.name = :country_name)\n"
+         "   OR (gr.level = 'region' AND p.name = :country_name)\n"
          "ORDER BY t.name",
          '{"country_name": "text"}'),
 

@@ -530,7 +530,7 @@ def test_db(tmp_path):
     cursor.execute("""
         INSERT INTO ui_queries (name, description, sql, params_json, created_at)
         VALUES ('countries_list', 'All countries with taxa counts',
-                'SELECT c.id, c.name, c.cow_ccode as code, COUNT(DISTINCT gl.genus_id) as taxa_count FROM pc.geographic_regions c LEFT JOIN genus_locations gl ON gl.country_id = c.id WHERE c.parent_id IS NULL GROUP BY c.id ORDER BY c.name',
+                'SELECT c.id, c.name, c.cow_ccode as code, COUNT(DISTINCT gl.genus_id) as taxa_count FROM pc.geographic_regions c LEFT JOIN genus_locations gl ON gl.region_id = c.id OR gl.region_id IN (SELECT id FROM pc.geographic_regions WHERE parent_id = c.id) WHERE c.parent_id IS NULL GROUP BY c.id ORDER BY c.name',
                 NULL, '2026-02-12T00:00:00')
     """)
     cursor.execute("""
@@ -604,7 +604,7 @@ def test_db(tmp_path):
     cursor.execute("""
         INSERT INTO ui_queries (name, description, sql, params_json, created_at)
         VALUES ('country_detail', 'Country basic information with taxa count',
-                'SELECT gr.id, gr.name, gr.cow_ccode, (SELECT COUNT(DISTINCT gl.genus_id) FROM genus_locations gl WHERE gl.country_id = gr.id OR gl.region_id IN (SELECT id FROM pc.geographic_regions WHERE parent_id = gr.id)) as taxa_count FROM pc.geographic_regions gr WHERE gr.id = :country_id AND gr.parent_id IS NULL',
+                'SELECT gr.id, gr.name, gr.cow_ccode, (SELECT COUNT(DISTINCT gl.genus_id) FROM genus_locations gl WHERE gl.region_id = gr.id OR gl.region_id IN (SELECT id FROM pc.geographic_regions WHERE parent_id = gr.id)) as taxa_count FROM pc.geographic_regions gr WHERE gr.id = :country_id AND gr.parent_id IS NULL',
                 '{"country_id": "integer"}', '2026-02-14T00:00:00')
     """)
     cursor.execute("""
