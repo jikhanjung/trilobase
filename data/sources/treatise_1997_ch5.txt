@@ -172,7 +172,8 @@ Order REDLICHIIDA Richter, 1932
         Parabadiella Chang, 1966
         Shaanxia Zhang & Lin, 1980
         Sibiriaspis Repina, 1960
-      Family Menneraspidae Pokrovskaya, 1959
+      # was "Menneraspidae"; spelled Menneraspididae in Treatise 1997 (contents, p. 464)
+      Family Menneraspididae Pokrovskaya, 1959
         Menneraspis Pokrovskaya, 1959
       Family Redlichinidae Zhang & Lin, 1980
         Redlichina Lermontova, 1940
@@ -181,7 +182,8 @@ Order REDLICHIIDA Richter, 1932
         Parasajanaspis Tchernysheva, 1972
         Sajanaspis Repina, 1960
         Tungusella Repina, 1960
-      Family Chengkouaspidae Zhang & Lin, 1980
+      # was "Chengkouaspidae"; spelled Chengkouaspididae in Treatise 1997 and Jell & Adrain 2002
+      Family Chengkouaspididae Zhang & Lin, 1980
         Chengkouaspis Zhang & Lin, 1980
         Belliceps Repina, 1966
         Bulaiaspis Lermontova, 1956

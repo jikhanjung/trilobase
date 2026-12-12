@@ -116,8 +116,11 @@ def main():
     n_gl = dst.execute("SELECT COUNT(*) FROM genus_locations").fetchone()[0]
     check("genus_locations count", n_gl == 4849, f"{n_gl} (expected 4849)")
 
-    n_tr = dst.execute("SELECT COUNT(*) FROM taxon_reference").fetchone()[0]
-    check("taxon_reference count", n_tr == 4173, f"{n_tr} (expected 4173)")
+    # 4173 rows copied from the canonical DB; the build adds author+year links
+    # (match_method 'build_author_year', trilobita_references.py) on top.
+    n_tr = dst.execute("SELECT COUNT(*) FROM taxon_reference "
+                       "WHERE COALESCE(match_method, '') <> 'build_author_year'").fetchone()[0]
+    check("taxon_reference count (copied)", n_tr == 4173, f"{n_tr} (expected 4173)")
 
     # --- 2. Tree equivalence ---
     print("\n2. Tree equivalence (parent_id vs v_taxonomic_ranks)")

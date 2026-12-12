@@ -1315,7 +1315,11 @@ class TestAgnostidaOrder:
         conn.close()
 
     def test_total_assertions_count(self):
-        """Total assertions: PLACED_IN 7300 + SPELLING_OF 2 + SYNONYM_OF 1081 = 8383.
+        """Total assertions: PLACED_IN 7313 + SPELLING_OF 2 + SYNONYM_OF 1081 = 8396.
+
+        0.3.8: +13 PLACED_IN — each Treatise "Subfamily/Family UNCERTAIN" is its
+        own placeholder under its own parent (previously one shared taxon, whose
+        repeated placements were dropped).
 
         0.3.6: -5 PLACED_IN (merged junior families no longer fall back to
         Uncertain), +5 Adrain 2011 family synonyms, +2 alternative seniors
@@ -1324,7 +1328,7 @@ class TestAgnostidaOrder:
         conn = sqlite3.connect(self.DB_PATH)
         cursor = conn.cursor()
         cursor.execute("SELECT COUNT(*) FROM assertion")
-        assert cursor.fetchone()[0] == 8383
+        assert cursor.fetchone()[0] == 8396
         conn.close()
 
 
@@ -2055,3 +2059,105 @@ class TestAuthorityParsing:
             "SELECT name, author, year FROM taxon WHERE name IN ('Arctomeristina', 'Eurythyris') ORDER BY name").fetchall()
         conn.close()
         assert rows == [('Arctomeristina', 'AMSDEN', '1978'), ('Eurythyris', 'CLOUD', '1942')]
+
+
+class TestTreatiseProfilesReview:
+    """trilobita 0.3.8: fixes from the external review of profiles 2/3 (devlog 150)."""
+
+    def _conn(self):
+        return sqlite3.connect(_latest_pkg_db('trilobita'))
+
+    def _parent_path(self, conn, profile, name, depth=2):
+        tid = conn.execute("SELECT id FROM taxon WHERE name = ? AND rank = 'Genus'",
+                           (name,)).fetchone()[0]
+        out = []
+        for _ in range(depth):
+            row = conn.execute("SELECT parent_id FROM classification_edge_cache "
+                               "WHERE profile_id = ? AND child_id = ?", (profile, tid)).fetchone()
+            if not row:
+                break
+            tid = row[0]
+            out.append(conn.execute("SELECT name FROM taxon WHERE id = ?", (tid,)).fetchone()[0])
+        return out
+
+    @pytest.mark.parametrize('genus,family', [
+        ('Youngia', 'Cheiruridae'), ('Eoasaphus', 'Asaphidae'), ('Charchaqia', 'Asaphidae')])
+    def test_uncertain_subfamily_stays_under_its_family(self, genus, family):
+        """Each 'Subfamily UNCERTAIN' is its own container (was one shared taxon,
+        all under Protolenidae in 1959 / Agnostidae in 1997)."""
+        conn = self._conn()
+        for profile in (2, 3):
+            assert self._parent_path(conn, profile, genus) == ['Uncertain', family]
+        conn.close()
+
+    def test_protolenidae_has_only_protolenid_genera(self):
+        conn = self._conn()
+        n = conn.execute("""
+            SELECT COUNT(*) FROM classification_edge_cache e
+            JOIN taxon g ON g.id = e.child_id JOIN taxon u ON u.id = e.parent_id
+            JOIN classification_edge_cache e2 ON e2.child_id = u.id AND e2.profile_id = 2
+            JOIN taxon f ON f.id = e2.parent_id
+            WHERE e.profile_id = 2 AND f.name = 'Protolenidae'
+              AND g.name IN ('Youngia', 'Eoasaphus', 'Ancyropyge', 'Proetides', 'Scharyia')""").fetchone()[0]
+        conn.close()
+        assert n == 0
+
+    def test_1959_redlichiida_replaced_in_1997_profile(self):
+        """Redlichiida is 'comprehensive' in 1997 ch5: no 1959-only taxa remain."""
+        conn = self._conn()
+        left = [n for (n,) in conn.execute("""
+            SELECT t.name FROM classification_edge_cache e JOIN taxon t ON t.id = e.child_id
+            WHERE e.profile_id = 3 AND t.name IN ('Redlichiacea', 'Paradoxidacea',
+                'Centropleurinae', 'Metadoxidinae', 'Xystridurinae', 'Daguinaspididae')""")]
+        conn.close()
+        assert left == []
+
+    def test_unrecognizable_is_not_a_genus(self):
+        conn = self._conn()
+        assert conn.execute("SELECT COUNT(*) FROM taxon WHERE name = 'Unrecognizable' "
+                            "AND rank = 'Genus'").fetchone()[0] == 0
+        assert self._parent_path(conn, 2, 'Asaphelloides') == ['Unrecognizable', 'Asaphidae']
+        conn.close()
+
+    def test_1997_family_spellings(self):
+        conn = self._conn()
+        names = {n for (n,) in conn.execute("""
+            SELECT t.name FROM classification_edge_cache e JOIN taxon t ON t.id = e.child_id
+            WHERE e.profile_id = 3 AND t.rank = 'Family'""")}
+        conn.close()
+        assert {'Menneraspididae', 'Chengkouaspididae'} <= names
+        assert not {'Menneraspidae', 'Chengkouaspidae'} & names
+
+
+class TestTrilobitaBibliographyRepair:
+    """trilobita 0.3.8: Jell & Adrain 2002 bibliography repairs (devlog 150)."""
+
+    def _q(self, sql, params=()):
+        conn = sqlite3.connect(_latest_pkg_db('trilobita'))
+        rows = conn.execute(sql, params).fetchall()
+        conn.close()
+        return rows
+
+    def test_no_garbled_czech_authors(self):
+        assert self._q("""SELECT authors FROM reference WHERE authors LIKE '%PIBYL%'
+                          OR authors LIKE '%.NAJDR%' OR authors LIKE '%˛%'
+                          OR authors LIKE '%!%'""") == []
+
+    def test_no_cross_reference_entries(self):
+        assert self._q("SELECT raw_entry FROM reference WHERE raw_entry LIKE '% see %.' "
+                       "AND LENGTH(raw_entry) < 40") == []
+
+    def test_pribyl_works_not_under_prentice(self):
+        assert self._q("SELECT COUNT(*) FROM reference WHERE authors LIKE 'PRENTICE%'") == [(1,)]
+
+    @pytest.mark.parametrize('genus,author,year', [
+        ('Berabichia', 'GEYER', 1990), ('Asthenopsis', 'WHITEHOUSE', 1939),
+        ('Scharyia', 'PŘIBYL', 1946), ('Acadoparadoxides', 'ŠNAJDR', 1957),
+        ('Agnostus', 'BRONGNIART', 1822), ('Redlichia', 'COSSMANN', 1902),
+        ('Kueichowia', 'LU', 1942)])
+    def test_original_description_linked(self, genus, author, year):
+        rows = self._q("""
+            SELECT r.authors, r.year FROM taxon t
+            JOIN taxon_reference x ON x.taxon_id = t.id AND x.relationship_type = 'original_description'
+            JOIN reference r ON r.id = x.reference_id WHERE t.name = ?""", (genus,))
+        assert len(rows) == 1 and rows[0][0].startswith(author) and rows[0][1] == year

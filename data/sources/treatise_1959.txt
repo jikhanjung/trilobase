@@ -990,7 +990,8 @@ Order PTYCHOPARIIDA Swinnerton, 1915
 		  Charchaqia Troedsson, 1937
 		  Dolerobasilicus Harrington & Leanza, 1942
 		  Eoasaphus Kobayashi, 1936
-		Unrecognizable Asaphid Genera
+		# printed: "Unrecognizable Asaphid Genera" (a group under Asaphidae, not a genus)
+		Subfamily Unrecognizable
 		  Asaphelloides Kobayashi, 1937
 		  Brachyaspis Salter, 1866
 		  Columbicephalus Kobayashi, 1955
@@ -1728,7 +1729,8 @@ Order and Family UNCERTAIN
   Triarthroides Raymond, 1938
   Jonotus Meyer, 1848
   Piliolites Cozzens, 1848
-Unrecognizable Genera
+# printed: "Unrecognizable Genera" (a group under Trilobita, not a genus)
+Order Unrecognizable
   Acheilus Clark in Raymond, 1924
   Aligerites Howell, 1942
   Alloctops Rafinesque, 1832

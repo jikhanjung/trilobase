@@ -28,8 +28,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from db_path import find_canonical_db, find_paleocore_db
+from trilobita_references import repair_references, relink_original_descriptions
 
-ASSERTION_VERSION = "0.3.7"
+ASSERTION_VERSION = "0.3.8"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -428,6 +429,10 @@ def copy_taxon(src, dst):
                            raw_entry, created_at)
         VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
     """, rows)
+    # JA2002 "Family UNCERTAIN" is a placeholder; spell it like the Treatise
+    # placeholders ("Uncertain") so the two do not differ only by case.
+    dst.execute("UPDATE taxon SET name = 'Uncertain', is_placeholder = 1 "
+                "WHERE name = 'UNCERTAIN' AND rank = 'Family'")
     # Fix UCAMB → UCAM typo (Cyclagnostus)
     dst.execute("UPDATE taxon SET temporal_code = 'UCAM' WHERE temporal_code = 'UCAMB'")
     return len(rows)
@@ -886,6 +891,36 @@ def import_canonical_opinions(src, dst):
     return count
 
 
+# Placeholder groups ("Subfamily UNCERTAIN", "Unrecognizable … Genera") are not
+# taxa: each one in a Treatise source is a separate container under its own
+# parent. Sharing one taxon per (name, rank) gave it a single parent per
+# profile, so genera from every "Subfamily UNCERTAIN" in the book ended up
+# under the first one (Protolenidae in 1959, Agnostidae in 1997).
+PLACEHOLDER_NAMES = {"uncertain": "Uncertain", "unrecognizable": "Unrecognizable",
+                     "indet": "Indet"}
+_placeholder_cache = {}  # (display_name, rank, parent_id) -> taxon id
+
+
+def placeholder_display_name(name):
+    low = name.lower()
+    if low in PLACEHOLDER_NAMES:
+        return PLACEHOLDER_NAMES[low]
+    if " and " in low and low.endswith(" uncertain"):  # "Order and family uncertain"
+        return name
+    return None
+
+
+def placeholder_taxon(dst, display_name, rank, parent_id):
+    key = (display_name, rank, parent_id)
+    if key not in _placeholder_cache:
+        cur = dst.execute("""
+            INSERT INTO taxon (name, rank, is_placeholder, is_valid, created_at)
+            VALUES (?, ?, 1, 1, CURRENT_TIMESTAMP)
+        """, (display_name, rank))
+        _placeholder_cache[key] = cur.lastrowid
+    return _placeholder_cache[key]
+
+
 def process_source_treatise(dst, source_file, ref_id,
                             taxon_index, name_index, new_taxa_cache):
     """Process a Treatise source file, generating non-accepted PLACED_IN assertions.
@@ -907,21 +942,32 @@ def process_source_treatise(dst, source_file, ref_id,
     edges.append((trilobita_id, arthropoda_id))
     asserted_children.add(trilobita_id)
 
+    # The parent of a line is the most recent line with the parent's name and
+    # rank, so resolve it to the taxon that line produced (placeholders differ).
+    last_line_id = {}
+
     for p in placements:
-        child_id = resolve_taxon(
-            p["name"], p["rank"], dst, taxon_index, name_index, new_taxa_cache)
-
-        if child_id in asserted_children:
-            continue
-
         # Determine parent
         if p["parent_name"]:
-            parent_id = resolve_taxon(
-                p["parent_name"], p["parent_rank"], dst,
-                taxon_index, name_index, new_taxa_cache)
+            parent_id = last_line_id.get((p["parent_name"].lower(), p["parent_rank"]))
+            if parent_id is None:
+                parent_id = resolve_taxon(
+                    p["parent_name"], p["parent_rank"], dst,
+                    taxon_index, name_index, new_taxa_cache)
         elif p["rank"] == "Order":
             parent_id = trilobita_id
         else:
+            parent_id = None
+
+        display = placeholder_display_name(p["name"])
+        if display and parent_id is not None:
+            child_id = placeholder_taxon(dst, display, p["rank"], parent_id)
+        else:
+            child_id = resolve_taxon(
+                p["name"], p["rank"], dst, taxon_index, name_index, new_taxa_cache)
+        last_line_id[(p["name"].lower(), p["rank"])] = child_id
+
+        if child_id in asserted_children or parent_id is None:
             continue
 
         dst.execute("""
@@ -1017,14 +1063,6 @@ def build_profiles(dst, default_edges, t1959_edges,
     ch4_root_parents = ch4_parents - ch4_taxa  # parents outside the ch4 scope
     ch5_root_parents = ch5_parents - ch5_taxa
 
-    # Replace: delete 1959 edges for taxa in scope, then insert 1997 edges
-    # For comprehensive scope: remove all 1959 edges whose child is in the scope
-    for child_id in ch4_taxa | ch5_taxa:
-        dst.execute("""
-            DELETE FROM classification_edge_cache
-            WHERE profile_id = 3 AND child_id = ?
-        """, (child_id,))
-
     # Also remove 1959-only taxa that were children under the scope subtrees
     # (comprehensive removal: taxa in 1959 under Agnostida/Redlichiida but not in 1997)
     # We need to find the Agnostida and Redlichiida taxon IDs
@@ -1042,6 +1080,17 @@ def build_profiles(dst, default_edges, t1959_edges,
     if redlichiida_id:
         _remove_comprehensive_scope(dst, 3, redlichiida_id[0],
                                     ch5_taxa | {redlichiida_id[0]})
+
+    # Then delete the remaining 1959 edges of taxa the 1997 chapters place.
+    # This must come after the subtree removal above: deleting e.g. the
+    # Redlichiina edge first disconnected the 1959 subtree from Redlichiida,
+    # so its 1959-only taxa (Redlichiacea, Paradoxidacea, ...) were never
+    # reached and stayed in the profile.
+    for child_id in ch4_taxa | ch5_taxa:
+        dst.execute("""
+            DELETE FROM classification_edge_cache
+            WHERE profile_id = 3 AND child_id = ?
+        """, (child_id,))
 
     # Insert 1997 edges
     dst.executemany("""
@@ -3190,6 +3239,15 @@ def main():
     dst.commit()
     for tbl, cnt in jcounts.items():
         print(f"   → {tbl}: {cnt}")
+
+    print("   Repairing bibliography (merged entries, Czech letters, years)...")
+    rcounts = repair_references(
+        dst, SOURCES.parent / "Jell_and_Adrain_2002_Literature_Cited.txt")
+    for k, v in rcounts.items():
+        print(f"   → {k}: {v}")
+    n_relinked = relink_original_descriptions(dst)
+    dst.commit()
+    print(f"   → genera linked to original description by author+year: {n_relinked}")
 
     # 10. Views
     print("\n9. Creating compatibility views...")
