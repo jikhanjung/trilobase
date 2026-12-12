@@ -20,7 +20,7 @@ trilobase/
 ├── pytest.ini                        # pytest config (testpaths = tests)
 ├── requirements.txt                  # scoda-engine dependency
 ├── db/                               # Databases (git tracked, versioned filenames)
-│   ├── trilobita-0.3.11.db           # ★ 메인 DB (assertion-centric)
+│   ├── trilobita-0.3.12.db           # ★ 메인 DB (assertion-centric)
 │   ├── brachiopoda-0.2.10.db        # Brachiopod DB (Treatise 1965 & 2000-2006)
 │   ├── graptolithina-0.1.6.db      # Graptolite DB (Treatise 1955/1970/2023)
 │   ├── chelicerata-0.1.4.db        # Chelicerate DB (Treatise 1955, Part P)
@@ -54,7 +54,7 @@ trilobase/
 │   └── archive/                     # 레거시 스크립트 보관
 ├── tests/
 │   ├── conftest.py                  # Shared fixtures
-│   └── test_trilobase.py            # Trilobase domain tests (208)
+│   └── test_trilobase.py            # Trilobase domain tests (217)
 ├── vendor/                           # Third-party reference data
 ├── devlog/                           # 작업 기록
 │   ├── YYYYMMDD_NNN_*.md           # 작업 로그
