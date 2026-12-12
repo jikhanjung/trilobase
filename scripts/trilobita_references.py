@@ -80,7 +80,7 @@ def _title_from(text):
     body = _DITTO.sub("", text, count=1).strip()
     am = _AUTHOR_LINE.match(text)
     if am:
-        body = text[am.end():].strip()
+        body = text[am.end():].lstrip(" .,")  # "PŘIBYL, A. 1946. O nekolika ..."
     m = re.search(r"\.\s", body)
     return (body[:m.start()] if m else body).strip()
 

@@ -30,7 +30,7 @@ from pathlib import Path
 from db_path import find_canonical_db, find_paleocore_db
 from trilobita_references import repair_references, relink_original_descriptions
 
-ASSERTION_VERSION = "0.3.9"
+ASSERTION_VERSION = "0.3.10"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"

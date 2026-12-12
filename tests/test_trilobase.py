@@ -2165,6 +2165,10 @@ class TestTrilobitaBibliographyRepair:
         assert self._q("SELECT raw_entry FROM reference WHERE raw_entry LIKE '% see %.' "
                        "AND LENGTH(raw_entry) < 40") == []
 
+    def test_split_entries_have_titles(self):
+        assert self._q("SELECT authors, year FROM reference WHERE id > 2135 "
+                       "AND COALESCE(title, '') = ''") == []
+
     def test_pribyl_works_not_under_prentice(self):
         assert self._q("SELECT COUNT(*) FROM reference WHERE authors LIKE 'PRENTICE%'") == [(1,)]
 
