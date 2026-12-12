@@ -1315,12 +1315,13 @@ class TestAgnostidaOrder:
         conn.close()
 
     def test_total_assertions_count(self):
-        """Total assertions: PLACED_IN 7317 + SPELLING_OF 2 + SYNONYM_OF 1194 = 8513.
+        """Total assertions: PLACED_IN 7346 + SPELLING_OF 2 + SYNONYM_OF 1194 + RANK_AS 29 = 8571.
 
         0.3.8: +13 PLACED_IN — each Treatise "Subfamily/Family UNCERTAIN" is its
         own placeholder under its own parent (previously one shared taxon, whose
         repeated placements were dropped); 1997 ch4/ch5 regenerated from the PDF.
         0.3.11: +113 SYNONYM_OF from the Treatise 1997 synonym lines.
+        0.3.12: +29 RANK_AS Subgenus and +29 PLACED_IN for the 1997 subgenera.
 
         0.3.6: -5 PLACED_IN (merged junior families no longer fall back to
         Uncertain), +5 Adrain 2011 family synonyms, +2 alternative seniors
@@ -1329,7 +1330,7 @@ class TestAgnostidaOrder:
         conn = sqlite3.connect(self.DB_PATH)
         cursor = conn.cursor()
         cursor.execute("SELECT COUNT(*) FROM assertion")
-        assert cursor.fetchone()[0] == 8513
+        assert cursor.fetchone()[0] == 8571
         conn.close()
 
 
@@ -2117,7 +2118,7 @@ class TestTreatiseProfilesReview:
         conn = self._conn()
         assert conn.execute("SELECT COUNT(*) FROM taxon WHERE name = 'Unrecognizable' "
                             "AND rank = 'Genus'").fetchone()[0] == 0
-        assert self._parent_path(conn, 2, 'Asaphelloides') == ['Unrecognizable', 'Asaphidae']
+        assert self._parent_path(conn, 2, 'Asaphelloides') == ['Unrecognizable Asaphid Genera', 'Asaphidae']
         conn.close()
 
     def test_1997_family_spellings_as_printed(self):
@@ -2224,3 +2225,52 @@ class TestTreatise1997Synonyms:
         assert self._q("SELECT COUNT(*) FROM assertion a JOIN reference r ON r.id = a.reference_id "
                        "WHERE a.predicate = 'SYNONYM_OF' AND r.year = 1997 "
                        "AND r.title LIKE 'Classification of the %'") == [(113,)]
+
+
+class TestTreatise1997Subgenera:
+    """trilobita 0.3.12: 1997 subgenera as cited RANK_AS/PLACED_IN (devlog 153)."""
+
+    def _q(self, sql, params=()):
+        conn = sqlite3.connect(_latest_pkg_db('trilobita'))
+        rows = conn.execute(sql, params).fetchall()
+        conn.close()
+        return rows
+
+    def test_resserops_subgenus_of_perrector_fide_1997(self):
+        rows = self._q("""
+            SELECT a.predicate, COALESCE(o.name, a.value_text) FROM assertion a
+            JOIN taxon t ON t.id = a.subject_taxon_id LEFT JOIN taxon o ON o.id = a.object_taxon_id
+            JOIN reference r ON r.id = a.reference_id
+            WHERE t.name = 'Resserops' AND r.authors LIKE 'PALMER%' AND r.year = 1997""")
+        assert sorted(rows) == [('PLACED_IN', 'Perrector'), ('RANK_AS', 'Subgenus')]
+
+    @pytest.mark.parametrize('sub,genus', [('Resserops', 'Perrector'), ('Richterops', 'Perrector'),
+                                           ('Homagnostus', 'Agnostus')])
+    def test_subgenus_under_genus_in_1997_profile(self, sub, genus):
+        assert self._q("""
+            SELECT p.name FROM classification_edge_cache e JOIN taxon t ON t.id = e.child_id
+            JOIN taxon p ON p.id = e.parent_id
+            WHERE e.profile_id = 3 AND t.name = ? AND t.rank = 'Genus'""", (sub,)) == [(genus,)]
+
+    def test_default_profile_keeps_genus(self):
+        assert self._q("""
+            SELECT p.name FROM classification_edge_cache e JOIN taxon t ON t.id = e.child_id
+            JOIN taxon p ON p.id = e.parent_id
+            WHERE e.profile_id = 1 AND t.name = 'Resserops'""") == [('Saukiandidae',)]
+
+    def test_count(self):
+        assert self._q("SELECT COUNT(*) FROM assertion WHERE predicate = 'RANK_AS' "
+                       "AND value_text = 'Subgenus'") == [(29,)]
+
+    def test_unrecognizable_group_label(self):
+        assert self._q("""
+            SELECT p.name FROM classification_edge_cache e JOIN taxon t ON t.id = e.child_id
+            JOIN taxon p ON p.id = e.parent_id
+            WHERE e.profile_id = 3 AND t.name = 'Eomalungia'""") == [('Unrecognizable Redlichioid Genera',)]
+
+    @pytest.mark.parametrize('genus,suffix', [('Eodaguinaspis', 'a'), ('Eoshumardia', 'c')])
+    def test_hupe_1953_suffix(self, genus, suffix):
+        assert self._q("""
+            SELECT r.authors, r.year, r.year_suffix FROM taxon t
+            JOIN taxon_reference x ON x.taxon_id = t.id AND x.relationship_type = 'original_description'
+            JOIN reference r ON r.id = x.reference_id WHERE t.name = ?""", (genus,)) == [('HUPE, P.,', 1953, suffix)]

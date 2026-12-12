@@ -31,7 +31,7 @@ from db_path import find_canonical_db, find_paleocore_db
 from trilobita_references import repair_references, relink_original_descriptions
 from treatise_synonyms import parse_treatise_synonym
 
-ASSERTION_VERSION = "0.3.11"
+ASSERTION_VERSION = "0.3.12"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -150,6 +150,13 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
     for raw_line in body.splitlines():
         # Skip empty lines and comments
         stripped = raw_line.strip()
+        # "# subgenus (not built): P. (Resserops) RICHTER & RICHTER, 1940"
+        # under a genus line: kept as data on that genus.
+        sg = re.match(r'^#\s*subgenus \(not built\):\s*\??[A-Z][a-z]*\.\s*\(([A-Z][a-z]+)\)\s*(.*)$',
+                      stripped)
+        if sg and placements and placements[-1]["rank"] == "Genus":
+            placements[-1]["subgenera"].append({"name": sg.group(1), "authority": sg.group(2)})
+            continue
         if not stripped or stripped.startswith("#"):
             continue
 
@@ -281,6 +288,7 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
             "parent_rank": parent_rank,
             "status": status,
             "synonyms": [],
+            "subgenera": [],
         })
 
     return placements
@@ -924,6 +932,39 @@ def placeholder_taxon(dst, display_name, rank, parent_id):
 
 
 TREATISE_SYNONYM_COUNTS = {"inserted": 0, "junior_not_in_db": 0, "skipped": 0}
+TREATISE_SUBGENUS_COUNTS = {"inserted": 0, "nominate": 0, "not_in_db": 0}
+
+
+def _insert_treatise_subgenera(dst, placement, genus_id, ref_id, taxon_index):
+    """A Treatise subgenus line ("P. (Resserops) ...") under genus P.: the
+    source ranks the name as a subgenus of P (RANK_AS Subgenus + PLACED_IN P,
+    cited to the chapter). JA2002 may hold the same name as a genus or a
+    synonym; that difference stays visible as two sources' assertions.
+    The nominate subgenus (P. (Perrector)) is the genus itself and is skipped.
+    Returns profile edges (subgenus -> genus).
+    """
+    edges = []
+    for sg in placement["subgenera"]:
+        sub_id = taxon_index.get((sg["name"].lower(), "genus"))
+        if sub_id is None:
+            TREATISE_SUBGENUS_COUNTS["not_in_db"] += 1
+            continue
+        if sub_id == genus_id:
+            TREATISE_SUBGENUS_COUNTS["nominate"] += 1
+            continue
+        dst.execute("""
+            INSERT INTO assertion (subject_taxon_id, predicate, value_text,
+                                   reference_id, assertion_status, curation_confidence)
+            VALUES (?, 'RANK_AS', 'Subgenus', ?, 'asserted', 'high')
+        """, (sub_id, ref_id))
+        dst.execute("""
+            INSERT INTO assertion (subject_taxon_id, predicate, object_taxon_id,
+                                   reference_id, assertion_status, curation_confidence, notes)
+            VALUES (?, 'PLACED_IN', ?, ?, 'asserted', 'high', 'as subgenus')
+        """, (sub_id, genus_id, ref_id))
+        edges.append((sub_id, genus_id))
+        TREATISE_SUBGENUS_COUNTS["inserted"] += 1
+    return edges
 
 
 def _insert_treatise_synonyms(dst, placement, senior_id, ref_id, taxon_index, name_index):
@@ -1003,6 +1044,9 @@ def process_source_treatise(dst, source_file, ref_id,
             parent_id = None
 
         display = placeholder_display_name(p["name"])
+        # "Family Unrecognizable Redlichioid Genera": keep the printed group label
+        if display == "Unrecognizable" and p["author"].endswith("Genera"):
+            display = f"Unrecognizable {p['author']}"
         if display and parent_id is not None:
             child_id = placeholder_taxon(dst, display, p["rank"], parent_id)
         else:
@@ -1012,6 +1056,8 @@ def process_source_treatise(dst, source_file, ref_id,
 
         if p["synonyms"] and not display:
             _insert_treatise_synonyms(dst, p, child_id, ref_id, taxon_index, name_index)
+        if p["subgenera"] and not display:
+            edges.extend(_insert_treatise_subgenera(dst, p, child_id, ref_id, taxon_index))
 
         if child_id in asserted_children or parent_id is None:
             continue
@@ -3269,6 +3315,7 @@ def main():
     dst.commit()
     print(f"   → {len(t1997_ch5_edges)} edges")
     print(f"   → Treatise synonyms: {TREATISE_SYNONYM_COUNTS}")
+    print(f"   → Treatise subgenera: {TREATISE_SUBGENUS_COUNTS}")
 
     # 7. New taxa summary
     if new_taxa_cache:

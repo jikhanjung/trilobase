@@ -35,6 +35,13 @@ AUTHOR_FIXES = [
     ("COSSMAN, M.", "COSSMANN, M."),
 ]
 
+# Genera whose JA2002 year has no suffix although the author published several
+# works that year. Checked against the literature (PaperMeister doc ids).
+YEAR_SUFFIX_OVERRIDES = {
+    "Eodaguinaspis": "a",  # Hupé 1953a; Basse 2012, Trilobites Africae p. 58 (doc 2365)
+    "Eoshumardia": "c",    # Hupé 1953, p. 242 = 1953c (Traité pp. 44-246); Zhu & Peng 2006 (doc 7407)
+}
+
 _DITTO = re.compile(r"^(\d{4})([a-z]?)\s*[.,]")
 _YEAR = re.compile(r"\b(1[5-9]\d\d|20[0-2]\d)([a-z])?\b")
 
@@ -233,7 +240,7 @@ def relink_original_descriptions(dst):
         refs.append((rid, surnames(authors), y1, y2, suffix or ""))
 
     genera = dst.execute("""
-        SELECT t.id, t.author, t.year, COALESCE(t.year_suffix, '')
+        SELECT t.id, t.author, t.year, COALESCE(t.year_suffix, ''), t.name
         FROM taxon t
         WHERE t.rank = 'Genus' AND t.author IS NOT NULL AND t.year GLOB '[0-9][0-9][0-9][0-9]*'
           AND NOT EXISTS (SELECT 1 FROM taxon_reference r
@@ -242,9 +249,9 @@ def relink_original_descriptions(dst):
     """).fetchall()
 
     linked = 0
-    for tid, author, year, suffix in genera:
+    for tid, author, year, suffix, name in genera:
         ym = re.match(r"(\d{4})([a-z]?)", year)
-        y, suffix = int(ym.group(1)), suffix or ym.group(2)
+        y, suffix = int(ym.group(1)), suffix or ym.group(2) or YEAR_SUFFIX_OVERRIDES.get(name, "")
         names, et_al = _work_authors(author)
         if not names:
             continue

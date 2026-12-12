@@ -256,7 +256,7 @@ Order REDLICHIIDA Richter, 1932
         Paratungusella REPINA & others, 1964 [*P. triangulata]
         Sarassina ROMANENKO in POSPELOV & ROMANENKO, 1980 [*S. alutacea]
       # Family UNCERTAIN in the regenerated file; kept apart from the Family UNCERTAIN above
-      Family Unrecognizable
+      Family Unrecognizable Redlichioid Genera
         # printed: Unrecognizable Redlichioid Genera
         Eomalungia S. LI, 1978 [*E. latilimbata]
         Fandianaspis S. LI, 1978 [*F. fandianensis]
