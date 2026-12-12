@@ -29,8 +29,9 @@ from pathlib import Path
 
 from db_path import find_canonical_db, find_paleocore_db
 from trilobita_references import repair_references, relink_original_descriptions
+from treatise_synonyms import parse_treatise_synonym
 
-ASSERTION_VERSION = "0.3.10"
+ASSERTION_VERSION = "0.3.11"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -160,6 +161,7 @@ def parse_hierarchy_body(body: str, default_leaf_rank="Genus"):
             predicate = "SYNONYM_OF" if marker == "=" else "SPELLING_OF"
             target, alt_targets, detail = parse_synonym_text(syn_text)
             placements[-1]["synonyms"].append({
+                "raw": syn_text,
                 "predicate": predicate,
                 "target": target,
                 "alt_targets": alt_targets,
@@ -921,6 +923,47 @@ def placeholder_taxon(dst, display_name, rank, parent_id):
     return _placeholder_cache[key]
 
 
+TREATISE_SYNONYM_COUNTS = {"inserted": 0, "junior_not_in_db": 0, "skipped": 0}
+
+
+def _insert_treatise_synonyms(dst, placement, senior_id, ref_id, taxon_index, name_index):
+    """Treatise synonym lines ("= Junior AUTHOR, YEAR" under the senior name)
+    become ``junior SYNONYM_OF senior`` (``~``: SPELLING_OF), cited to the
+    Treatise chapter.
+
+    They are opinions of that source only: genus validity is derived from
+    JA2002 before the Treatise sources are read, and no taxon is created or
+    changed here. A junior name not in the DB is skipped.
+    """
+    for syn in placement["synonyms"]:
+        parsed = parse_treatise_synonym(syn["raw"])
+        if not parsed:
+            TREATISE_SYNONYM_COUNTS["skipped"] += 1
+            continue
+        key = (parsed["name"].lower(), "genus")
+        junior_id = taxon_index.get(key)
+        if junior_id is None:
+            hit = name_index.get(parsed["name"].lower())
+            junior_id = hit[0] if hit and hit[1] == "Genus" else None
+        if junior_id is None:
+            TREATISE_SYNONYM_COUNTS["junior_not_in_db"] += 1
+            continue
+        if junior_id == senior_id:
+            TREATISE_SYNONYM_COUNTS["skipped"] += 1
+            continue
+        status = parsed["status"]
+        if "questionable" in parsed["detail"]:
+            status = "questionable"
+        dst.execute("""
+            INSERT INTO assertion
+                (subject_taxon_id, predicate, object_taxon_id, reference_id,
+                 assertion_status, curation_confidence, synonym_type, notes)
+            VALUES (?, ?, ?, ?, ?, 'high', ?, ?)
+        """, (junior_id, syn["predicate"], senior_id, ref_id, status,
+              parsed["synonym_type"] or None, parsed["detail"] or None))
+        TREATISE_SYNONYM_COUNTS["inserted"] += 1
+
+
 def process_source_treatise(dst, source_file, ref_id,
                             taxon_index, name_index, new_taxa_cache):
     """Process a Treatise source file, generating non-accepted PLACED_IN assertions.
@@ -966,6 +1009,9 @@ def process_source_treatise(dst, source_file, ref_id,
             child_id = resolve_taxon(
                 p["name"], p["rank"], dst, taxon_index, name_index, new_taxa_cache)
         last_line_id[(p["name"].lower(), p["rank"])] = child_id
+
+        if p["synonyms"] and not display:
+            _insert_treatise_synonyms(dst, p, child_id, ref_id, taxon_index, name_index)
 
         if child_id in asserted_children or parent_id is None:
             continue
@@ -3222,6 +3268,7 @@ def main():
         taxon_index, name_index, new_taxa_cache)
     dst.commit()
     print(f"   → {len(t1997_ch5_edges)} edges")
+    print(f"   → Treatise synonyms: {TREATISE_SYNONYM_COUNTS}")
 
     # 7. New taxa summary
     if new_taxa_cache:

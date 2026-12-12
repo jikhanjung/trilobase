@@ -1315,11 +1315,12 @@ class TestAgnostidaOrder:
         conn.close()
 
     def test_total_assertions_count(self):
-        """Total assertions: PLACED_IN 7317 + SPELLING_OF 2 + SYNONYM_OF 1081 = 8400.
+        """Total assertions: PLACED_IN 7317 + SPELLING_OF 2 + SYNONYM_OF 1194 = 8513.
 
         0.3.8: +13 PLACED_IN — each Treatise "Subfamily/Family UNCERTAIN" is its
         own placeholder under its own parent (previously one shared taxon, whose
         repeated placements were dropped); 1997 ch4/ch5 regenerated from the PDF.
+        0.3.11: +113 SYNONYM_OF from the Treatise 1997 synonym lines.
 
         0.3.6: -5 PLACED_IN (merged junior families no longer fall back to
         Uncertain), +5 Adrain 2011 family synonyms, +2 alternative seniors
@@ -1328,7 +1329,7 @@ class TestAgnostidaOrder:
         conn = sqlite3.connect(self.DB_PATH)
         cursor = conn.cursor()
         cursor.execute("SELECT COUNT(*) FROM assertion")
-        assert cursor.fetchone()[0] == 8400
+        assert cursor.fetchone()[0] == 8513
         conn.close()
 
 
@@ -2183,3 +2184,43 @@ class TestTrilobitaBibliographyRepair:
             JOIN taxon_reference x ON x.taxon_id = t.id AND x.relationship_type = 'original_description'
             JOIN reference r ON r.id = x.reference_id WHERE t.name = ?""", (genus,))
         assert len(rows) == 1 and rows[0][0].startswith(author) and rows[0][1] == year
+
+
+class TestTreatise1997Synonyms:
+    """trilobita 0.3.11: Treatise 1997 synonym lines as cited opinions (devlog 152)."""
+
+    def _q(self, sql, params=()):
+        conn = sqlite3.connect(_latest_pkg_db('trilobita'))
+        rows = conn.execute(sql, params).fetchall()
+        conn.close()
+        return rows
+
+    def _fide(self, junior, senior):
+        return {r for (r,) in self._q("""
+            SELECT r.authors FROM assertion a
+            JOIN taxon s ON s.id = a.subject_taxon_id JOIN taxon o ON o.id = a.object_taxon_id
+            JOIN reference r ON r.id = a.reference_id
+            WHERE a.predicate = 'SYNONYM_OF' AND s.name = ? AND o.name = ?""", (junior, senior))}
+
+    def test_direction_junior_to_senior(self):
+        assert any(a.startswith('SHERGOLD') for a in self._fide('Battus', 'Agnostus'))
+        assert self._fide('Agnostus', 'Battus') == set()
+
+    def test_redlichiida_synonym_cited_to_ch5(self):
+        assert any(a.startswith('PALMER') for a in self._fide('Mesodema', 'Redlichia'))
+
+    def test_validity_still_from_ja2002(self):
+        """Mesodema is valid in JA2002; the 1997 opinion does not change that."""
+        assert self._q("SELECT is_valid FROM taxon WHERE name = 'Mesodema' "
+                       "AND rank = 'Genus'") == [(1,)]
+
+    def test_questionable_synonym(self):
+        assert self._q("""
+            SELECT a.assertion_status FROM assertion a
+            JOIN taxon s ON s.id = a.subject_taxon_id JOIN taxon o ON o.id = a.object_taxon_id
+            WHERE s.name = 'Canotagnostus' AND o.name = 'Acidusus'""") == [('questionable',)]
+
+    def test_count(self):
+        assert self._q("SELECT COUNT(*) FROM assertion a JOIN reference r ON r.id = a.reference_id "
+                       "WHERE a.predicate = 'SYNONYM_OF' AND r.year = 1997 "
+                       "AND r.title LIKE 'Classification of the %'") == [(113,)]
