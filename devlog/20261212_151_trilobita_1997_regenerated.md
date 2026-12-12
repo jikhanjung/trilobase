@@ -60,7 +60,9 @@
   - Scharyia: 원기재 PŘIBYL 1946
   - genera_by_country("South Korea"): 31건
 
-## 0.3.10 (아직 릴리스하지 않음)
+## 0.3.10
 - 확인 중에 버그를 하나 찾았다. 저자로 시작하는 분리 항목은 연도 뒤 마침표를 건너뛰지 않아 제목이 비었다(분리 항목 34건 중 24건).
 - `_title_from()`을 고치고 테스트를 추가했다. 전체 203개 통과.
-- 서버 반영은 다음 릴리스 때 한다.
+- 사용자 요청으로 `v0.3.14`로 릴리스했다. Release 작업 성공, sha256 일치.
+- 서버 `/data`에 넣고 `docker restart scoda-server`로 재시작했다. healthy 상태이고, 엔진은 0.3.9를 무시하고 0.3.10을 불러왔다.
+- 확인: Scharyia의 원기재 제목이 "O n(kolika nov+h trilobitov+ch rodech…"로 나온다. 원본 PDF 추출에서 이미 깨진 글자다.
