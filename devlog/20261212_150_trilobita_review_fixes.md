@@ -87,3 +87,9 @@ TestTreatiseProfilesReview(9개)와 TestTrilobitaBibliographyRepair(10개)를 �
 
 ## 남은 일
 - PaperMeister 세션이 1997 ch4·ch5 원본을 다시 만들면 교체하고, trilobita 0.3.9로 내보낸다.
+
+## 릴리스 및 배포
+- 태그 `v0.3.12`, GitHub Release 작업 성공. 받은 파일의 sha256이 manifest와 일치했다.
+- paleo-server `/data`에 trilobita-0.3.8.scoda를 넣었다. 서버에서 다시 잰 sha256도 일치했다.
+- 0.3.7과 overlay는 `~/backups/scoda-server-20261212-v0312/data/`에 백업했다. annotation은 0건이다.
+- 재시작은 scoda-engine 세션이 맡는다.
