@@ -1,0 +1,47 @@
+# 151 — trilobita 0.3.9: Treatise 1997 ch4·ch5 원본 재작성
+
+## 배경
+#150에서 확인했듯이 1997 ch5 원본은 불완전했다. 속 167개에 동의어 줄이 하나도 없었고, Resserops·Anadoxides 등이 빠져 있었다. PaperMeister 세션에 ch4와 ch5를 PDF에서 다시 만들어 달라고 부탁했다.
+
+## 원본 (PaperMeister 세션 작업)
+- 출처: Treatise Part O Revised vol. 1 (PaperMeister doc 8766). ch4는 O331–O403, ch5는 O404–O482.
+- 이름·저자·모식종은 PDF 텍스트 층에서 가져왔다.
+  - 텍스트 층은 일부 쪽에서 단 순서가 섞여 있다.
+  - 그래서 텍스트 층과 OCR 배치가 다른 곳은 모두 쪽 이미지나 책의 배열 순서로 확인했다. 확인한 쪽: O358, O381, O388, O409, O414, O416, O423, O444, O449, O456, O470.
+- 속 이름은 책의 색인과 대조했다.
+- 분포와 연대는 넣지 않았다. 단이 섞여 있어 줄마다 확인할 수 없고, trilobita 빌드도 읽지 않는다.
+- 아속은 주석 줄로 두었다. 빌드는 속만 만든다.
+- nomina nuda, 기각된 속, Eodiscoidea에서 제외된 속도 주석으로 두었고 배치하지 않았다.
+
+| | 이전 | 새 원본 |
+|---|---|---|
+| ch4 속 / 동의어 줄 | 131 / 0 | 162 / 87 |
+| ch5 속 / 동의어 줄 | 167 / 0 | 172 / 28 |
+
+## 검토 항목에 대한 결과
+- **Resserops**: 이 책에서는 Perrector의 아속이다(Resseropinae, O456). 그래서 1997 프로필에 Resserops 속은 없다. Perrector가 Resseropinae 아래에 있다.
+- **Anadoxides**: Metadoxides 아래의 동의어 줄이다(Metadoxididae).
+- **Xystridura**: 이 권은 다루지 않는다("Xystriduridae (ÖPIK, 1975b) are not included…", O429). 1997 프로필에 없다.
+- **철자**: 본문 제목과 목차(O464)가 모두 MENNERASPIDAE, CHENGKOUASPIDAE로 인쇄되어 있다.
+  - #150에서 "-ididae"로 고친 것은 다른 사본(doc 8701)의 목차 OCR에 근거했고, 틀렸다.
+  - 외부 검토의 6번 지적도 같은 이유로 틀렸다. 인쇄 표기로 되돌렸다.
+- **Unrecognizable Redlichioid Genera**: Redlichioidea 아래 `Family Unrecognizable`로 두었다. 같은 상과의 `Family UNCERTAIN`과 합쳐지지 않게 하려는 것이다.
+
+## 원본에서 바뀐 배치와 철자 (쪽에서 확인)
+- Kjerulfia: Holmiinae → Callaviinae
+- Mummaspis: Biceratopsinae → Olenellinae
+- Yunnanaspis, Yunnanaspidella: Mayiellidae → Yinitidae
+- Formosagnostus: Agnostinae → Ammagnostinae
+- Iofgia → Iolgia, Tsunyidiscus/Tsunyidiscidae → Tsunydiscus/Tsunydiscidae
+- Phaldagnostus와 Phalagnostus를 서로 다른 속으로 둘 다 두었다. Euagnostus, Acadoparadoxides, Profallotaspis를 추가했다.
+
+## 결과
+- profile 3의 Redlichiida 속은 172개, Agnostida 속은 162개다. 새 원본의 속 줄 수와 같다.
+- 1959 분류군은 남아 있지 않다.
+- PLACED_IN은 7313에서 7317로 늘었다.
+- tests 202개 통과, validate 17/17.
+
+## 남은 일
+- **Treatise 동의어**: trilobita 빌드는 Treatise 원본의 동의어 줄(= …)을 읽기만 하고 assertion으로 넣지 않는다. 1959도 마찬가지다. 지금 보이는 동의어는 모두 JA2002에서 온 것이다.
+  - 1997 원본에 동의어 115줄이 생겼으니, 넣을지 정해야 한다.
+  - 넣으면 동의어 조회와 유효성 판단에 영향을 준다. 출처별로 표시하는 방식을 먼저 정해야 한다.
