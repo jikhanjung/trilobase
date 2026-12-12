@@ -335,8 +335,8 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - Treatise 1959/1997 프로필: 자리표시 분류군(Uncertain 등)을 부모마다 따로 만듦(전에는 하나를 공유해 Protolenidae/Agnostidae로 몰림). hybrid 범위 제거 순서 수정, Unrecognizable 처리, ch5 과 이름 철자
 - 참고문헌 수리(`scripts/trilobita_references.py`): 합쳐진 항목 34건 분리, 저자 오배정 66건 바로잡음, 깨진 체코어 글자 수정, 저자+연도로 원기재 연결 → 원기재 없는 유효 속 1,340 → 212
 - 0.3.9: 1997 ch4·ch5 원본을 PDF에서 다시 만들어 교체(속 162/172, 동의어 줄 87/28). 과 이름은 인쇄 표기(Menneraspidae)로 되돌림 → `devlog/20261212_151_trilobita_1997_regenerated.md`
-- 0.3.10: 분리한 참고문헌의 빈 제목 수정 (v0.3.14, 서버 운영 중)
-- 0.3.11 (미릴리스): 1997 동의어 113줄을 Treatise 출처 의견으로 수록, 유효성은 JA2002 기준 유지 → `devlog/20261212_152_trilobita_treatise_synonyms.md`
+- 0.3.10: 분리한 참고문헌의 빈 제목 수정 (v0.3.14)
+- 0.3.11 (v0.3.15, 서버 운영 중): 1997 동의어 113줄을 Treatise 출처 의견으로 수록, 유효성은 JA2002 기준 유지 → `devlog/20261212_152_trilobita_treatise_synonyms.md`
 - **다음**: 프로필별 동의어·유효성 → 계획 `devlog/20261212_P90_profile_scoped_synonymy.md` (profile 2/3 규칙, 엔진 search_taxa 처리 결정 필요)
 - **상세**: `devlog/20261212_150_trilobita_review_fixes.md`
 
