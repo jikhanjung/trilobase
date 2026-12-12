@@ -31,7 +31,7 @@ from db_path import find_canonical_db, find_paleocore_db
 from trilobita_references import repair_references, relink_original_descriptions
 from treatise_synonyms import parse_treatise_synonym
 
-ASSERTION_VERSION = "0.3.12"
+ASSERTION_VERSION = "0.3.13"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
@@ -1415,8 +1415,11 @@ def _build_queries():
 
         ("taxon_assertions", "All assertions for a specific taxon",
          "SELECT a.id as assertion_id, a.predicate, a.object_taxon_id,\n"
-         "       ot.name as object_name, ot.rank as object_rank,\n"
+         "       COALESCE(ot.name, a.value_text) as object_name, ot.rank as object_rank,\n"
+         "       a.value_text,\n"
          "       a.reference_id, r.authors as ref_authors, r.year as ref_year,\n"
+         "       r.year_suffix as ref_year_suffix,\n"
+         "       CAST(r.year AS TEXT) || COALESCE(r.year_suffix, '') as ref_year_label,\n"
          "       a.assertion_status, a.curation_confidence,\n"
          "       a.synonym_type, a.notes\n"
          "FROM assertion a\n"
@@ -1497,7 +1500,9 @@ def _build_queries():
          '{"taxon_id": "integer"}'),
 
         ("genus_bibliography", "References for a genus via taxon_reference",
-         "SELECT ref.id, ref.authors, ref.year, ref.title, ref.journal, tr.relationship_type\n"
+         "SELECT ref.id, ref.authors, ref.year, ref.year_suffix,\n"
+         "       CAST(ref.year AS TEXT) || COALESCE(ref.year_suffix, '') as year_label,\n"
+         "       ref.title, ref.journal, tr.relationship_type\n"
          "FROM taxon_reference tr\n"
          "JOIN reference ref ON ref.id = tr.reference_id\n"
          "WHERE tr.taxon_id = :taxon_id\n"
@@ -1526,8 +1531,8 @@ def _build_queries():
         ("reference_assertions", "Assertions citing a specific reference",
          "SELECT a.id, a.predicate, a.subject_taxon_id,\n"
          "       st.name as subject_name, st.rank as subject_rank,\n"
-         "       a.object_taxon_id, ot.name as object_name,\n"
-         "       a.assertion_status\n"
+         "       a.object_taxon_id, COALESCE(ot.name, a.value_text) as object_name,\n"
+         "       a.value_text, a.assertion_status\n"
          "FROM assertion a\n"
          "JOIN taxon st ON a.subject_taxon_id = st.id\n"
          "LEFT JOIN taxon ot ON a.object_taxon_id = ot.id\n"
@@ -1547,8 +1552,9 @@ def _build_queries():
         ("assertion_list", "All assertions with taxon and reference names",
          "SELECT a.id, a.predicate,\n"
          "       st.name as subject_name, st.rank as subject_rank,\n"
-         "       ot.name as object_name,\n"
-         "       r.authors as ref_authors, r.year as ref_year,\n"
+         "       COALESCE(ot.name, a.value_text) as object_name, a.value_text,\n"
+         "       r.authors as ref_authors, r.year as ref_year, r.year_suffix as ref_year_suffix,\n"
+         "       CAST(r.year AS TEXT) || COALESCE(r.year_suffix, '') as ref_year_label,\n"
          "       a.assertion_status\n"
          "FROM assertion a\n"
          "JOIN taxon st ON a.subject_taxon_id = st.id\n"
@@ -2059,7 +2065,7 @@ def _build_manifest():
                     {"key": "subject_rank", "label": "Rank", "sortable": True},
                     {"key": "object_name", "label": "Object", "sortable": True, "searchable": True},
                     {"key": "ref_authors", "label": "Reference", "sortable": True, "searchable": True},
-                    {"key": "ref_year", "label": "Year", "sortable": True},
+                    {"key": "ref_year_label", "label": "Year", "sortable": True},
                     {"key": "assertion_status", "label": "Status", "sortable": True},
                 ],
                 "default_sort": {"key": "subject_name", "direction": "asc"},
@@ -2375,9 +2381,9 @@ def _build_manifest():
                             {"key": "object_name", "label": "Object",
                              "label_map": {"key": "predicate", "map": {
                                  "PLACED_IN": "Parent", "SYNONYM_OF": "Valid Name",
-                                 "SPELLING_OF": "Correct Spelling"}}},
+                                 "SPELLING_OF": "Correct Spelling", "RANK_AS": "Rank"}}},
                             {"key": "ref_authors", "label": "Reference"},
-                            {"key": "ref_year", "label": "Year"},
+                            {"key": "ref_year_label", "label": "Year"},
                             {"key": "assertion_status", "label": "Status"},
                         ],
                         "on_row_click": {"detail_view": "taxon_detail_view", "id_key": "object_taxon_id"},
@@ -2462,7 +2468,7 @@ def _build_manifest():
                         "condition": "bibliography",
                         "columns": [
                             {"key": "authors", "label": "Authors"},
-                            {"key": "year", "label": "Year"},
+                            {"key": "year_label", "label": "Year"},
                             {"key": "title", "label": "Title", "truncate": 60},
                             {"key": "relationship_type", "label": "Relation"},
                         ],
@@ -2491,9 +2497,9 @@ def _build_manifest():
                             {"key": "object_name", "label": "Object",
                              "label_map": {"key": "predicate", "map": {
                                  "PLACED_IN": "Parent", "SYNONYM_OF": "Valid Name",
-                                 "SPELLING_OF": "Correct Spelling"}}},
+                                 "SPELLING_OF": "Correct Spelling", "RANK_AS": "Rank"}}},
                             {"key": "ref_authors", "label": "Reference"},
-                            {"key": "ref_year", "label": "Year"},
+                            {"key": "ref_year_label", "label": "Year"},
                             {"key": "assertion_status", "label": "Status"},
                         ],
                         "entity_type": "assertion",

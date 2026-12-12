@@ -2274,3 +2274,41 @@ class TestTreatise1997Subgenera:
             SELECT r.authors, r.year, r.year_suffix FROM taxon t
             JOIN taxon_reference x ON x.taxon_id = t.id AND x.relationship_type = 'original_description'
             JOIN reference r ON r.id = x.reference_id WHERE t.name = ?""", (genus,)) == [('HUPE, P.,', 1953, suffix)]
+
+
+class TestQueryColumnsReview:
+    """trilobita 0.3.13: named queries return RANK_AS values and year suffixes (devlog 154)."""
+
+    def _run(self, query_name, params):
+        conn = sqlite3.connect(_latest_pkg_db('trilobita'))
+        conn.row_factory = sqlite3.Row
+        sql = conn.execute("SELECT sql FROM ui_queries WHERE name = ?", (query_name,)).fetchone()[0]
+        rows = [dict(r) for r in conn.execute(sql, params)]
+        conn.close()
+        return rows
+
+    def _tid(self, name):
+        conn = sqlite3.connect(_latest_pkg_db('trilobita'))
+        tid = conn.execute("SELECT id FROM taxon WHERE name = ? AND rank = 'Genus'", (name,)).fetchone()[0]
+        conn.close()
+        return tid
+
+    def test_rank_as_value_in_taxon_assertions(self):
+        rows = self._run('taxon_assertions', {'taxon_id': self._tid('Resserops')})
+        rank = [r for r in rows if r['predicate'] == 'RANK_AS']
+        assert rank and rank[0]['value_text'] == 'Subgenus' and rank[0]['object_name'] == 'Subgenus'
+        assert rank[0]['ref_year_label'] == '1997'
+
+    @pytest.mark.parametrize('genus,label', [('Eodaguinaspis', '1953a'), ('Eoshumardia', '1953c')])
+    def test_year_suffix_in_genus_bibliography(self, genus, label):
+        rows = self._run('genus_bibliography', {'taxon_id': self._tid(genus)})
+        orig = [r for r in rows if r['relationship_type'] == 'original_description']
+        assert [(r['year_suffix'], r['year_label']) for r in orig] == [(label[-1], label)]
+
+    def test_assertion_list_has_labels(self):
+        conn = sqlite3.connect(_latest_pkg_db('trilobita'))
+        sql = conn.execute("SELECT sql FROM ui_queries WHERE name = 'assertion_list'").fetchone()[0]
+        cols = [d[0] for d in conn.execute(sql + " LIMIT 1").description] if 'ORDER BY' not in sql \
+            else [d[0] for d in conn.execute(f"SELECT * FROM ({sql}) LIMIT 1").description]
+        conn.close()
+        assert {'value_text', 'ref_year_suffix', 'ref_year_label'} <= set(cols)
