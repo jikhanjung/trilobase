@@ -52,3 +52,11 @@ PLACED_IN은 7317에서 7346으로, RANK_AS는 0에서 29로 늘었다.
 ## 참고
 - 아속은 profile 3에서 속 아래의 속으로 보인다(taxon.rank는 Genus). 과별 속 수 같은 집계에서 아속도 하나의 속으로 센다.
 - 아속을 집계에서 따로 셀지는 P90(프로필별 계급·유효성)과 함께 정한다.
+
+## 릴리스 및 배포
+- 사용자 요청으로 `v0.3.16`으로 릴리스했다. Release 작업 성공, sha256 일치.
+- 서버 `/data`에 넣고 `docker restart scoda-server`로 재시작했다. 상태는 healthy이고, 엔진은 0.3.11을 무시하고 0.3.12를 불러왔다.
+- 확인:
+  - genus_hierarchy(Resserops, profile 3): … Saukiandidae > Resseropinae > Perrector
+  - taxon_assertions(Resserops): PLACED_IN 1959 / JA2002 / 1997(Perrector, 'as subgenus') + RANK_AS 1997
+- **남은 점**: `taxon_assertions` 조회는 `value_text`를 돌려주지 않는다. 그래서 RANK_AS 행에 'Subgenus' 값이 보이지 않는다. 조회에 열을 추가해야 한다.
