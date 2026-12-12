@@ -3,202 +3,331 @@ reference: Shergold, J.H., Laurie, J.R. & Sun, X., 1997. Classification of the A
 scope:
   - taxon: Agnostida
     coverage: comprehensive
+notes: |
+  Regenerated 2026-12-12 from the Treatise PDF (PaperMeister doc 8766).
+  PDF pages 355-427 = printed O331-O403 (printed = PDF - 24).
+  Genus entries from the PDF text layer; parent ranks checked against the OCR layout, because the
+  text layer reads some pages out of column order. Page images checked: O358, O381.
+  Synonyms: every [= ...] the book gives, junior name first ("= Junior AUTHOR, YEAR").
+  A synonym first named as a subgenus is written with its subgenus name and "(originally X (Y))";
+  a synonym of a subgenus says "(of subgenus Y)".
+  Subgenera are comment lines ("# subgenus (not built): ..."), since the build makes genera only.
+  Nomina nuda, rejected genera and the genera excluded from Eodiscoidea are comment lines, not placed.
+  Genus lines: name, authority and type species only. Distribution and age are left out: the trilobita
+  build does not read them, and the text layer mixes columns, so they could not be checked line by line.
 ---
 
-Order AGNOSTIDA SALTER, 1864
-  Suborder AGNOSTINA SALTER, 1864
-    Superfamily Agnostoidea M'COY, 1849
-      Family Agnostidae M'COY, 1849
-        Subfamily Agnostinae M'COY, 1849
-          Agnostus BRONGNIART, 1822
-          Lotagnostus WHITEHOUSE, 1936
-          Micragnostus HOWELL, 1935
-          Oncagnostus WHITEHOUSE, 1936
-          Trilobagnostus HARRINGTON, 1938
-          Acutatagnostus ÖPIK, 1979
-          ?Ivshinagnostus ÖPIK, 1979
-          Innitagnostus ÖPIK, 1979
-          Gymnagnostus HARRINGTON, 1938
-          Formosagnostus LU & LIN, 1983
-        Subfamily Ammagnostinae ÖPIK, 1967
-          Ammagnostus ÖPIK, 1967
-          Hadragnostus ÖPIK, 1979
-          ?Kormagnostella ÖPIK, 1979
-          Kormagnostus ÖPIK, 1967
-          Proagnostus BUTTS, 1926
-        Subfamily Glyptagnostinae WHITEHOUSE, 1936
-          Glyptagnostus WHITEHOUSE, 1936
-          Agnostardis ÖPIK, 1963
-        Subfamily Uncertain
-          Acmarhachis RESSER, 1938
-          Connagnostus ÖPIK, 1967
-          Aistagnostus XIANG & ZHANG, 1985
-          ?Idolagnostus ÖPIK, 1967
-          Quadrahomagnostus CHU, 1959
-      Family Ptychagnostidae KOBAYASHI, 1939
-        Ptychagnostus JAEKEL, 1909
-        Acidusus ÖPIK, 1979
-        Goniagnostus HOWELL, 1935
-        Lejopyge HAWLE & CORDA, 1847
-        Myrmecomimus ÖPIK, 1979
-        Onymagnostus ÖPIK, 1979
-        Pentagnostus LERMONTOVA, 1940
-        Tomagnostus HOWELL, 1935
-        Triplagnostus HOWELL, 1935
-        Zeteagnostus ÖPIK, 1979
-      Family Spinagnostidae HOWELL, 1935
-        Subfamily Spinagnostinae HOWELL, 1935
-          Hypagnostus JAEKEL, 1909
-          Cotalagnostus WHITEHOUSE, 1936
-          Eoagnostus RESSER & HOWELL, 1938
-          Micagnostus HAJRULLINA, 1975
-          Peratagnostus ÖPIK, 1967
-          Raragnostus HAJRULLINA, 1975
-          Svenax ÖPIK, 1979
-          Tomagnostella KOBAYASHI, 1939
-        Subfamily Doryagnostinae SHERGOLD, LAURIE, & SUN, 1990
-          Doryagnostus KOBAYASHI, 1939
-          Itagnostus ÖPIK, 1979
-          Rhodotypiscus ÖPIK, 1979
-        Subfamily Uncertain
-          Pseudoperonopsis HARRINGTON, 1938
-      Family Peronopsidae WESTERGÅRD, 1936
-        Peronopsis HAWLE & CORDA, 1847
-        Diplorrhina HAWLE & CORDA, 1847
-        Gratagnostus HAJRULLINA, 1975
-        Peronopsella SDZUY, 1968
-      Family Diplagnostidae WHITEHOUSE, 1936
-        Subfamily Diplagnostinae WHITEHOUSE, 1936
-          Diplagnostus JAEKEL, 1909
-          Acadagnostus KOBAYASHI, 1939
-          Baltagnostus LOCHMAN, 1944
-          Linguagnostus KOBAYASHI, 1939
-          Dolichagnostus POKROVSKAYA, 1958
-          ?Iniospheniscus ÖPIK, 1979
-          Oedorhachis RESSER, 1938
-          Tasagnostus JAGO, 1976
-        Subfamily Oidalagnostinae ÖPIK, 1967
-          Oidalagnostus WESTERGÅRD, 1946
-          Cristagnostus RUSHTON, 1978
-        Subfamily Pseudagnostinae WHITEHOUSE, 1936
-          Pseudagnostus JAEKEL, 1909
-          Agnostotes ÖPIK, 1963
-          Denagnostus JAGO, 1987
-          Litagnostus RASETTI, 1944
-          Nahannagnostus PRATT, 1992
-          Neoagnostus KOBAYASHI, 1955
-          Oxyagnostus ÖPIK, 1967
-          Rhaptagnostus WHITEHOUSE, 1936
-          Trisulcagnostus ERGALIEV, 1980
-          Xestagnostus ÖPIK, 1967
-      Family Clavagnostidae HOWELL, 1937
-        Subfamily Clavagnostinae HOWELL, 1937
-          Clavagnostus HOWELL, 1937
-        Subfamily Aspidagnostinae POKROVSKAYA, 1960
-          Aspidagnostus WHITEHOUSE, 1936
-          Triadaspis ÖPIK, 1967
-        Subfamily Uncertain
-          Utagnostus ROBISON, 1964
-      Family Metagnostidae JAEKEL, 1909
-        Arthrorhachis HAWLE & CORDA, 1847
-        Anglagnostus HOWELL, 1935
-        Chatkalagnostus HAJRULLINA & ABDULLAEV, 1970
-        Corrugatagnostus KOBAYASHI, 1939
-        Dividuagnostus KOROLEVA, 1982
-        Galbagnostus WHITTINGTON, 1965
-        Geragnostella KOBAYASHI, 1939
-        Geragnostus HOWELL, 1935
-        Granuloagnostus PEK, 1970
-        Homagnostoides KOBAYASHI, 1939
-        Trinodus M'COY, 1846
-      Family Uncertain
-        Agnostogonus ÖPIK, 1967
-        Archaeagnostus KOBAYASHI, 1939
-        Armagnostus HOWELL, 1937
-        Blystagnostus ÖPIK, 1961
-        Ciceragnostus KOBAYASHI, 1937
-        Delagnostus ÖPIK, 1961
-        Gallagnostus HOWELL, 1935
-        Glaberagnostus ROMANENKO, 1985
-        Grandagnostus HOWELL, 1935
-        Hastagnostus HOWELL, 1937
-        Leiagnostus JAEKEL, 1909
-        Monaxagnostus LIU, 1982
-        Phaldagnostus IVSHIN, 1960
-        Phoidagnostus WHITEHOUSE, 1936
-        Plurinodus ÖPIK, 1967
-        Quadragnostus HOWELL, 1935
-        Skryjagnostus ŠNAJDR, 1957
-        Toragnostus ANGELIN, 1851
-        Valenagnostus JAGO, 1976
-    Superfamily Uncertain
-      Family Phalacromidae HAWLE & CORDA, 1847
-        Phalacroma HAWLE & CORDA, 1847
-        ?Dignagnostus HAJRULLINA, 1975
-        Lisogoragnostus ROZOVA, 1988
-      Family Sphaeragnostidae KOBAYASHI, 1939
-        Sphaeragnostus HOWELL & RESSER, 1936
-    Superfamily Condylopygoidea RAYMOND, 1913
-      Family Condylopygidae RAYMOND, 1913
-        Condylopyge HAWLE & CORDA, 1847
-        Pleuroctenium HAWLE & CORDA, 1847
-  Suborder EODISCINA KOBAYASHI, 1939
-    Superfamily Eodiscoidea RAYMOND, 1913
-      Family Tsunyidiscidae S. ZHANG, 1980
-        Tsunyidiscus W. CHANG, 1966
-      Family Hebediscidae KOBAYASHI, 1944
-        Hebediscus WHITEHOUSE, 1936
-        Delgadella WALCOTT, 1912
-        Dicerodiscus W. ZHANG, 1964
-        Luvsanodiscus KOROBOV, 1980
-        Natalina E. ROMANENKO, 1978
-        Neopagetina POKROVSKAYA, 1960
-        Parapagetia REPINA, 1964
-        Tchernyshevioides HAJRULLINA, 1975
-      Family Calodiscidae KOBAYASHI, 1943
-        Calodiscus HOWELL, 1935
-        Chelediscus RUSHTON, 1966
-        Korobovia JELL, 1990
-        Neocobboldia RASETTI, 1952
-        Sinodiscus W. CHANG, 1974
-        Pseudocobboldia HUPÉ, 1979
-      Family Weymouthiidae KOBAYASHI, 1943
-        Weymouthia RAYMOND, 1913
-        Abakolia BOGDANOVA, 1971
-        Acidiscus RASETTI, 1966
-        Acimetopus RASETTI, 1966
-        Analox RASETTI, 1966
-        Bathydiscus RASETTI, 1966
-        Bolboparia RASETTI, 1966
-        Cephalopyge GEYER, 1988
-        Cobboldites KOBAYASHI, 1943
-        Jinghediscus XIANG & ZHANG, 1985
-        Leptochilodiscus RASETTI, 1966
-        Litometopus RASETTI, 1966
-        Mallagnostus HOWELL, 1935
-        Meniscuchus ÖPIK, 1975
-        Ninadiscus KOROBOV, 1980
-        Oodiscus RASETTI, 1966
-        Runcinodiscus RUSHTON, 1976
-        Semadiscus E. V. ROMANENKO, 1978
-        Serrodiscus RICHTER & RICHTER, 1941
-        Stigmadiscus RASETTI, 1966
-        Tannudiscus POKROVSKAYA, 1959
-      Family Yukoniidae S. ZHANG, 1980
-        Yukonia PALMER, 1968
-        Alaskadiscus S. ZHANG, 1980
-        Ekwipagetia FRITZ, 1973
-        Egyngolia KOROBOV, 1980
-        Hebediscina RASETTI, 1972
-        Lenadiscus REPINA, 1965
-        Yukonides FRITZ, 1972
-      Family Eodiscidae RAYMOND, 1913
-        Eodiscus HARTT, 1884
-        Dawsonia HARTT, 1868
-        Helepagetia JELL, 1975
-        Kiskinella ROMANENKO & ROMANENKO, 1962
-        Macannaia JELL, 1975
-        Opsidiscus WESTERGÅRD, 1950
-        Pagetia WALCOTT, 1916
-        Pagetides RASETTI, 1945
-        Sinopagetia W. ZHANG & YUAN, 1981
+Order AGNOSTIDA Salter, 1864
+  Suborder AGNOSTINA Salter, 1864
+    Superfamily AGNOSTOIDEA M'Coy, 1849
+      Family AGNOSTIDAE M'Coy, 1849
+        Subfamily AGNOSTINAE M'Coy, 1849
+          Agnostus BRONGNIART, 1822 [*Entomostracites pisiformis WAHLENBERG, 1818, p. 42]
+            = Battus DALMAN, 1827
+            # subgenus (not built): A. (Homagnostus) HOWELL, 1935c
+          Acutatagnostus ERGALIEV, 1980 [*A. acutatus]
+          ?Gymnagnostus ROBISON & PANTOJA-ALOR, 1968 [*G. gongros]
+          Innitagnostus ÖPIK, 1967a [*I. innitens]
+          ?Ivshinagnostus ERGALIEV, 1980 [*I. ivshini]
+          Lotagnostus WHITEHOUSE, 1936 [*Agnostus trisectus SALTER, 1864b, p. 10]
+            # subgenus (not built): L. (Eolotagnostus) ZHOU in Zhiqiang ZHOU, LI, & QU, 1982
+            # subgenus (not built): L. (Distagnostus) SHERGOLD, 1972
+          Micragnostus HOWELL, 1935b [*Agnostus calvus LAKE, 1906, p. 23]
+          Oncagnostus WHITEHOUSE, 1936 [*Agnostus hoi Y. SUN, 1924, p. 28]
+            = Eurudagnostus LERMONTOVA, 1951b
+            # subgenus (not built): O. (Kymagnostus) HOHENSEE in HOHENSEE & STITT, 1989
+            # subgenus (not built): O. (Strictagnostus) SHERGOLD, 1975
+          Trilobagnostus HARRINGTON, 1938 [*Agnostus innocens CLARK, 1923b, p. 122]
+            = Rudagnostus LERMONTOVA, 1951a
+        Subfamily AMMAGNOSTINAE Öpik, 1967
+          Ammagnostus ÖPIK, 1967 [*A. psammius]
+            = Lispagnostus ÖPIK, 1967 (originally Glyptagnostus (Lispagnostus))
+            = Agnostoglossa ÖPIK, 1967
+            # subgenus (not built): A. (Tentagnostus) X. SUN, 1989
+          Formosagnostus ERGALIEV, 1980 [*F. formosus]
+            = Kunshanagnostus QIAN & ZHOU, 1984
+          Hadragnostus ÖPIK, 1967 [*H. las]
+          ?Kormagnostella E. ROMANENKO in ROMANENKO & ROMANENKO, 1967 [*K. glabrata]
+            = Litagnostoides SCHRANK, 1975
+          Kormagnostus RESSER, 1938 [*K. simplex]
+          Proagnostus BUTTS, 1926 [*P. bulbus]
+            = Agnostascus ÖPIK, 1967
+            = Paragnostascus PENG, 1992 (originally Agnostascus (Paragnostascus))
+        Subfamily GLYPTAGNOSTINAE Whitehouse, 1936
+          Glyptagnostus WHITEHOUSE, 1936 [*G. toreuma]
+            = Barrandagnostus IVSHIN in KHALFIN, 1960
+          Agnostardis ÖPIK, 1963 [*A. amplinatis]
+        Subfamily UNCERTAIN
+          Acmarhachis RESSER, 1938 [*A. typicalis]
+            = Cyclagnostus LERMONTOVA, 1940
+            = Wanagnostus QIU in QIU & others, 1983
+          Aistagnostus XIANG & ZHANG, 1985 [*A. laevigatus]
+          Connagnostus ÖPIK, 1967 [*C. venerabilis]
+          ?Idolagnostus ÖPIK, 1967 [*I. agrestis]
+          Quadrahomagnostus CHU, 1959 [*Homagnostus (Quadrahomagnostus) subquadratus]
+      Family PTYCHAGNOSTIDAE Kobayashi, 1939
+        Ptychagnostus JAEKEL, 1909 [*Agnostus punctuosus ANGELIN, 1851, p. 8]
+        Acidusus ÖPIK, 1979 [*Ptychagnostus (Acidusus) acidusus]
+          = Canotagnostus RUSCONI, 1951 (questionable)
+        Goniagnostus HOWELL, 1935c [*Agnostus nathorsti BRÖGGER, 1878, p. 68]
+          = Huarpagnostus RUSCONI, 1950b (questionable)
+          # subgenus (not built): G. (Allobodochus) ÖPIK, 1979
+          # subgenus (not built): G. (Criotypus) ÖPIK, 1979
+        Myrmecomimus ÖPIK, 1979 [*M. tribulis]
+        Onymagnostus ÖPIK, 1979 [*O. angulatus]
+          = Agnostonymus ÖPIK, 1979 (originally Onymagnostus (Agnostonymus))
+        Lejopyge HAWLE & CORDA, 1847 [*Battus laevigatus DALMAN, 1828, p. 136]
+          = Miagnostus JAEKEL, 1909
+          = Pseudophalacroma POKROVSKAYA, 1958
+        Triplagnostus HOWELL, 1935c [*Agnostus gibbus LINNARSSON, 1869, p. 81]
+          = Solenagnostus WHITEHOUSE, 1936
+          = Aristarius ÖPIK, 1979 (originally T. (Aristarius))
+          # subgenus (not built): T. (Aotagnostus) ÖPIK, 1979
+        Zeteagnostus ÖPIK, 1979 [*Z. incautus]
+        Pentagnostus LERMONTOVA, 1940 [*P. anabarensis]
+        Tomagnostus HOWELL, 1935c [*Agnostus fissus LUNDGREN in LINNARSSON, 1879, p. 23]
+      Family SPINAGNOSTIDAE Howell, 1935
+        Subfamily SPINAGNOSTINAE Howell, 1935
+          Eoagnostus RESSER & HOWELL, 1938 [*E. roddyi]
+          Euagnostus WHITEHOUSE, 1936 [*E. opimus]
+          Micagnostus HAJRULLINA in REPINA, PETRUNINA, & HAJRULLINA, 1975 [*M. rectus]
+          Hypagnostus JAEKEL, 1909 [*Agnostus parvifrons LINNARSSON, 1869, p. 82]
+            = Spinagnostus HOWELL, 1935a
+            = Cyclopagnostus HOWELL, 1937
+            = Breviagnostus LIU, 1982 (originally H. (Breviagnostus))
+            = Metahypagnostus QIU in QIU & others, 1983 (originally H. (Metahypagnostus))
+          Cotalagnostus WHITEHOUSE, 1936 [*Agnostus lens GRÖNWALL, 1902, p. 65]
+          Peratagnostus ÖPIK, 1967 [*P. nobilis]
+          Raragnostus HAJRULLINA in REPINA, PETRUNINA, & HAJRULLINA, 1975 [*R. mirus]
+          Svenax ÖPIK, 1979 [*Agnostus pusillus TULLBERG, 1880, p. 36]
+          Tomagnostella KOBAYASHI, 1939a [*Agnostus exsculptus ANGELIN, 1851, p. 7]
+        Subfamily DORYAGNOSTINAE Shergold, Laurie, & Sun, 1990
+          Doryagnostus KOBAYASHI, 1939a [*Agnostus incertus BRÖGGER, 1878, p. 70]
+            = Ceratagnostus WHITEHOUSE, 1939
+          Itagnostus ÖPIK, 1979 [*Agnostus elkedraensis ETHERIDGE, 1902, p. 3]
+          Rhodotypiscus ÖPIK, 1979 [*R. nasonis]
+        Subfamily UNCERTAIN
+          Pseudoperonopsis HARRINGTON, 1938 [*Agnostus sallesi MUNIER-CHALMAS & BERGERON in BERGERON, 1889, p. 337]
+      Family PERONOPSIDAE Westergård, 1936
+        Gratagnostus HAJRULLINA in REPINA, PETRUNINA, & HAJRULLINA, 1975 [*G. latus]
+        Diplorrhina HAWLE & CORDA, 1847 [*D. triplicata]
+        Peronopsella SDZUY, 1968 [*P. pokrovskajae]
+        Peronopsis HAWLE & CORDA, 1847 [*Battus integer BEYRICH, 1845, p. 44]
+          = Mesospheniscus HAWLE & CORDA, 1847
+          = Mesagnostus JAEKEL, 1909
+      Family DIPLAGNOSTIDAE Whitehouse, 1936
+        Subfamily DIPLAGNOSTINAE Whitehouse, 1936
+          Diplagnostus JAEKEL, 1909 [*Agnostus planicauda ANGELIN, 1851, p. 7]
+            = Enetagnostus WHITEHOUSE, 1936
+          Acadagnostus KOBAYASHI, 1939a [*Agnostus acadicus HARTT in DAWSON, 1868, p. 655]
+            = Axagnostus LAURIE, 1990
+          Baltagnostus LOCHMAN in LOCHMAN & DUNCAN, 1944 [*Proagnostus? centerensis RESSER, 1938, p. 48]
+          Dolichagnostus POKROVSKAYA, 1958 [*D. admirabilis]
+          ?Iniospheniscus ÖPIK, 1979 [*I. talis]
+          Linguagnostus KOBAYASHI, 1939a [*Agnostus kjerulfi BRÖGGER, 1878, p. 65]
+          Oedorhachis RESSER, 1938 [*O. typicalis]
+          Tasagnostus JAGO, 1976 [*T. debori]
+        Subfamily OIDALAGNOSTINAE Öpik, 1967
+          Oidalagnostus WESTERGÅRD, 1946 [*O. trispinifer]
+            = Ovalagnostus LU in LU, ZHU, & others, 1974
+          Cristagnostus RUSHTON, 1978 [*C. papilio]
+        Subfamily PSEUDAGNOSTINAE Whitehouse, 1936
+          Pseudagnostus JAEKEL, 1909 [*Agnostus cyclopyge TULLBERG, 1880, p. 26]
+            = Plethagnostus CLARK, 1923b
+            # subgenus (not built): P. (Pseudagnostina) PALMER, 1962a
+            # subgenus (not built): P. (Sulcatagnostus) KOBAYASHI, 1937b
+          Agnostotes ÖPIK, 1963 [*A. inconstans]
+            = Glyptagnostotes LAZARENKO, 1966 (of subgenus Pseudoglyptagnostus)
+            # subgenus (not built): A. (Pseudoglyptagnostus) LU in WANG, 1964
+          Nahannagnostus PRATT, 1992 [*Pseudagnostus nganasanicus ROZOVA, 1964, p. 27]
+          Neoagnostus KOBAYASHI, 1955 [*N. aspidoides]
+            = Pseudorhaptagnostus LERMONTOVA, 1940
+            = Euplethagnostus LERMONTOVA, 1940
+            = Hyperagnostus KOBAYASHI, 1955
+            = Tarayagnostus SUAREZ-SORUCO, 1975
+            = Calagnostus J. ZHANG & WANG, 1985
+            # subgenus (not built): N. (Machairagnostus) HARRINGTON & LEANZA, 1957
+          Denagnostus JAGO, 1987 [*D. corbetti]
+          Litagnostus RASETTI, 1944 [*L. levisensis]
+          Oxyagnostus ÖPIK, 1967 [*O. apicula]
+          Rhaptagnostus WHITEHOUSE, 1936 [*Agnostus cyclopygeformis Y. SUN, 1924, p. 26]
+          Trisulcagnostus ERGALIEV, 1980 [*T. trisulcus]
+            = Tririmagnostus QIU, 1983 (originally Pseudagnostus (Tririmagnostus))
+          Xestagnostus ÖPIK, 1967 [*X. legirupa]
+      Family CLAVAGNOSTIDAE Howell, 1937
+        Subfamily CLAVAGNOSTINAE Howell, 1937
+          Clavagnostus HOWELL, 1937 [*Agnostus repandus WESTERGÅRD in HOLM & WESTERGÅRD, 1930, p. 13]
+            = Tomorhachis RESSER, 1938
+            = Culipagnostus RUSCONI, 1952
+            = Stigmagnostus C. POULSEN, 1960
+            = Acanthagnostus QIAN, 1982
+            = Leptagnostus LU & LIN, 1989 (originally Clavagnostus (Leptagnostus))
+        Subfamily ASPIDAGNOSTINAE Pokrovskaya, 1960
+          Aspidagnostus WHITEHOUSE, 1936 [*A. parmatus]
+            = Biragnostus POKROVSKAYA in KHALFIN, 1960 (nom. nud.)
+          Triadaspis ÖPIK, 1967 [*T. bigeneris]
+        Subfamily UNCERTAIN
+          Utagnostus ROBISON, 1964 [*U. trispinulus]
+      Family METAGNOSTIDAE Jaekel, 1909
+        Chatkalagnostus HAJRULLINA & ABDULLAEV in ABDULLAEV & KHALETSKAYA, 1970 [*C. mirus]
+          = Oculagnostus AHLBERG, 1988
+        Anglagnostus HOWELL, 1935b [*Agnostus dux CALLAWAY, 1877, p. 665]
+        Arthrorhachis HAWLE & CORDA, 1847 [*Battus tardus BARRANDE, 1846, p. 35]
+          = Metagnostus JAEKEL, 1909
+          = Girvanagnostus KOBAYASHI, 1939a
+        Corrugatagnostus KOBAYASHI, 1939a [*Agnostus perrugatus BARRANDE, 1872, p. 143]
+          = Segmentagnostus PEK, 1977
+          = Granulatagnostus KOLOBOVA, 1981
+        Dividuagnostus KOROLEVA, 1982 [*D. minus]
+          = Peziziopsis JU in QIU & others, 1983
+        Galbagnostus WHITTINGTON, 1965 [*Agnostus galba BILLINGS, 1865, p. 297]
+        Geragnostella KOBAYASHI, 1939a [*Agnostus tullbergi NOVÁK, 1883, p. 59]
+        Geragnostus HOWELL, 1935b [*Agnostus sidenbladhi LINNARSSON, 1869, p. 82]
+          = Geratrinodus KOBAYASHI & HAMADA, 1978
+          = Neptunagnostella PEK, 1977
+        Homagnostoides KOBAYASHI, 1939a [*Agnostus ferralsensis MUNIER-CHALMAS & BERGERON in BERGERON, 1889, p. 342]
+        Granuloagnostus PEK, 1970 [*Agnostus dusli NOVÁK, 1883, p. 58]
+        Trinodus M’COY, 1846 [*T. agnostiformi]
+      Family UNCERTAIN
+        Agnostogonus ÖPIK, 1967 [*A. incognitus]
+        Archaeagnostus KOBAYASHI, 1939a [*A. primigeneus]
+        Armagnostus HOWELL, 1937 [*A. megalaxis]
+        Blystagnostus ÖPIK, 1961b [*B. laciniatus]
+        Ciceragnostus KOBAYASHI, 1937b [*Agnostus barlowi BELT, 1868, p. 11]
+        Delagnostus ÖPIK, 1961b [*D. dilemma]
+        Gallagnostus HOWELL, 1935b [*G. geminus]
+        Glaberagnostus ROMANENKO, 1985 [*G. altaicus]
+        Grandagnostus HOWELL, 1935a [*G. vermontensis]
+        Hastagnostus HOWELL, 1937 [*H. angustus]
+        Leiagnostus JAEKEL, 1909 [*L. erraticus]
+          = Phoidagnostoides PILLET in CAPÈRA, COURTESSOLE, & PILLET, 1978
+        Monaxagnostus LIU, 1982 [*M. yongshunensis]
+        Phalagnostus HOWELL, 1955 [*Battus nudus BEYRICH, 1845, p. 46]
+          = Phalacromina KOBAYASHI, 1962
+        Phaldagnostus IVSHIN in KHALFIN, 1960 [*P. orbiformis]
+        Phoidagnostus WHITEHOUSE, 1936 [*P. limbatus]
+        Plurinodus ÖPIK, 1967 [*P. discretus]
+        Quadragnostus HOWELL, 1935a [*Q. solus]
+        Skryjagnostus SNAJDR, 1957 [*S. pompeckji]
+        Toragnostus ROBISON, 1988 [*Agnostus bituberculatus ANGELIN, 1851, p. 6]
+        Valenagnostus JAGO, 1976 [*Agnostus nudus BEYRICH var. marginata BRÖGGER, 1878, p. 73]
+    Superfamily UNCERTAIN
+      Family PHALACROMIDAE Hawle & Corda, 1847
+        ?Dignagnostus HAJRULLINA in REPINA, PETRUNINA, & HAJRULLINA, 1975 [*D. grandis]
+        Lisogoragnostus ROZOVA in LISOGOR, ROZOV, & ROZOVA, 1988 [*L. kalisae]
+        Phalacroma HAWLE & CORDA, 1847 [*Battus bibullatus BARRANDE, 1846, p. 14]
+          = Platagnostus HOWELL, 1935b
+      Family SPHAERAGNOSTIDAE Kobayashi, 1939
+        Sphaeragnostus HOWELL & RESSER in COOPER & KINDLE, 1936 [*Agnostus similaris BARRANDE, 1872, p. 144]
+    Superfamily CONDYLOPYGOIDEA Raymond, 1913
+      Family CONDYLOPYGIDAE Raymond, 1913
+        Condylopyge HAWLE & CORDA, 1847 [*Battus rex BARRANDE, 1846, p. 17]
+          = Paragnostus JAEKEL, 1909
+          = Fallagnostus HOWELL, 1935b
+        Pleuroctenium HAWLE & CORDA, 1847 [*Battus granulatus BARRANDE, 1846, p. 15]
+          = Dichagnostus JAEKEL, 1909
+        # printed: NOMINA NUDA (p. O383) — not placed:
+        #   Cenagnostus WHITTARD, 1940; Clavagnostotes LU & LIN, 1981; Kitatagnostus ERGALIEV, 1965;
+        #   Munagnostus IVSHIN in KHALFIN, 1960; Parapseudagnostus PETRUNINA, 1966; Pseudagnostella KOROLEVA, 1982
+        # printed: REJECTED GENERA (p. O383) — not placed:
+        #   Discagnostus ÖPIK, 1963 [Eodiscida]; Gallagnostoides KOBAYASHI, 1939b [=Microparia (Microparia) HAWLE & CORDA, 1847];
+        #   Mallagnostus HOWELL, 1935b [Eodiscida]; Pseudotrinodus KOBAYASHI & HAMADA, 1971 [Aulacopleurinae]
+  Suborder EODISCINA Kobayashi, 1939
+    Superfamily EODISCOIDEA Raymond, 1913
+      Family TSUNYDISCIDAE S. Zhang, 1980
+        Tsunydiscus W. CHANG, 1966 [*Hebediscus niutitangensis W. ZHANG, 1964, p. 3]
+          = Mianxiandiscus S. ZHANG & ZHU in W. ZHANG, LU, & others, 1980
+          = Liangshandiscus S. ZHANG in W. ZHANG, LU, & others, 1980
+          = Emeidiscus S. LI, 1980
+          = Hupeidiscus W. CHANG in LU & others, 1974
+          = Shizhudiscus S. ZHANG & ZHU in W. ZHANG, LU, & others, 1980
+          = Guizhoudiscus S. ZHANG in W. ZHANG, LU, & others, 1980
+      Family HEBEDISCIDAE Kobayashi, 1944
+        Hebediscus WHITEHOUSE, 1936 [*Ptychoparia attleborensis SHALER & FOERSTE, 1888]
+        Delgadella WALCOTT, 1912c [*Lingulepis lusitanica DELGADO, 1904, p. 365]
+          = Alemtejoia KOBAYASHI, 1943
+          = Delgadoia VOGDES, 1917
+          = Delgadodiscus KOBAYASHI, 1935
+          = Pagetiellus LERMONTOVA, 1940
+          = Pentagonalia GEYER, 1988
+        Dicerodiscus W. ZHANG, 1964 [*D. tsunyiensis]
+        Luvsanodiscus KOROBOV, 1980 [*L. gammatus]
+        Natalina E. ROMANENKO in REPINA & ROMANENKO, 1978 [*N. incita]
+          = Limbadiscus KOROBOV, 1980
+        Neopagetina POKROVSKAYA, 1960 [*Pagetina rjonsnitzkii LERMONTOVA, 1940, p. 121]
+        Parapagetia REPINA in REPINA & others, 1964 [*P. limbata]
+          = Planodiscus KOROBOV, 1980
+        Tchernyshevioides HAJRULLINA in REPINA, PETRUNINA, & HAJRULLINA, 1975 [*T. ninae]
+      Family CALODISCIDAE Kobayashi, 1943
+        Calodiscus HOWELL, 1935b [*Agnostus lobatus HALL, 1847, p. 258]
+          = Brevidiscus KOBAYASHI, 1943
+        Chelediscus RUSHTON, 1966 [*C. acifer]
+        Korobovia JELL in BENGTSON & others, 1990 [*K. ocellata]
+        Neocobboldia RASETTI, 1952a [*Cobboldia dentata LERMONTOVA, 1940, p. 120]
+          = Margodiscus KOROBOV, 1980
+        Pseudocobboldia HUPÉ in BOUDDA, CHOUBERT, & FAURE-MURET, 1979 [*Cobboldia(?) pulchra HUPÉ, 1953a, p. 113]
+        Sinodiscus W. CHANG in LU & others, 1974 [*S. shipaiensis]
+          = Tologoja KOROBOV, 1980
+      Family WEYMOUTHIIDAE Kobayashi, 1943
+        Weymouthia RAYMOND, 1913b [*Agnostus nobilis FORD, 1872, p. 421]
+        Abakolia BOGNIBOVA in TCHERNYSHEVA, 1971 [*A. pauca]
+          = Costadiscus BABCOCK, 1994a
+        Acidiscus RASETTI, 1966a [*A. birdi]
+        Acimetopus RASETTI, 1966a [*A. bilobatus]
+        Analox RASETTI, 1966a [*A. bipunctata]
+        Bathydiscus RASETTI, 1966a [*B. dolichometopus]
+        Bolboparia RASETTI, 1966a [*B. superba]
+        Cephalopyge GEYER, 1988 [*C. notabilis]
+        Cobboldites KOBAYASHI, 1943 [*Microdiscus comleyensis COBBOLD, 1910, p. 21]
+        Jinghediscus XIANG & ZHANG, 1985 [*J. nummularius]
+        Leptochilodiscus RASETTI, 1966a [*L. punctulatus]
+          = Kerberodiscus BASSETT, OWENS, & RUSHTON, 1976
+        Litometopus RASETTI, 1966a [*L. longispinus]
+        Mallagnostus HOWELL, 1935b [*Agnostus desideratus WALCOTT, 1890b, p. 629]
+          = Ladadiscus POKROVSKAYA, 1959
+        Meniscuchus ÖPIK, 1975a [*M. menetus]
+        Ninadiscus KOROBOV, 1980 [*N. strobulatus]
+        Oodiscus RASETTI, 1966a [*O. subgranulatus]
+        Runcinodiscus RUSHTON in BASSETT, OWENS, & RUSHTON, 1976 [*R. index]
+        Semadiscus E. V. ROMANENKO in REPINA & ROMANENKO, 1978 [*S. sollennis]
+        Serrodiscus RICHTER & RICHTER, 1941a [*Eodiscus (Serrodiscus) serratus]
+          = Paradiscus KOBAYASHI, 1943
+        Stigmadiscus RASETTI, 1966a [*S. stenometopus]
+        Tannudiscus POKROVSKAYA, 1959 [*T. tannuolaicus]
+      Family YUKONIIDAE S. Zhang, 1980
+        Yukonia PALMER, 1968 [*Y. intermedia]
+        Alaskadiscus S. ZHANG in W. ZHANG, LU, & others, 1980 [*Neocobboldia spinosa PALMER, 1968, p. 34]
+        Egyngolia KOROBOV, 1980 [*E. obtusa]
+          = Mongolodiscus KOROBOV, 1980
+        Ekwipagetia FRITZ, 1973 [*E. plicofimbria FRITZ, 1973]
+        Hebediscina RASETTI, 1972 [*H. sardoa]
+          = Szechuanaspis CHIEN & YAO in LU & others, 1974
+          = Zhenbadiscus S. ZHANG in W. ZHANG, LU, & others, 1980
+        Lenadiscus REPINA in KHOMENTOVSKII & REPINA, 1965 [*L. unicus]
+        Yukonides FRITZ, 1972 [*Y. lacrinus]
+      Family EODISCIDAE Raymond, 1913
+        Eodiscus HARTT in WALCOTT, 1884b [*E. pulchellus]
+          = Spinodiscus KOBAYASHI, 1943
+          = Deltadiscus KOBAYASHI, 1943
+        Dawsonia HARTT in DAWSON, 1868 [*Microdiscus dawsoni]
+          = Aculeodiscus SNAJDR, 1950
+          = Metadiscus KOBAYASHI, 1943
+        Helepagetia JELL, 1975a [*H. bitruncula]
+        Kiskinella ROMANENKO & ROMANENKO, 1962 [*K. cristata]
+        Macannaia JELL, 1975a [*Pagetia maladensis RESSER, 1939, p. 25]
+        Opsidiscus WESTERGÅRD, 1950b [*Aulacodiscus bilobatus WESTERGÅRD, 1946, p. 26]
+        Pagetia WALCOTT, 1916b [*P. bootes]
+          = Eopagetia KOBAYASHI, 1943
+          = Mesopagetia KOBAYASHI, 1943
+        Pagetides RASETTI, 1945b [*P. elegans]
+          = Discomesites ÖPIK, 1975b
+        Sinopagetia W. ZHANG & YUAN, 1981 [*S. neimengguensis]
+        # printed: GENERA PREVIOUSLY ASSIGNED TO EODISCOIDEA BUT HERE CONSIDERED DOUBTFUL OR EXCLUDED (p. O403) — not placed:
+        #   Dipharus CLARK, 1923a [*D. insperatus] ; = Pseudodipharus KOROBOV, 1980
+        #   Discagnostus ÖPIK, 1963 [*D. spectator]
+        #   Glabrella LERMONTOVA, 1940 [*G. ventrosa]
+        #   Mendodiscus RUSCONI, 1950a [*M. tuberculatus]
+        #   Miraculaspis ROMANENKO in ROMANENKO & ROMANENKO, 1967 [*M. picta]
+        #   Shivelicus POKROVSKAYA, 1959 [*S. parvus]
+        #   Triangulaspis LERMONTOVA, 1940 [*Ptychoparia meglitzkii TOLL, 1899, p. 22] ; = Angusteva HUPÉ, 1953a; = Acutaspis REPINA in REPINA, BELYAEVA, & SOBOLEV, 1976
+        #   Triangullina REPINA in KHOMENTOVSKII & REPINA, 1965 [*T. parvula] ; = Plenudiscus KOROBOV, 1980

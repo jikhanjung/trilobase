@@ -1315,11 +1315,11 @@ class TestAgnostidaOrder:
         conn.close()
 
     def test_total_assertions_count(self):
-        """Total assertions: PLACED_IN 7313 + SPELLING_OF 2 + SYNONYM_OF 1081 = 8396.
+        """Total assertions: PLACED_IN 7317 + SPELLING_OF 2 + SYNONYM_OF 1081 = 8400.
 
         0.3.8: +13 PLACED_IN — each Treatise "Subfamily/Family UNCERTAIN" is its
         own placeholder under its own parent (previously one shared taxon, whose
-        repeated placements were dropped).
+        repeated placements were dropped); 1997 ch4/ch5 regenerated from the PDF.
 
         0.3.6: -5 PLACED_IN (merged junior families no longer fall back to
         Uncertain), +5 Adrain 2011 family synonyms, +2 alternative seniors
@@ -1328,7 +1328,7 @@ class TestAgnostidaOrder:
         conn = sqlite3.connect(self.DB_PATH)
         cursor = conn.cursor()
         cursor.execute("SELECT COUNT(*) FROM assertion")
-        assert cursor.fetchone()[0] == 8396
+        assert cursor.fetchone()[0] == 8400
         conn.close()
 
 
@@ -2119,14 +2119,32 @@ class TestTreatiseProfilesReview:
         assert self._parent_path(conn, 2, 'Asaphelloides') == ['Unrecognizable', 'Asaphidae']
         conn.close()
 
-    def test_1997_family_spellings(self):
+    def test_1997_family_spellings_as_printed(self):
+        """Treatise 1997 prints MENNERASPIDAE and CHENGKOUASPIDAE (O464, body and
+        contents); profile 3 follows the book."""
         conn = self._conn()
         names = {n for (n,) in conn.execute("""
             SELECT t.name FROM classification_edge_cache e JOIN taxon t ON t.id = e.child_id
             WHERE e.profile_id = 3 AND t.rank = 'Family'""")}
         conn.close()
-        assert {'Menneraspididae', 'Chengkouaspididae'} <= names
-        assert not {'Menneraspidae', 'Chengkouaspidae'} & names
+        assert {'Menneraspidae', 'Chengkouaspidae'} <= names
+
+    @pytest.mark.parametrize('genus,family', [
+        ('Kjerulfia', 'Callaviinae'), ('Mummaspis', 'Olenellinae'),
+        ('Yunnanaspis', 'Yinitidae'), ('Formosagnostus', 'Ammagnostinae')])
+    def test_regenerated_1997_placements(self, genus, family):
+        conn = self._conn()
+        assert self._parent_path(conn, 3, genus, depth=1) == [family]
+        conn.close()
+
+    def test_anadoxides_synonym_of_metadoxides(self):
+        conn = self._conn()
+        row = conn.execute("""
+            SELECT o.name FROM assertion a JOIN taxon s ON s.id = a.subject_taxon_id
+            JOIN taxon o ON o.id = a.object_taxon_id
+            WHERE s.name = 'Anadoxides' AND a.predicate = 'SYNONYM_OF'""").fetchall()
+        conn.close()
+        assert ('Metadoxides',) in row
 
 
 class TestTrilobitaBibliographyRepair:
