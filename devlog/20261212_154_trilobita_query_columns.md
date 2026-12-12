@@ -36,3 +36,13 @@ named query가 이 열들을 SELECT하지 않았다.
 - PaperMeister의 `scoda_genus` 도구가 어느 열을 읽는지는 그쪽 코드에 달려 있다.
   - `object_name`이나 `value_text`를 읽으면 'Subgenus'가 나온다.
   - 연도는 `ref_year_label` 또는 `year_label`을 써야 접미사가 붙는다.
+
+## 릴리스 및 배포
+- 사용자 요청으로 `v0.3.17`로 릴리스했다. Release 작업 성공, sha256 일치.
+- 서버 `/data`에 넣고 `docker restart scoda-server`로 재시작했다. 상태는 healthy이고, 엔진은 0.3.12를 무시하고 0.3.13을 불러왔다.
+- 확인:
+  - PaperMeister `scoda_genus`(Resserops): "RANK_AS Subgenus — PALMER & REPINA 1997", "PLACED_IN Perrector … [as subgenus]"
+  - `genus_bibliography`(Eodaguinaspis): 원기재 HUPE 1953, year_suffix 'a', year_label '1953a'
+- **남은 점**:
+  - `scoda_genus` 출력에는 서지 목록이 없다. 그래서 그 도구에서는 원기재 연도 접미사가 보이지 않는다(PaperMeister 쪽 몫).
+  - Eodaguinaspis 항목의 연도는 JA2002 원문대로 "1953"이다.

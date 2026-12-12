@@ -338,7 +338,7 @@ python scripts/build_paleobase_scoda.py       # → dist/paleobase-0.2.0.scoda (
 - 0.3.10: 분리한 참고문헌의 빈 제목 수정 (v0.3.14)
 - 0.3.11 (v0.3.15, 서버 운영 중): 1997 동의어 113줄을 Treatise 출처 의견으로 수록, 유효성은 JA2002 기준 유지 → `devlog/20261212_152_trilobita_treatise_synonyms.md`
 - 0.3.12 (v0.3.16, 서버 운영 중): 1997 아속 29개를 RANK_AS/PLACED_IN로, Hupé 1953a/c 원기재, Unrecognizable 묶음 이름 → `devlog/20261212_153_trilobita_subgenera.md`
-- 0.3.13 (미릴리스): 조회가 RANK_AS 값(value_text)과 연도 접미사(*_label)를 돌려줌 → `devlog/20261212_154_trilobita_query_columns.md`
+- 0.3.13 (v0.3.17, 서버 운영 중): 조회가 RANK_AS 값(value_text)과 연도 접미사(*_label)를 돌려줌 → `devlog/20261212_154_trilobita_query_columns.md`
 - **다음**: 프로필별 동의어·유효성 → 계획 `devlog/20261212_P90_profile_scoped_synonymy.md` (profile 2/3 규칙, 엔진 search_taxa 처리 결정 필요)
 - **상세**: `devlog/20261212_150_trilobita_review_fixes.md`
 
